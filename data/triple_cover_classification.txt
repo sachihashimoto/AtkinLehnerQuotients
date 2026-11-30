@@ -50,6 +50,7 @@ E^C_f = E_f/C, which differs from E_f exactly when |C| > 1.
   402    201    201a1    201a1    1    3      (2,1)                   5
   438    219    219a1    219a1    1    3      (2,1)                   5
   465    155    155c1    155c1    1    1      (3,3)                   5
+  555    185    185c1    185c1    2    3      (3,2)                   5
   574    574    574a1    574a1    1    3      -                       5
   798    57     57a1     57a1     1    1      (2,1)(7,3)              5
   910    91     91a1     91a1     1    1      (2,1)(5,3)              5
@@ -60,5 +61,5 @@ E^C_f = E_f/C, which differs from E_f exactly when |C| > 1.
   590    118    118a1    118a1    1    1      (5,3)                   6
   870    58     58a1     58a1     1    1      (3,1)(5,3)              7
 
-48 covers on 35 distinct curves over 43 distinct levels; maximum genus 7.
+49 covers on 36 distinct curves over 44 distinct levels; maximum genus 7.
 

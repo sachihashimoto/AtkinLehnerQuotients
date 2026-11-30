@@ -43,7 +43,7 @@ function TripleCoverCandidateLevels()
     return Sort([M : M in cands | M ge 11]);
 end function;
 
-// Necessary conditions on delta_f in {1,3} from cheap exact data only, so the
+// Necessary conditions on delta_f (it must divide 3|C|) from cheap exact data only, so the
 // modular-symbols computation of C is skipped for nearly every class.  |C|
 // divides #E(Q)[2] and is 1, 2 or 4; delta_f = |C| * ModularDegree / 2^omega.
 // The obstruction lemma gives C = 0 outright when E(Q)[2] = 0, which is the
@@ -57,7 +57,10 @@ function StarDegreeIsPlausible(E)
     for n in [1, 2, 4] do
         if IsDivisibleBy(n2, n) then
             r := n * md / 2^om;
-            if Denominator(r) eq 1 and (Integers() ! r) in {1, 3} then
+            // delta_f = 3 (d = N), or delta_f * F = 3n with F a positive integer
+            // (d != N, where the minimal map is pi_f' onto E_f, of degree
+            // delta_f * F / |C|).  Either way delta_f divides 3n.
+            if Denominator(r) eq 1 and IsDivisibleBy(3*n, Integers() ! r) then
                 return true;
             end if;
         end if;
@@ -67,6 +70,8 @@ end function;
 
 // The complete classification.  Returns a sorted list of tuples
 //   <g, N, d, target label, E_f label, |C|, delta_f, factors>
+// The target is E^C_f when d = N and E_f when d != N; each row satisfies
+// delta_f * prod(factors) = 3 if d = N or |C| = 1, and = 3|C| otherwise.
 // where factors is the list of <l, l + 1 + a_l(f)> for l | N/d, and
 // g = GenusStarQuotient(N) >= 2.
 // verbose := true prints sweep progress.
@@ -103,10 +108,20 @@ function ClassifyTripleCovers(: verbose := false)
                     end if;
                 end if;
                 delta := delta_cache[lab];
-                if delta notin {1, 3} then continue; end if;
+                if delta eq 0 then continue; end if;
+                nC := ncl_cache[lab];
                 factors := [<l, l + 1 + TraceOfFrobenius(E, l)> : l in PrimeDivisors(N div d)];
                 F := &*[Integers() | t[2] : t in factors];
-                if delta * F ne 3 then continue; end if;
+                // d = N:  the minimal map is pi_f : X_0(N)* -> E^C_f, of degree delta_f.
+                // d != N: it is pi_f' : X_0(N)* -> E_f, of degree delta_f * F / |C|
+                //         (pi_f = lambda o pi_f' with deg(lambda) = |C|).
+                if d eq N then
+                    if delta ne 3 then continue; end if;
+                    tgt := target_cache[lab];
+                else
+                    if delta * F ne 3 * nC then continue; end if;
+                    tgt := lab;
+                end if;
                 g := GenusStarQuotient(N);
                 if g lt 2 then continue; end if;
                 // delta_f = 1 means X_0(d)* is the target curve, so d is a
@@ -116,7 +131,7 @@ function ClassifyTripleCovers(: verbose := false)
                 gd := GenusStarQuotient(d);
                 error if (delta eq 1) ne (gd eq 1),
                     Sprintf("delta_f = %o at d = %o but g(X_0(%o)*) = %o", delta, d, d, gd);
-                Append(~rows, <g, N, d, target_cache[lab], lab, ncl_cache[lab], delta, factors>);
+                Append(~rows, <g, N, d, tgt, lab, nC, delta, factors>);
             end for;
         end for;
     end for;

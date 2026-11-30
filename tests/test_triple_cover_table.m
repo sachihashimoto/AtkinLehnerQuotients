@@ -45,6 +45,7 @@ expected := [
     <202, 101, "101a1">,  <286, 286, "286c1">, <462, 77,  "77a1">,
     <214, 214, "214b1">,  <290, 58,  "58a1">,  <465, 155, "155c1">,
     <219, 219, "219a1">,  <291, 291, "291c1">, <570, 57,  "57a1">,
+    <555, 185, "185c1">,   // d != N with c != 0: the cover is pi_f' onto E_f itself
     <237, 79,  "79a1">,   <305, 61,  "61a1">,  <570, 190, "190b1">,
     <246, 123, "123b1">,  <310, 155, "155c1">, <574, 574, "574a1">,
     <249, 83,  "83a1">,   <318, 318, "318c1">, <590, 118, "118a1">,
@@ -93,7 +94,9 @@ printf "\n=== 2. each row satisfies the degree formula ===\n";
 allthree := true;
 for r in rows do
     F := &*[Integers() | t[2] : t in r[8]];
-    if r[7] * F ne 3 then
+    // d = N or |C| = 1: delta_f * F = 3.  d != N with |C| > 1: delta_f * F = 3|C|.
+    want := (r[2] eq r[3]) select 3 else 3 * r[6];
+    if r[7] * F ne want then
         allthree := false;
         printf "  row N=%o d=%o: delta=%o, factors=%o -> %o\n", r[2], r[3], r[7], r[8], r[7]*F;
     end if;
@@ -116,9 +119,15 @@ AssertEqual(~results,
     twisted, {<185, 185, "185c2", "185c1">},
     "E^C_f != E_f exactly at N = d = 185 (185c2 vs 185c1)");
 
+// The target differs from E_f only when d = N and |C| > 1; for d != N the
+// target is E_f even when |C| > 1 (the row N = 555, d = 185).
 AssertEqual(~results,
-    &and[(r[6] eq 1) eq (r[4] eq r[5]) : r in rows], true,
-    "|C| = 1 iff E^C_f = E_f, on every row");
+    &and[((r[6] gt 1) and (r[2] eq r[3])) eq (r[4] ne r[5]) : r in rows], true,
+    "target != E_f iff d = N and |C| > 1, on every row");
+
+AssertEqual(~results,
+    {<r[2], r[3], r[4]> : r in rows | r[6] gt 1}, {<185, 185, "185c2">, <555, 185, "185c1">},
+    "|C| > 1 exactly on the rows (185,185) and (555,185)");
 
 AssertEqual(~results,
     {r[6] : r in rows | r[2] eq 185}, {2},
