@@ -76,7 +76,8 @@ casually: `--slow` is ~43 min, dominated by `test_311_jmap`.
   mathematics is in `notes/cm_integrality.tex`); out-of-chain `triple_covers.m` and
   `hnf_canonical.m`.
 - `scripts/` — `gen_genus_models.m` (regenerates `data/genus<g>_models.m`),
-  `certify_committed_models.m`, `classify_triple_covers.m` (writes
+  `certify_committed_models.m`, `certify_triple_cover_maps.m` (exact check of
+  every cached triple-cover map), `classify_triple_covers.m` (writes
   `data/triple_cover_classification.txt`), `run_triple_covers.m`,
   `make_exceptional_table.m`, `make_plane_multiplicity_table.m`,
   `pointsearch_examples.m`, `pointsearch_g8.m` + `run_pointsearch_g8.sh`,
@@ -88,7 +89,8 @@ casually: `--slow` is ~43 min, dominated by `test_311_jmap`.
   and `logs/` (transcripts, git-ignored).
 - `data/` — `genus3_models.m`..`genus8_models.m` (one `models[N]` record per
   squarefree level, HNF basis, all curves in one shared `P`),
-  `triple_cover_classification.txt`, and `starmodels/` (cache; all 151 files are
+  `triple_cover_classification.txt`, `certificates/` (saved transcripts of the
+  proof runs, see its README), and `starmodels/` (cache; all 151 files are
   git-tracked).
 
 Paper artifacts: `scripts/make_exceptional_table.m` reproduces the paper's

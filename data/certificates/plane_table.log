@@ -1,0 +1,915 @@
+Loading "scripts/make_plane_multiplicity_table.m"
+Loading "src/AtkinLehner.m"
+Loading "QuadraticPoints/models_and_maps.m"
+Loading "src/cm_points.m"
+Loading "src/cm_orders.m"
+Loading "src/star_quotients.m"
+Loading "src/modelsX0Nstar.m"
+Loading "src/star_model_cache.m"
+Loading "src/star_degree.m"
+Loading "src/cm_numerics.m"
+Loading "src/classify_covers.m"
+Loading "src/fields_of_definition.m"
+Loading "src/cm_certify.m"
+Loading "src/labeling.m"
+Loading "src/point_search.m"
+=== N = 178 (genus 3) ===
+found CM point at discriminant -4
+found CM point at discriminant -8
+found CM point at discriminant -16
+found CM point at discriminant -88
+found CM point at discriminant -100
+found CM point at discriminant -20
+found CM point at discriminant -72
+found CM point at discriminant -36
+found CM point at discriminant -40
+Actual points: [ (0 : -1 : 1), (1 : 1 : 1), (1 : -2 : 1), (1/2 : -5/4 : 1), (3 :
+0 : 1), (2 : 1 : 1), (0 : 0 : 1), (9/4 : 1/2 : 1), (1 : 0 : 1), (1 : 0 : 0), (0 
+: 1 : 0) ]
+Special points: 10
+
+=== LabelAndAnalyze for N=178 ===
+  disc = -4 -> rats[4] -> (1/2 : -5/4 : 1) (CM)
+  disc = -88 -> rats[7] -> (0 : 0 : 1) (CM)
+  disc = -36 -> rats[6] -> (2 : 1 : 1) (CM)
+  disc = -100 -> rats[5] -> (3 : 0 : 1) (CM)
+  disc = -8 -> rats[2] -> (1 : 1 : 1) (CM)
+  disc = -40 -> rats[1] -> (0 : -1 : 1) (CM)
+  disc = -20 -> rats[9] -> (1 : 0 : 1) (CM)
+  disc = -72 -> rats[3] -> (1 : -2 : 1) (CM)
+  disc = -16 -> rats[11] -> (0 : 1 : 0) (CM)
+  Cusp -> rats[10]
+Labelled 10 CM+cusp, 1 exceptional
+Proved: all 9 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
+  exceptional: rats[8] = (9/4 : 1/2 : 1)
+Computing degree 2 CM points
+Done.
+Planes found: 10 (5 with algebraic CM match)
+  exc=rats[8]: 2*z[1] - z[2] - 4*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -136, -72 }  
+matched=true
+    exact rational points on plane: [ (1 : -2 : 1), (9/4 : 1/2 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -136> *]
+    proved component matches (component_idx, disc): [* <1, -136> *]
+  exc=rats[8]: 2*z[1] - 5*z[2] - 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -20 }  
+matched=false
+    exact rational points on plane: [ (9/4 : 1/2 : 1), (1 : 0 : 1) ]
+  exc=rats[8]: 2*z[1] + z[2] - 5*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -180, -36 }  
+matched=true
+    exact rational points on plane: [ (2 : 1 : 1), (9/4 : 1/2 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -180> *]
+    proved component matches (component_idx, disc): [* <1, -180> *]
+  exc=rats[8]: 2*z[1] - 3*z[2] - 3*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -388, -40 }  
+matched=true
+    exact rational points on plane: [ (0 : -1 : 1), (9/4 : 1/2 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -388> *]
+    proved component matches (component_idx, disc): [* <1, -388> *]
+  exc=rats[8]: 2*z[1] + 3*z[2] - 6*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -292, -100 } 
+matched=true
+    exact rational points on plane: [ (3 : 0 : 1), (9/4 : 1/2 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -292> *]
+    proved component matches (component_idx, disc): [* <1, -292> *]
+  exc=rats[8]: 2*z[1] - 9*z[2]=0  comps=[ 1, 1, 2 ]  CM={ -88 }  matched=false
+    exact rational points on plane: [ (0 : 0 : 1), (9/4 : 1/2 : 1) ]
+  exc=rats[8]: 2*z[1] + 5*z[2] - 7*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -8 }  
+matched=false
+    exact rational points on plane: [ (1 : 1 : 1), (9/4 : 1/2 : 1) ]
+  exc=rats[8]: 4*z[1] - 4*z[2] - 7*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -4 }  
+matched=false
+    exact rational points on plane: [ (1/2 : -5/4 : 1), (9/4 : 1/2 : 1) ]
+  exc=rats[8]: 4*z[1] - 9*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -16 }  matched=false
+    exact rational points on plane: [ (9/4 : 1/2 : 1), (0 : 1 : 0) ]
+  exc=rats[8]: 2*z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -64, cusp }  
+matched=true
+    exact rational points on plane: [ (9/4 : 1/2 : 1), (1 : 0 : 0) ]
+    confirmed component matches (component_idx, disc): [* <1, -64> *]
+    proved component matches (component_idx, disc): [* <1, -64> *]
+All exceptional points geometrically covered: true
+All exceptional points CM-confirmed: true
+All exceptional points on a plane with a proved CM pair: true
+  5 confirmed plane(s)  (16.560 s)
+    { -136, -72 }   comps = [ 1, 1, 2 ]
+    { -180, -36 }   comps = [ 1, 1, 2 ]
+    { -388, -40 }   comps = [ 1, 1, 2 ]  <- published row
+    { -292, -100 }   comps = [ 1, 1, 2 ]
+    { -64, 0 }   comps = [ 1, 1, 2 ]
+=== N = 183 (genus 3) ===
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -147
+found CM point at discriminant -75
+found CM point at discriminant -123
+Actual points: [ (2 : 0 : 1), (0 : 0 : 1), (2 : 1 : 1), (0 : 1 : 1), (30 : 21 : 
+1), (1/2 : 0 : 1), (1 : 0 : 0), (0 : -1 : 1), (3/2 : 1 : 1), (0 : -2 : 1), 
+(-20/9 : -7/3 : 1) ]
+Special points: 10
+
+=== LabelAndAnalyze for N=183 ===
+  disc = -3 -> rats[5] -> (30 : 21 : 1) (CM)
+  disc = -60 -> rats[9] -> (3/2 : 1 : 1) (CM)
+  disc = -123 -> rats[10] -> (0 : -2 : 1) (CM)
+  disc = -12 -> rats[3] -> (2 : 1 : 1) (CM)
+  disc = -75 -> rats[4] -> (0 : 1 : 1) (CM)
+  disc = -15 -> rats[6] -> (1/2 : 0 : 1) (CM)
+  disc = -27 -> rats[2] -> (0 : 0 : 1) (CM)
+  disc = -48 -> rats[8] -> (0 : -1 : 1) (CM)
+  disc = -147 -> rats[1] -> (2 : 0 : 1) (CM)
+  Cusp -> rats[7]
+Labelled 10 CM+cusp, 1 exceptional
+Proved: all 9 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
+  exceptional: rats[11] = (-20/9 : -7/3 : 1)
+Computing degree 2 CM points
+Done.
+Planes found: 10 (2 with algebraic CM match)
+  exc=rats[11]: 15*z[1] - 19*z[2] - 11*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -12 }  
+matched=false
+    exact rational points on plane: [ (2 : 1 : 1), (-20/9 : -7/3 : 1) ]
+  exc=rats[11]: 60*z[1] - 67*z[2] - 23*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -60 }  
+matched=false
+    exact rational points on plane: [ (3/2 : 1 : 1), (-20/9 : -7/3 : 1) ]
+  exc=rats[11]: 6*z[1] - 7*z[2] - 3*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -15 }  
+matched=false
+    exact rational points on plane: [ (1/2 : 0 : 1), (-20/9 : -7/3 : 1) ]
+  exc=rats[11]: 21*z[1] - 38*z[2] - 42*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -147 }  
+matched=false
+    exact rational points on plane: [ (2 : 0 : 1), (-20/9 : -7/3 : 1) ]
+  exc=rats[11]: 21*z[1] - 29*z[2] - 21*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -3 }  
+matched=false
+    exact rational points on plane: [ (30 : 21 : 1), (-20/9 : -7/3 : 1) ]
+  exc=rats[11]: 3*z[2] + 7*z[3]=0  comps=[ 1, 1, 2 ]  CM={ cusp }  matched=false
+    exact rational points on plane: [ (1 : 0 : 0), (-20/9 : -7/3 : 1) ]
+  exc=rats[11]: 21*z[1] - 20*z[2]=0  comps=[ 1, 1, 2 ]  CM={ -27 }  
+matched=false
+    exact rational points on plane: [ (0 : 0 : 1), (-20/9 : -7/3 : 1) ]
+  exc=rats[11]: 3*z[1] - 2*z[2] + 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -483, -75 } 
+matched=true
+    exact rational points on plane: [ (0 : 1 : 1), (-20/9 : -7/3 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -483> *]
+    proved component matches (component_idx, disc): [* <1, -483> *]
+  exc=rats[11]: 3*z[1] - 5*z[2] - 5*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -408, -48 } 
+matched=true
+    exact rational points on plane: [ (0 : -1 : 1), (-20/9 : -7/3 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -408> *]
+    proved component matches (component_idx, disc): [* <1, -408> *]
+  exc=rats[11]: 3*z[1] - 20*z[2] - 40*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -123 }  
+matched=false
+    exact rational points on plane: [ (0 : -2 : 1), (-20/9 : -7/3 : 1) ]
+All exceptional points geometrically covered: true
+All exceptional points CM-confirmed: true
+All exceptional points on a plane with a proved CM pair: true
+  2 confirmed plane(s)  (12.060 s)
+    { -483, -75 }   comps = [ 1, 1, 2 ]  <- published row
+    { -408, -48 }   comps = [ 1, 1, 2 ]
+=== N = 246 (genus 3) ===
+found CM point at discriminant -8
+found CM point at discriminant -20
+found CM point at discriminant -72
+found CM point at discriminant -36
+found CM point at discriminant -408
+found CM point at discriminant -84
+found CM point at discriminant -228
+found CM point at discriminant -168
+found CM point at discriminant -312
+found CM point at discriminant -132
+Actual points: [ (1/4 : 1/2 : 1), (1 : -1 : 1), (-1 : 1 : 1), (0 : 1 : 0), (1 : 
+0 : 0), (2 : 1 : 1), (1 : 1 : 1), (1 : 1/2 : 1), (0 : 1/2 : 1), (0 : 0 : 1), (-2
+: 2 : 1), (0 : -1 : 1) ]
+Special points: 11
+
+=== LabelAndAnalyze for N=246 ===
+  disc = -132 -> rats[4] -> (0 : 1 : 0) (CM)
+  disc = -72 -> rats[9] -> (0 : 1/2 : 1) (CM)
+  disc = -408 -> rats[6] -> (2 : 1 : 1) (CM)
+  disc = -228 -> rats[3] -> (-1 : 1 : 1) (CM)
+  disc = -168 -> rats[2] -> (1 : -1 : 1) (CM)
+  disc = -20 -> rats[10] -> (0 : 0 : 1) (CM)
+  disc = -36 -> rats[7] -> (1 : 1 : 1) (CM)
+  disc = -8 -> rats[12] -> (0 : -1 : 1) (CM)
+  disc = -84 -> rats[8] -> (1 : 1/2 : 1) (CM)
+  disc = -312 -> rats[11] -> (-2 : 2 : 1) (CM)
+  Cusp -> rats[5]
+Labelled 11 CM+cusp, 1 exceptional
+Proved: all 10 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
+  exceptional: rats[1] = (1/4 : 1/2 : 1)
+Computing degree 2 CM points
+Done.
+Planes found: 9 (3 with algebraic CM match)
+  exc=rats[1]: 2*z[2] - z[3]=0  comps=[ 1, 1, 1, 1 ]  CM={ -84, -72, cusp }  
+matched=false
+    exact rational points on plane: [ (1/4 : 1/2 : 1), (1 : 0 : 0), (1 : 1/2 : 
+1), (0 : 1/2 : 1) ]
+  exc=rats[1]: 2*z[1] + 5*z[2] - 3*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -228 }  
+matched=false
+    exact rational points on plane: [ (1/4 : 1/2 : 1), (-1 : 1 : 1) ]
+  exc=rats[1]: 2*z[1] - 7*z[2] + 3*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -408 }  
+matched=false
+    exact rational points on plane: [ (1/4 : 1/2 : 1), (2 : 1 : 1) ]
+  exc=rats[1]: 2*z[1] - 3*z[2] + z[3]=0  comps=[ 1, 1, 2 ]  CM={ -564, -36 }  
+matched=true
+    exact rational points on plane: [ (1/4 : 1/2 : 1), (1 : 1 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -564> *]
+    proved component matches (component_idx, disc): [* <1, -564> *]
+  exc=rats[1]: 2*z[1] + z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -264, -168 }  
+matched=true
+    exact rational points on plane: [ (1/4 : 1/2 : 1), (1 : -1 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -264> *]
+    proved component matches (component_idx, disc): [* <1, -264> *]
+  exc=rats[1]: 4*z[1] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -132 }  matched=false
+    exact rational points on plane: [ (1/4 : 1/2 : 1), (0 : 1 : 0) ]
+  exc=rats[1]: 6*z[1] - z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -8 }  
+matched=false
+    exact rational points on plane: [ (1/4 : 1/2 : 1), (0 : -1 : 1) ]
+  exc=rats[1]: 2*z[1] + 3*z[2] - 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -312 }  
+matched=false
+    exact rational points on plane: [ (1/4 : 1/2 : 1), (-2 : 2 : 1) ]
+  exc=rats[1]: 2*z[1] - z[2]=0  comps=[ 1, 1, 2 ]  CM={ -39, -20 }  matched=true
+    exact rational points on plane: [ (1/4 : 1/2 : 1), (0 : 0 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -39> *]
+    proved component matches (component_idx, disc): [* <1, -39> *]
+All exceptional points geometrically covered: true
+All exceptional points CM-confirmed: true
+All exceptional points on a plane with a proved CM pair: true
+  3 confirmed plane(s)  (26.290 s)
+    { -564, -36 }   comps = [ 1, 1, 2 ]
+    { -264, -168 }   comps = [ 1, 1, 2 ]  <- published row
+    { -39, -20 }   comps = [ 1, 1, 2 ]
+=== N = 290 (genus 3) ===
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -36
+found CM point at discriminant -760
+found CM point at discriminant -180
+found CM point at discriminant -120
+Actual points: [ (2 : 0 : 1), (0 : -1 : 1), (-1 : -3 : 1), (0 : -2 : 1), (-2/9 :
+-5/3 : 1), (3 : 1 : 1), (0 : 0 : 1), (1 : 0 : 1), (5/3 : 2/9 : 1), (1 : 0 : 0), 
+(0 : 1 : 0) ]
+Special points: 10
+
+=== LabelAndAnalyze for N=290 ===
+  disc = -24 -> rats[2] -> (0 : -1 : 1) (CM)
+  disc = -4 -> rats[9] -> (5/3 : 2/9 : 1) (CM)
+  disc = -180 -> rats[1] -> (2 : 0 : 1) (CM)
+  disc = -760 -> rats[6] -> (3 : 1 : 1) (CM)
+  disc = -36 -> rats[11] -> (0 : 1 : 0) (CM)
+  disc = -120 -> rats[7] -> (0 : 0 : 1) (CM)
+  disc = -100 -> rats[4] -> (0 : -2 : 1) (CM)
+  disc = -20 -> rats[3] -> (-1 : -3 : 1) (CM)
+  disc = -16 -> rats[8] -> (1 : 0 : 1) (CM)
+  Cusp -> rats[10]
+Labelled 10 CM+cusp, 1 exceptional
+Proved: all 9 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
+  exceptional: rats[5] = (-2/9 : -5/3 : 1)
+Computing degree 2 CM points
+Done.
+Planes found: 10 (3 with algebraic CM match)
+  exc=rats[5]: 12*z[1] - 7*z[2] - 9*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -20 }  
+matched=false
+    exact rational points on plane: [ (-1 : -3 : 1), (-2/9 : -5/3 : 1) ]
+  exc=rats[5]: 9*z[1] - 9*z[2] - 13*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -4 }  
+matched=false
+    exact rational points on plane: [ (-2/9 : -5/3 : 1), (5/3 : 2/9 : 1) ]
+  exc=rats[5]: 24*z[1] - 29*z[2] - 43*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -760 }  
+matched=false
+    exact rational points on plane: [ (-2/9 : -5/3 : 1), (3 : 1 : 1) ]
+  exc=rats[5]: 3*z[1] - 4*z[2] - 6*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -1060, -180 }
+matched=true
+    exact rational points on plane: [ (2 : 0 : 1), (-2/9 : -5/3 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -1060> *]
+    proved component matches (component_idx, disc): [* <1, -1060> *]
+  exc=rats[5]: 15*z[1] - 2*z[2]=0  comps=[ 1, 1, 2 ]  CM={ -120 }  matched=false
+    exact rational points on plane: [ (-2/9 : -5/3 : 1), (0 : 0 : 1) ]
+  exc=rats[5]: 3*z[1] - z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -64, -24 }  
+matched=true
+    exact rational points on plane: [ (0 : -1 : 1), (-2/9 : -5/3 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -64> *]
+    proved component matches (component_idx, disc): [* <1, -64> *]
+  exc=rats[5]: 3*z[1] + 2*z[2] + 4*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -1240, -100 }
+matched=true
+    exact rational points on plane: [ (0 : -2 : 1), (-2/9 : -5/3 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -1240> *]
+    proved component matches (component_idx, disc): [* <1, -1240> *]
+  exc=rats[5]: 9*z[1] + 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -36 }  matched=false
+    exact rational points on plane: [ (-2/9 : -5/3 : 1), (0 : 1 : 0) ]
+  exc=rats[5]: 15*z[1] - 11*z[2] - 15*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -16 }  
+matched=false
+    exact rational points on plane: [ (-2/9 : -5/3 : 1), (1 : 0 : 1) ]
+  exc=rats[5]: 3*z[2] + 5*z[3]=0  comps=[ 1, 1, 2 ]  CM={ cusp }  matched=false
+    exact rational points on plane: [ (-2/9 : -5/3 : 1), (1 : 0 : 0) ]
+All exceptional points geometrically covered: true
+All exceptional points CM-confirmed: true
+All exceptional points on a plane with a proved CM pair: true
+  3 confirmed plane(s)  (31.130 s)
+    { -1060, -180 }   comps = [ 1, 1, 2 ]
+    { -64, -24 }   comps = [ 1, 1, 2 ]  <- published row
+    { -1240, -100 }   comps = [ 1, 1, 2 ]
+=== N = 310 (genus 3) ===
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+found CM point at discriminant -340
+found CM point at discriminant -520
+found CM point at discriminant -120
+Actual points: [ (6 : -2 : 1), (0 : 0 : 1), (1 : 0 : 0), (0 : 1 : 0), (2 : 2 : 
+1), (1 : 1/2 : 1), (2 : -1/2 : 1), (2 : 1 : 1) ]
+Special points: 7
+
+=== LabelAndAnalyze for N=310 ===
+  disc = -60 -> rats[2] -> (0 : 0 : 1) (CM)
+  disc = -24 -> rats[4] -> (0 : 1 : 0) (CM)
+  disc = -120 -> rats[6] -> (1 : 1/2 : 1) (CM)
+  disc = -340 -> rats[8] -> (2 : 1 : 1) (CM)
+  disc = -15 -> rats[5] -> (2 : 2 : 1) (CM)
+  disc = -520 -> rats[7] -> (2 : -1/2 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 7 CM+cusp, 1 exceptional
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
+  exceptional: rats[1] = (6 : -2 : 1)
+Computing degree 2 CM points
+Done.
+Planes found: 7 (3 with algebraic CM match)
+  exc=rats[1]: z[2] + 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -55, cusp }  
+matched=true
+    exact rational points on plane: [ (6 : -2 : 1), (1 : 0 : 0) ]
+    confirmed component matches (component_idx, disc): [* <1, -55> *]
+    proved component matches (component_idx, disc): [* <1, -55> *]
+  exc=rats[1]: z[1] + 2*z[2] - 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -136, -120 }  
+matched=true
+    exact rational points on plane: [ (6 : -2 : 1), (1 : 1/2 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -136> *]
+    proved component matches (component_idx, disc): [* <1, -136> *]
+  exc=rats[1]: z[1] + z[2] - 4*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -840, -15 }  
+matched=true
+    exact rational points on plane: [ (6 : -2 : 1), (2 : 2 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -840> *]
+    proved component matches (component_idx, disc): [* <1, -840> *]
+  exc=rats[1]: 3*z[1] + 8*z[2] - 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -520 }  
+matched=false
+    exact rational points on plane: [ (6 : -2 : 1), (2 : -1/2 : 1) ]
+  exc=rats[1]: z[1] + 3*z[2]=0  comps=[ 1, 1, 2 ]  CM={ -60 }  matched=false
+    exact rational points on plane: [ (6 : -2 : 1), (0 : 0 : 1) ]
+  exc=rats[1]: z[1] - 6*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -24 }  matched=false
+    exact rational points on plane: [ (6 : -2 : 1), (0 : 1 : 0) ]
+  exc=rats[1]: 3*z[1] + 4*z[2] - 10*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -340 }  
+matched=false
+    exact rational points on plane: [ (6 : -2 : 1), (2 : 1 : 1) ]
+All exceptional points geometrically covered: true
+All exceptional points CM-confirmed: true
+All exceptional points on a plane with a proved CM pair: true
+  3 confirmed plane(s)  (30.070 s)
+    { -55, 0 }   comps = [ 1, 1, 2 ]  <- published row
+    { -136, -120 }   comps = [ 1, 1, 2 ]
+    { -840, -15 }   comps = [ 1, 1, 2 ]
+=== N = 318 (genus 3) ===
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+found CM point at discriminant -36
+found CM point at discriminant -408
+found CM point at discriminant -228
+found CM point at discriminant -168
+found CM point at discriminant -372
+found CM point at discriminant -312
+Actual points: [ (2 : -8 : 1), (2 : 1 : 1), (0 : 0 : 1), (1 : 0 : 1), (0 : -1 : 
+1), (2 : 0 : 1), (-1 : -2 : 1), (1 : 0 : 0), (8 : -2 : 1), (0 : -2 : 1), (0 : 1 
+: 0) ]
+Special points: 10
+
+=== LabelAndAnalyze for N=318 ===
+  disc = -60 -> rats[4] -> (1 : 0 : 1) (CM)
+  disc = -24 -> rats[5] -> (0 : -1 : 1) (CM)
+  disc = -408 -> rats[1] -> (2 : -8 : 1) (CM)
+  disc = -36 -> rats[3] -> (0 : 0 : 1) (CM)
+  disc = -15 -> rats[7] -> (-1 : -2 : 1) (CM)
+  disc = -372 -> rats[2] -> (2 : 1 : 1) (CM)
+  disc = -228 -> rats[10] -> (0 : -2 : 1) (CM)
+  disc = -312 -> rats[6] -> (2 : 0 : 1) (CM)
+  disc = -168 -> rats[11] -> (0 : 1 : 0) (CM)
+  Cusp -> rats[8]
+Labelled 10 CM+cusp, 1 exceptional
+Proved: all 9 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
+  exceptional: rats[9] = (8 : -2 : 1)
+Computing degree 2 CM points
+Done.
+Planes found: 8 (2 with algebraic CM match)
+  exc=rats[9]: z[2] + 2*z[3]=0  comps=[ 1, 1, 1, 1 ]  CM={ -228, -15, cusp }  
+matched=false
+    exact rational points on plane: [ (-1 : -2 : 1), (1 : 0 : 0), (8 : -2 : 1), 
+(0 : -2 : 1) ]
+  exc=rats[9]: z[1] + 4*z[2]=0  comps=[ 1, 1, 2 ]  CM={ -36 }  matched=false
+    exact rational points on plane: [ (0 : 0 : 1), (8 : -2 : 1) ]
+  exc=rats[9]: z[1] + 3*z[2] - 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -600, -312 }  
+matched=true
+    exact rational points on plane: [ (2 : 0 : 1), (8 : -2 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -600> *]
+    proved component matches (component_idx, disc): [* <1, -600> *]
+  exc=rats[9]: z[1] - z[2] - 10*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -408 }  
+matched=false
+    exact rational points on plane: [ (2 : -8 : 1), (8 : -2 : 1) ]
+  exc=rats[9]: z[1] + 8*z[2] + 8*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -24 }  
+matched=false
+    exact rational points on plane: [ (0 : -1 : 1), (8 : -2 : 1) ]
+  exc=rats[9]: z[1] + 2*z[2] - 4*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -852, -372 }  
+matched=true
+    exact rational points on plane: [ (2 : 1 : 1), (8 : -2 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -852> *]
+    proved component matches (component_idx, disc): [* <1, -852> *]
+  exc=rats[9]: 2*z[1] + 7*z[2] - 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -60 }  
+matched=false
+    exact rational points on plane: [ (1 : 0 : 1), (8 : -2 : 1) ]
+  exc=rats[9]: z[1] - 8*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -168 }  matched=false
+    exact rational points on plane: [ (8 : -2 : 1), (0 : 1 : 0) ]
+All exceptional points geometrically covered: true
+All exceptional points CM-confirmed: true
+All exceptional points on a plane with a proved CM pair: true
+  2 confirmed plane(s)  (28.130 s)
+    { -600, -312 }   comps = [ 1, 1, 2 ]
+    { -852, -372 }   comps = [ 1, 1, 2 ]  <- published row
+=== N = 329 (genus 3) ===
+found CM point at discriminant -19
+found CM point at discriminant -91
+found CM point at discriminant -35
+Actual points: [ (-1/4 : -1/2 : 1), (0 : 1 : 0), (1 : 0 : 0), (0 : -1 : 1), (1 :
+1 : 0) ]
+Special points: 4
+
+=== LabelAndAnalyze for N=329 ===
+  disc = -91 -> rats[5] -> (1 : 1 : 0) (CM)
+  disc = -35 -> rats[4] -> (0 : -1 : 1) (CM)
+  disc = -19 -> rats[2] -> (0 : 1 : 0) (CM)
+  Cusp -> rats[3]
+Labelled 4 CM+cusp, 1 exceptional
+Proved: all 3 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
+  exceptional: rats[1] = (-1/4 : -1/2 : 1)
+Computing degree 2 CM points
+Done.
+Planes found: 4 (2 with algebraic CM match)
+  exc=rats[1]: 4*z[1] + z[3]=0  comps=[ 1, 1, 2 ]  CM={ -19 }  matched=false
+    exact rational points on plane: [ (-1/4 : -1/2 : 1), (0 : 1 : 0) ]
+  exc=rats[1]: 2*z[2] + z[3]=0  comps=[ 1, 1, 2 ]  CM={ -203, cusp }  
+matched=true
+    exact rational points on plane: [ (-1/4 : -1/2 : 1), (1 : 0 : 0) ]
+    confirmed component matches (component_idx, disc): [* <1, -203> *]
+    proved component matches (component_idx, disc): [* <1, -203> *]
+  exc=rats[1]: 2*z[1] + z[2] + z[3]=0  comps=[ 1, 1, 2 ]  CM={ -52, -35 }  
+matched=true
+    exact rational points on plane: [ (-1/4 : -1/2 : 1), (0 : -1 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -52> *]
+    proved component matches (component_idx, disc): [* <1, -52> *]
+  exc=rats[1]: 4*z[1] - 4*z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -91 }  
+matched=false
+    exact rational points on plane: [ (-1/4 : -1/2 : 1), (1 : 1 : 0) ]
+All exceptional points geometrically covered: true
+All exceptional points CM-confirmed: true
+All exceptional points on a plane with a proved CM pair: true
+  2 confirmed plane(s)  (9.770 s)
+    { -203, 0 }   comps = [ 1, 1, 2 ]
+    { -52, -35 }   comps = [ 1, 1, 2 ]  <- published row
+=== N = 430 (genus 3) ===
+found CM point at discriminant -20
+found CM point at discriminant -340
+found CM point at discriminant -280
+found CM point at discriminant -760
+found CM point at discriminant -180
+found CM point at discriminant -120
+Actual points: [ (1 : -1/2 : 1), (-3 : -2 : 1), (-2 : 1 : 0), (1 : 0 : 1), (1 : 
+0 : 0), (1 : 1 : 1), (1 : 1 : 0), (3/4 : 1/2 : 1) ]
+Special points: 7
+
+=== LabelAndAnalyze for N=430 ===
+  disc = -760 -> rats[3] -> (-2 : 1 : 0) (CM)
+  disc = -180 -> rats[1] -> (1 : -1/2 : 1) (CM)
+  disc = -120 -> rats[4] -> (1 : 0 : 1) (CM)
+  disc = -340 -> rats[2] -> (-3 : -2 : 1) (CM)
+  disc = -20 -> rats[6] -> (1 : 1 : 1) (CM)
+  disc = -280 -> rats[7] -> (1 : 1 : 0) (CM)
+  Cusp -> rats[5]
+Labelled 7 CM+cusp, 1 exceptional
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
+  exceptional: rats[8] = (3/4 : 1/2 : 1)
+Computing degree 2 CM points
+Done.
+Planes found: 7 (3 with algebraic CM match)
+  exc=rats[8]: 8*z[1] + 2*z[2] - 7*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -180 }  
+matched=false
+    exact rational points on plane: [ (1 : -1/2 : 1), (3/4 : 1/2 : 1) ]
+  exc=rats[8]: 2*z[1] - 3*z[2]=0  comps=[ 1, 1, 2 ]  CM={ -340 }  matched=false
+    exact rational points on plane: [ (-3 : -2 : 1), (3/4 : 1/2 : 1) ]
+  exc=rats[8]: 4*z[1] + 8*z[2] - 7*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -760 }  
+matched=false
+    exact rational points on plane: [ (-2 : 1 : 0), (3/4 : 1/2 : 1) ]
+  exc=rats[8]: 2*z[1] + z[2] - 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -220, -120 }  
+matched=true
+    exact rational points on plane: [ (1 : 0 : 1), (3/4 : 1/2 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -220> *]
+    proved component matches (component_idx, disc): [* <1, -220> *]
+  exc=rats[8]: 4*z[1] - 4*z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -280 }  
+matched=false
+    exact rational points on plane: [ (1 : 1 : 0), (3/4 : 1/2 : 1) ]
+  exc=rats[8]: 2*z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -820, cusp }  
+matched=true
+    exact rational points on plane: [ (1 : 0 : 0), (3/4 : 1/2 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -820> *]
+    proved component matches (component_idx, disc): [* <1, -820> *]
+  exc=rats[8]: 2*z[1] - z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -260, -20 }  
+matched=true
+    exact rational points on plane: [ (1 : 1 : 1), (3/4 : 1/2 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -260> *]
+    proved component matches (component_idx, disc): [* <1, -260> *]
+All exceptional points geometrically covered: true
+All exceptional points CM-confirmed: true
+All exceptional points on a plane with a proved CM pair: true
+  3 confirmed plane(s)  (28.320 s)
+    { -220, -120 }   comps = [ 1, 1, 2 ]  <- published row
+    { -820, 0 }   comps = [ 1, 1, 2 ]
+    { -260, -20 }   comps = [ 1, 1, 2 ]
+=== N = 455 (genus 3) ===
+found CM point at discriminant -91
+found CM point at discriminant -35
+found CM point at discriminant -40
+found CM point at discriminant -315
+found CM point at discriminant -595
+found CM point at discriminant -195
+Actual points: [ (0 : -1 : 1), (-1 : 1 : 0), (1/2 : -1/2 : 1), (-1 : -2/3 : 1), 
+(3/4 : 1/2 : 1), (1 : 0 : 1), (1 : 0 : 0), (0 : 1 : 0) ]
+Special points: 7
+
+=== LabelAndAnalyze for N=455 ===
+  disc = -91 -> rats[2] -> (-1 : 1 : 0) (CM)
+  disc = -35 -> rats[8] -> (0 : 1 : 0) (CM)
+  disc = -595 -> rats[6] -> (1 : 0 : 1) (CM)
+  disc = -40 -> rats[3] -> (1/2 : -1/2 : 1) (CM)
+  disc = -195 -> rats[1] -> (0 : -1 : 1) (CM)
+  disc = -315 -> rats[4] -> (-1 : -2/3 : 1) (CM)
+  Cusp -> rats[7]
+Labelled 7 CM+cusp, 1 exceptional
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
+  exceptional: rats[5] = (3/4 : 1/2 : 1)
+Computing degree 2 CM points
+Done.
+Planes found: 7 (2 with algebraic CM match)
+  exc=rats[5]: 2*z[1] - z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -819, -195 }  
+matched=true
+    exact rational points on plane: [ (0 : -1 : 1), (3/4 : 1/2 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -819> *]
+    proved component matches (component_idx, disc): [* <1, -819> *]
+  exc=rats[5]: 4*z[1] + 4*z[2] - 5*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -91 }  
+matched=false
+    exact rational points on plane: [ (-1 : 1 : 0), (3/4 : 1/2 : 1) ]
+  exc=rats[5]: 8*z[1] - 2*z[2] - 5*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -40 }  
+matched=false
+    exact rational points on plane: [ (1/2 : -1/2 : 1), (3/4 : 1/2 : 1) ]
+  exc=rats[5]: 4*z[1] - 3*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -35 }  matched=false
+    exact rational points on plane: [ (3/4 : 1/2 : 1), (0 : 1 : 0) ]
+  exc=rats[5]: 2*z[1] - 3*z[2]=0  comps=[ 1, 1, 2 ]  CM={ -315 }  matched=false
+    exact rational points on plane: [ (-1 : -2/3 : 1), (3/4 : 1/2 : 1) ]
+  exc=rats[5]: 2*z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ cusp }  matched=false
+    exact rational points on plane: [ (3/4 : 1/2 : 1), (1 : 0 : 0) ]
+  exc=rats[5]: 2*z[1] + z[2] - 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -595, -259 }  
+matched=true
+    exact rational points on plane: [ (3/4 : 1/2 : 1), (1 : 0 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -259> *]
+    proved component matches (component_idx, disc): [* <1, -259> *]
+All exceptional points geometrically covered: true
+All exceptional points CM-confirmed: true
+All exceptional points on a plane with a proved CM pair: true
+  2 confirmed plane(s)  (29.510 s)
+    { -819, -195 }   comps = [ 1, 1, 2 ]  <- published row
+    { -595, -259 }   comps = [ 1, 1, 2 ]
+=== N = 510 (genus 3) ===
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -36
+found CM point at discriminant -84
+found CM point at discriminant -240
+found CM point at discriminant -120
+Actual points: [ (4/3 : 5/3 : 1), (0 : 1/3 : 1), (8 : 3 : 1), (0 : 0 : 1), (1 : 
+0 : 0), (4 : -1 : 1), (2 : -1 : 1), (0 : 1 : 1) ]
+Special points: 7
+
+=== LabelAndAnalyze for N=510 ===
+  disc = -60 -> rats[1] -> (4/3 : 5/3 : 1) (CM)
+  disc = -36 -> rats[8] -> (0 : 1 : 1) (CM)
+  disc = -120 -> rats[7] -> (2 : -1 : 1) (CM)
+  disc = -240 -> rats[2] -> (0 : 1/3 : 1) (CM)
+  disc = -15 -> rats[6] -> (4 : -1 : 1) (CM)
+  disc = -84 -> rats[4] -> (0 : 0 : 1) (CM)
+  Cusp -> rats[5]
+Labelled 7 CM+cusp, 1 exceptional
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
+  exceptional: rats[3] = (8 : 3 : 1)
+Computing degree 2 CM points
+Done.
+Planes found: 7 (1 with algebraic CM match)
+  exc=rats[3]: z[1] - 5*z[2] + 7*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -60 }  
+matched=false
+    exact rational points on plane: [ (4/3 : 5/3 : 1), (8 : 3 : 1) ]
+  exc=rats[3]: z[1] - 3*z[2] + z[3]=0  comps=[ 1, 1, 2 ]  CM={ -240 }  
+matched=false
+    exact rational points on plane: [ (0 : 1/3 : 1), (8 : 3 : 1) ]
+  exc=rats[3]: z[1] - 4*z[2] + 4*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -36 }  
+matched=false
+    exact rational points on plane: [ (8 : 3 : 1), (0 : 1 : 1) ]
+  exc=rats[3]: 3*z[1] - 8*z[2]=0  comps=[ 1, 1, 2 ]  CM={ -84 }  matched=false
+    exact rational points on plane: [ (8 : 3 : 1), (0 : 0 : 1) ]
+  exc=rats[3]: 2*z[1] - 3*z[2] - 7*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -120 }  
+matched=false
+    exact rational points on plane: [ (8 : 3 : 1), (2 : -1 : 1) ]
+  exc=rats[3]: z[2] - 3*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -480, cusp }  
+matched=true
+    exact rational points on plane: [ (8 : 3 : 1), (1 : 0 : 0) ]
+    confirmed component matches (component_idx, disc): [* <1, -480> *]
+    proved component matches (component_idx, disc): [* <1, -480> *]
+  exc=rats[3]: z[1] - z[2] - 5*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -15 }  
+matched=false
+    exact rational points on plane: [ (8 : 3 : 1), (4 : -1 : 1) ]
+All exceptional points geometrically covered: true
+All exceptional points CM-confirmed: true
+All exceptional points on a plane with a proved CM pair: true
+  1 confirmed plane(s)  (59.430 s)
+    { -480, 0 }   comps = [ 1, 1, 2 ]  <- published row
+=== N = 137 (genus 4) ===
+found CM point at discriminant -19
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -11
+found CM point at discriminant -28
+found CM point at discriminant -16
+Actual points: [ (0 : 1 : 0 : 0), (3 : 2 : 1 : 1), (0 : 1 : 1 : 0), (1 : 2 : 0 :
+1), (3 : 2 : 2 : 1), (1 : 0 : 0 : 0), (1 : 1 : 0 : 1), (-1/8 : 3/4 : -1/2 : 1), 
+(2 : 1 : 1 : 0) ]
+Special points: 8
+
+=== LabelAndAnalyze for N=137 ===
+  disc = -4 -> rats[5] -> (3 : 2 : 2 : 1) (CM)
+  disc = -11 -> rats[7] -> (1 : 1 : 0 : 1) (CM)
+  disc = -7 -> rats[9] -> (2 : 1 : 1 : 0) (CM)
+  disc = -8 -> rats[1] -> (0 : 1 : 0 : 0) (CM)
+  disc = -19 -> rats[2] -> (3 : 2 : 1 : 1) (CM)
+  disc = -16 -> rats[4] -> (1 : 2 : 0 : 1) (CM)
+  disc = -28 -> rats[3] -> (0 : 1 : 1 : 0) (CM)
+  Cusp -> rats[6]
+Labelled 8 CM+cusp, 1 exceptional
+Proved: all 7 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
+  exceptional: rats[8] = (-1/8 : 3/4 : -1/2 : 1)
+Computing degree 2 CM points
+Done.
+  AlgebraicDeg2Matches: component 1 has 1 exact points (expected 2), marking 
+field-matching discs inconclusive
+  AlgebraicDeg2Matches: component 1 has 1 exact points (expected 2), marking 
+field-matching discs inconclusive
+  AlgebraicDeg2Matches: component 2 has 1 exact points (expected 2), marking 
+field-matching discs inconclusive
+Planes found: 7 (5 with algebraic CM match)
+  exc=rats[8]: 4*z[1] - 9*z[3] - 4*z[4]=0  comps=[ 1, 1, 1, 1, 2 ]  CM={ -16, 
+-11, -8 }  matched=false
+    exact rational points on plane: [ (0 : 1 : 0 : 0), (1 : 2 : 0 : 1), (1 : 1 :
+0 : 1), (-1/8 : 3/4 : -1/2 : 1) ]
+  exc=rats[8]: 2*z[2] - z[3] - 2*z[4]=0  comps=[ 1, 1, 1, 1, 2 ]  CM={ -32, -11,
+-4, cusp }  matched=true
+    exact rational points on plane: [ (3 : 2 : 2 : 1), (1 : 0 : 0 : 0), (1 : 1 :
+0 : 1), (-1/8 : 3/4 : -1/2 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -32> *]
+    proved component matches (component_idx, disc): [* <1, -32> *]
+  exc=rats[8]: 4*z[2] - 4*z[3] - 5*z[4]=0  comps=[ 1, 1, 1, 1, 2 ]  CM={ -28, 
+-7, cusp }  matched=false
+    exact rational points on plane: [ (0 : 1 : 1 : 0), (1 : 0 : 0 : 0), (-1/8 : 
+3/4 : -1/2 : 1), (2 : 1 : 1 : 0) ]
+  exc=rats[8]: 2*z[1] + z[2] - 5*z[3] - 3*z[4]=0  comps=[ 1, 1, 1, 1, 2 ]  CM={ 
+-112, -19, -11, -7 }  matched=true
+    exact rational points on plane: [ (3 : 2 : 1 : 1), (1 : 1 : 0 : 1), (-1/8 : 
+3/4 : -1/2 : 1), (2 : 1 : 1 : 0) ]
+    confirmed component matches (component_idx, disc): [* <1, -112> *]
+    proved component matches (component_idx, disc): [* <1, -112> *]
+  exc=rats[8]: 2*z[1] - 5*z[2] + 4*z[4]=0  comps=[ 1, 1, 2, 2 ]  CM={ -427, -19,
+-4 }  matched=true
+    exact rational points on plane: [ (3 : 2 : 1 : 1), (3 : 2 : 2 : 1), (-1/8 : 
+3/4 : -1/2 : 1) ]
+    confirmed component matches (component_idx, disc): [* <2, -427> *]
+    proved component matches (component_idx, disc): [* <2, -427> *]
+  exc=rats[8]: 2*z[1] - 3*z[2] - z[3] + 2*z[4]=0  comps=[ 1, 1, 2, 2 ]  CM={ 
+-72, -7, -4 }  matched=true
+    exact rational points on plane: [ (3 : 2 : 2 : 1), (-1/8 : 3/4 : -1/2 : 1), 
+(2 : 1 : 1 : 0) ]
+    confirmed component matches (component_idx, disc): [* <2, -72> *]
+    proved component matches (component_idx, disc): [* <2, -72> *]
+  exc=rats[8]: 2*z[3] + z[4]=0  comps=[ 1, 1, 2, 2 ]  CM={ -112, -8, cusp }  
+matched=true
+    exact rational points on plane: [ (0 : 1 : 0 : 0), (1 : 0 : 0 : 0), (-1/8 : 
+3/4 : -1/2 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -112> *]
+    proved component matches (component_idx, disc): [* <1, -112> *]
+All exceptional points geometrically covered: true
+All exceptional points CM-confirmed: true
+All exceptional points on a plane with a proved CM pair: true
+  5 confirmed plane(s)  (8.090 s)
+    { -32, -11, -4, 0 }   comps = [ 1, 1, 1, 1, 2 ]  <- published row
+    { -112, -19, -11, -7 }   comps = [ 1, 1, 1, 1, 2 ]
+    { -427, -19, -4 }   comps = [ 1, 1, 2, 2 ]
+    { -72, -7, -4 }   comps = [ 1, 1, 2, 2 ]
+    { -112, -8, 0 }   comps = [ 1, 1, 2, 2 ]
+=== N = 311 (genus 4) ===
+found CM point at discriminant -19
+found CM point at discriminant -43
+found CM point at discriminant -11
+Actual points: [ (1 : 0 : 1 : 0), (0 : 0 : 0 : 1), (8 : 4 : 2 : 1), (1 : 1 : 0 :
+1), (1 : 0 : 0 : 0) ]
+Special points: 4
+
+=== LabelAndAnalyze for N=311 ===
+  disc = -11 -> rats[4] -> (1 : 1 : 0 : 1) (CM)
+  disc = -43 -> rats[2] -> (0 : 0 : 0 : 1) (CM)
+  disc = -19 -> rats[1] -> (1 : 0 : 1 : 0) (CM)
+  Cusp -> rats[5]
+Labelled 4 CM+cusp, 1 exceptional
+Proved: all 3 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
+  exceptional: rats[3] = (8 : 4 : 2 : 1)
+Computing degree 2 CM points
+Done.
+Planes found: 1 (1 with algebraic CM match)
+  exc=rats[3]: -z[1] + z[2] + z[3] + 2*z[4]=0  comps=[ 1, 1, 2, 2 ]  CM={ -232, 
+-123, -19 }  matched=true
+    source_discs={ -232 }  confirmed_source_discs={ -232 }
+    exact rational points on plane: [ (1 : 0 : 1 : 0), (8 : 4 : 2 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -232>, <2, -123> 
+*]
+    proved component matches (component_idx, disc): [* <1, -232>, <2, -123> *]
+All exceptional points geometrically covered: true
+All exceptional points CM-confirmed: true
+All exceptional points on a plane with a proved CM pair: true
+  1 confirmed plane(s)  (6.710 s)
+    { -232, -123, -19 }   comps = [ 1, 1, 2, 2 ]  <- published row
+=== N = 370 (genus 4) ===
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -36
+found CM point at discriminant -40
+found CM point at discriminant -340
+found CM point at discriminant -280
+found CM point at discriminant -120
+Actual points: [ (0 : -1 : -2 : 1), (2/3 : 1/3 : 0 : 1), (0 : -1 : 0 : 1), (-2 :
+3 : 0 : 1), (0 : 0 : -1 : 1), (1 : 0 : 1 : 0), (-2 : 1 : -2 : 1), (1 : 0 : 0 : 
+0), (25 : 9 : 3 : 1), (-16/15 : -7/3 : -2/5 : 1) ]
+Special points: 9
+
+=== LabelAndAnalyze for N=370 ===
+  disc = -4 -> rats[10] -> (-16/15 : -7/3 : -2/5 : 1) (CM)
+  disc = -36 -> rats[2] -> (2/3 : 1/3 : 0 : 1) (CM)
+  disc = -120 -> rats[3] -> (0 : -1 : 0 : 1) (CM)
+  disc = -100 -> rats[6] -> (1 : 0 : 1 : 0) (CM)
+  disc = -40 -> rats[5] -> (0 : 0 : -1 : 1) (CM)
+  disc = -340 -> rats[4] -> (-2 : 3 : 0 : 1) (CM)
+  disc = -16 -> rats[1] -> (0 : -1 : -2 : 1) (CM)
+  disc = -280 -> rats[7] -> (-2 : 1 : -2 : 1) (CM)
+  Cusp -> rats[8]
+Labelled 9 CM+cusp, 1 exceptional
+Proved: all 8 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
+  exceptional: rats[9] = (25 : 9 : 3 : 1)
+Computing degree 2 CM points
+Done.
+Planes found: 5 (1 with algebraic CM match)
+  exc=rats[9]: z[2] - 2*z[3] - 3*z[4]=0  comps=[ 1, 1, 1, 1, 2 ]  CM={ -340, 
+-260, -16, cusp }  matched=true
+    exact rational points on plane: [ (0 : -1 : -2 : 1), (-2 : 3 : 0 : 1), (1 : 
+0 : 0 : 0), (25 : 9 : 3 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -260> *]
+    proved component matches (component_idx, disc): [* <1, -260> *]
+  exc=rats[9]: 13*z[1] - 17*z[2] - 43*z[3] - 43*z[4]=0  comps=[ 1, 1, 1, 1, 2 ] 
+CM={ -280, -40, -4 }  matched=false
+    exact rational points on plane: [ (0 : 0 : -1 : 1), (-2 : 1 : -2 : 1), (25 :
+9 : 3 : 1), (-16/15 : -7/3 : -2/5 : 1) ]
+  exc=rats[9]: 3*z[2] - 10*z[3] + 3*z[4]=0  comps=[ 1, 1, 1, 1, 2 ]  CM={ -120, 
+-4, cusp }  matched=false
+    exact rational points on plane: [ (0 : -1 : 0 : 1), (1 : 0 : 0 : 0), (25 : 9
+: 3 : 1), (-16/15 : -7/3 : -2/5 : 1) ]
+  exc=rats[9]: z[1] - 2*z[2] - z[3] - 4*z[4]=0  comps=[ 1, 1, 1, 1, 2 ]  CM={ 
+-100, -16, -4 }  matched=false
+    exact rational points on plane: [ (0 : -1 : -2 : 1), (1 : 0 : 1 : 0), (25 : 
+9 : 3 : 1), (-16/15 : -7/3 : -2/5 : 1) ]
+  exc=rats[9]: z[1] + z[2] - 11*z[3] - z[4]=0  comps=[ 1, 1, 1, 1, 2 ]  CM={ 
+-340, -36, -4 }  matched=false
+    exact rational points on plane: [ (2/3 : 1/3 : 0 : 1), (-2 : 3 : 0 : 1), (25
+: 9 : 3 : 1), (-16/15 : -7/3 : -2/5 : 1) ]
+All exceptional points geometrically covered: true
+All exceptional points CM-confirmed: true
+All exceptional points on a plane with a proved CM pair: true
+  1 confirmed plane(s)  (36.950 s)
+    { -340, -260, -16, 0 }   comps = [ 1, 1, 1, 1, 2 ]  <- published row
+=== N = 399 (genus 4) ===
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -147
+found CM point at discriminant -75
+found CM point at discriminant -483
+found CM point at discriminant -1995
+Actual points: [ (-1 : 0 : 1 : 0), (21/166 : 167/83 : -29/166 : 1), (1 : 0 : 0 :
+0), (1/2 : 1 : -1/2 : 1), (0 : 1 : 1 : 1), (3 : 1 : 2 : 1), (1 : 3/2 : 1 : 1), 
+(-2 : 2 : 1 : 0), (5 : -3/2 : 1 : 0), (0 : 1 : 1/2 : 1) ]
+Special points: 9
+
+=== LabelAndAnalyze for N=399 ===
+  disc = -147 -> rats[10] -> (0 : 1 : 1/2 : 1) (CM)
+  disc = -12 -> rats[4] -> (1/2 : 1 : -1/2 : 1) (CM)
+  disc = -27 -> rats[5] -> (0 : 1 : 1 : 1) (CM)
+  disc = -483 -> rats[8] -> (-2 : 2 : 1 : 0) (CM)
+  disc = -75 -> rats[7] -> (1 : 3/2 : 1 : 1) (CM)
+  disc = -1995 -> rats[6] -> (3 : 1 : 2 : 1) (CM)
+  disc = -48 -> rats[1] -> (-1 : 0 : 1 : 0) (CM)
+  disc = -3 -> rats[2] -> (21/166 : 167/83 : -29/166 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 9 CM+cusp, 1 exceptional
+Proved: all 8 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
+  exceptional: rats[9] = (5 : -3/2 : 1 : 0)
+Computing degree 2 CM points
+Done.
+  CoplanaritySearch1: dropping plane [ 1, 4, 1, -8 ]: tangent to X at the 
+exceptional point rats[9]
+Planes found: 2 (1 with algebraic CM match)
+  exc=rats[9]: 4*z[2] + 6*z[3] - 7*z[4]=0  comps=[ 1, 1, 1, 1, 2 ]  CM={ -147, 
+-3, cusp }  matched=false
+    exact rational points on plane: [ (21/166 : 167/83 : -29/166 : 1), (1 : 0 : 
+0 : 0), (5 : -3/2 : 1 : 0), (0 : 1 : 1/2 : 1) ]
+  exc=rats[9]: z[1] + 2*z[2] - 2*z[3] - z[4]=0  comps=[ 1, 1, 1, 1, 2 ]  CM={ 
+-1995, -483, -147, -84 }  matched=true
+    exact rational points on plane: [ (3 : 1 : 2 : 1), (-2 : 2 : 1 : 0), (5 : 
+-3/2 : 1 : 0), (0 : 1 : 1/2 : 1) ]
+    confirmed component matches (component_idx, disc): [* <1, -84> *]
+    proved component matches (component_idx, disc): [* <1, -84> *]
+All exceptional points geometrically covered: true
+All exceptional points CM-confirmed: true
+All exceptional points on a plane with a proved CM pair: true
+  1 confirmed plane(s)  (38.680 s)
+    { -1995, -483, -147, -84 }   comps = [ 1, 1, 1, 1, 2 ]  <- published row
+
+
+%% ---- LaTeX, paste into the paper ----
+
+\begin{table}[ht]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{ccl@{\hspace{2.5em}}ccl}
+\toprule
+$N$ & $g$ & Collinearity & $N$ & $g$ & Collinearity \\
+\midrule
+$178$ & $3$ & $-136$, $-72$              & $329$ & $3$ & $-203$, cusp \\
+      &     & $-180$, $-36$              &       &     & $-52$, 
+$-35$$^{\dagger}$ \\
+      &     & $-388$, $-40$$^{\dagger}$  & $430$ & $3$ & $-220$, 
+$-120$$^{\dagger}$ \\
+      &     & $-292$, $-100$             &       &     & $-820$, cusp \\
+      &     & $-64$, cusp                &       &     & $-260$, $-20$ \\
+$183$ & $3$ & $-483$, $-75$$^{\dagger}$  & $455$ & $3$ & $-819$, 
+$-195$$^{\dagger}$ \\
+      &     & $-408$, $-48$              &       &     & $-595$, $-259$ \\
+$246$ & $3$ & $-564$, $-36$              & $510$ & $3$ & $-480$, 
+cusp$^{\dagger}$ \\
+      &     & $-264$, $-168$$^{\dagger}$ & $137$ & $4$ & $-32$, $-11$, $-4$, 
+cusp$^{\dagger}$ \\
+      &     & $-39$, $-20$               &       &     & $-112$, $-19$, $-11$, 
+$-7$ \\
+$290$ & $3$ & $-1060$, $-180$            &       &     & $-427$, $-19$, $-4$ \\
+      &     & $-64$, $-24$$^{\dagger}$   &       &     & $-72$, $-7$, $-4$ \\
+      &     & $-1240$, $-100$            &       &     & $-112$, $-8$, cusp \\
+$310$ & $3$ & $-55$, cusp$^{\dagger}$    & $311$ & $4$ & $-232$, $-123$, 
+$-19$$^{\dagger}$ \\
+      &     & $-136$, $-120$             & $370$ & $4$ & $-340$, $-260$, $-16$, 
+cusp$^{\dagger}$ \\
+      &     & $-840$, $-15$              & $399$ & $4$ & $-1995$, $-483$, 
+$-147$, $-84$$^{\dagger}$ \\
+$318$ & $3$ & $-600$, $-312$             &       &     &  \\
+      &     & $-852$, $-372$$^{\dagger}$ &       &     &  \\
+\bottomrule
+\end{tabular}
+\caption{Every confirmed special hyperplane through an exceptional
+point of $X_0^*(N)$ in genus $3$ and $4$, computed at
+$\texttt{eval\_prec} = 7000$.  Each collinearity is listed by the CM
+discriminants (and the cusp, where it occurs) of the special divisor
+cut out.  A dagger marks the plane recorded in
+Tables~\ref{tab:exceptional_points_genus_3}
+and~\ref{tab:exceptional_points_genus_4}.}
+\label{tab:all_planes}
+\end{table}

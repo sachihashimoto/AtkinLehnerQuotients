@@ -14,6 +14,10 @@
 //                PlaceIsProvedCM(plc, X, fs_cm, Cs, M, D, ell_pts)   exact
 //                    proof that a place of X is CM of discriminant D; the
 //                    fiber functions call it on every numerical match
+//                CertifyTripleCoverMap(pi, X, E, fs, M, c)   exact proof that
+//                    pi is the degree-3 cover with pullback differential c*h;
+//                    run over every cached map by
+//                    scripts/certify_triple_cover_maps.m
 //
 // Load this file directly; it loads src/AtkinLehner.m itself.
 
@@ -187,6 +191,69 @@ procedure SaveTripleCoverMap(M, lab, E, c, pi)
     WriteCacheFileAtomic(MapCachePath(M, lab), body,
         Sprintf("[cache] saved triple-cover map for (M=%o, %o)\n", M, lab));
 end procedure;
+
+// ---------------------------------------------------------------------------
+// Exact check that pi : X -> E is the triple cover with pullback differential
+// pi^* omega_E = c * h dq/q, h = sum_(e | M/d) e f(q^e), f the newform of E.
+// The search finds pi by fitting q-expansions, and a cached map is only checked
+// for its target label on load, so this is what makes a map trustworthy.
+//
+//   1. pi lands on E: E's equation, evaluated at the defining polynomials of
+//      pi, lies in the ideal of X.
+//   2. deg pi = expected_deg.
+//   3. The pullback differential is c * h dq/q.  Pulled back to X_0(M) it is a
+//      holomorphic differential (pi is a morphism, since X is smooth), so both
+//      sides are weight 2 cusp forms on Gamma_0(M), and agreement through the
+//      Sturm bound proves them equal.
+//
+// Two maps with the same pullback differential differ by a translation of E,
+// so 3 fixes the fibers of pi.  The q-expansions of the coordinates are those
+// of fs (x = f_(g-1)/f_g and y = D(x)/f_g on a hyperelliptic model), so the
+// check relies on X being the model those forms satisfy, which
+// StarModelWithForms certifies by its own Sturm-bound check.
+//
+// Returns ok and, when ok is false, a reason naming the failed step.
+// ---------------------------------------------------------------------------
+function CertifyTripleCoverMap(pi, X, E, fs, M, c : expected_deg := 3)
+    polys := DefiningPolynomials(pi);
+    if not Evaluate(DefiningPolynomial(E), polys) in Ideal(X) then
+        return false, Sprintf("M = %o: the image of pi does not lie on %o", M, CremonaReference(E));
+    end if;
+    deg := Degree(pi);
+    if deg ne expected_deg then
+        return false, Sprintf("M = %o: pi has degree %o, expected %o", M, deg, expected_deg);
+    end if;
+
+    L<q> := LaurentSeriesRing(Rationals());
+    g := #fs;
+    if IsHyperellipticX0Nstar(M) then
+        fg1 := L ! fs[g - 1];
+        fgg := L ! fs[g];
+        subs := [fg1 / fgg, (q*Derivative(fg1)*fgg - fg1*q*Derivative(fgg)) / fgg^3, L ! 1];
+    else
+        subs := [L ! f : f in fs];
+    end if;
+    vals := [Evaluate(p, subs) : p in polys];
+    xq := vals[1] / vals[3];
+    yq := vals[2] / vals[3];
+    a1, _, a3 := Explode(aInvariants(E));
+    pullback := q*Derivative(xq) / (2*yq + a1*xq + a3);
+
+    B := ModularSturmBound(M, 2);
+    fE := L ! qExpansion(ModularForm(E), B + 2);
+    d := Conductor(E);
+    h := &+[L | e * Evaluate(fE, q^e) : e in Divisors(ExactQuotient(M, d))];
+    delta := pullback - c*h;
+    if AbsolutePrecision(delta) le B then
+        return false, Sprintf("M = %o: pullback known to q^%o, below the Sturm bound %o; use more terms",
+            M, AbsolutePrecision(delta), B);
+    end if;
+    if Valuation(delta) le B then
+        return false, Sprintf("M = %o: pullback differs from c*h at q^%o (Sturm bound %o)",
+            M, Valuation(delta), B);
+    end if;
+    return true, "";
+end function;
 
 // ---------------------------------------------------------------------------
 // Extend(pi) cache.  Extend resolves pi's base locus so it can be evaluated
