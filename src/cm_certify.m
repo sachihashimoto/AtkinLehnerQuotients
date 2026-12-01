@@ -14,6 +14,9 @@
 //                CertifyHyperellipticCMPoint(N, fs, Cs, pt, form, e)
 //                CertifyHyperellipticCMPoints(N, fs, Cs, G, R, chart, forms, hdeg, e)
 //                CMHeightBounds(N, fs, Cs, form, e)
+//                CertifyNonvanishingAtCM(N, fs, Cs, P, form, e)
+//                CertifyNoCommonHyperplane(rows)
+//                CMPointDiscs(N, fs, Cs, form, e)
 //                DeligneConstants(fs, N)
 //                CMStabilizerOrder(form, N)
 //
@@ -551,4 +554,81 @@ function CertifyHyperellipticCMPoint(N, fs, Cs, pt, form, e : Prec := 128)
         return CertifyHyperellipticCMPoints(N, fs, Cs, Z*XX - X*ZZ, (Y/Z^3)*ZZ^3, 2, [form], 1, e : Prec := Prec);
     end if;
     return CertifyHyperellipticCMPoints(N, fs, Cs, ZZ, (Y/X^3)*XX^3, 1, [form], 1, e : Prec := Prec);
+end function;
+
+// ---------------------------------------------------------------------------
+// Nonvanishing.  A disc enclosing a value and missing 0 proves the value is
+// nonzero.  Unlike the vanishing tests above this needs no integrality, only
+// the value discs, so it holds at any precision that separates the value from
+// 0.  Used to rule out candidate special hyperplanes: a point off a hyperplane,
+// or points that lie on no common hyperplane.
+// ---------------------------------------------------------------------------
+
+// Disc enclosing P(v_1, ..., v_g) for the discs vals, P with rational
+// coefficients.
+function PolyDisc(P, vals, p)
+    z := <0/1, 0/1, 0/1>;
+    cs := Coefficients(P); ms := Monomials(P);
+    for t in [1..#cs] do
+        w := <1/1, 0/1, 0/1>;
+        ex := Exponents(ms[t]);
+        for i in [1..#ex] do
+            for k in [1..ex[i]] do w := CBMul(w, vals[i], p); end for;
+        end for;
+        z := CBAdd(z, CBScale(Rationals()!cs[t], w));
+    end for;
+    return z;
+end function;
+
+// Discs for a coordinate vector of the canonical image of the CM point given by
+// `form`: f^[e](tau), which is proportional to (f_1(tau) : ... : f_g(tau)) away
+// from elliptic points and replaces it at a point of stabilizer order e.
+// ok = false if e is not the exact stabilizer order or the series is too short.
+function CMPointDiscs(N, fs, Cs, form, e : Prec := 128)
+    if CMStabilizerOrder(form, N) ne e then return false, []; end if;
+    ok, vals := CMValueDiscs(N, fs, Cs, form, e, Prec);
+    return ok, vals;
+end function;
+
+// Proves P(phi(x)) != 0 for the CM point x given by `form` of elliptic order e,
+// that is, phi(x) does not lie on the hypersurface P = 0.  P homogeneous.
+function CertifyNonvanishingAtCM(N, fs, Cs, P, form, e : Prec := 128)
+    error if not IsHomogeneous(P), "CertifyNonvanishingAtCM: polynomial is not homogeneous";
+    ok, vals := CMPointDiscs(N, fs, Cs, form, e : Prec := Prec);
+    if not ok then return false; end if;
+    return CBAbsLower(PolyDisc(P, vals, Prec), Prec) gt 0;
+end function;
+
+// Disc enclosing the determinant of a square matrix of discs, by expansion
+// along the first row.  Exact zero entries are skipped.
+function DiscDeterminant(M, p)
+    n := #M;
+    if n eq 1 then return M[1][1]; end if;
+    z := <0/1, 0/1, 0/1>;
+    for j in [1..n] do
+        if M[1][j] eq <0, 0, 0> then continue; end if;
+        minor := [[M[i][k] : k in [1..n] | k ne j] : i in [2..n]];
+        t := CBMul(M[1][j], DiscDeterminant(minor, p), p);
+        z := CBAdd(z, IsOdd(j) select t else CBScale(-1, t));
+    end for;
+    return z;
+end function;
+
+// Proves that the points `rows` of P^(g-1) lie on no common hyperplane, by
+// finding g of them whose coordinate vectors have a determinant provably
+// nonzero.  A row is either a sequence of g rationals (a rational point) or a
+// sequence of g discs <x, y, r> from CMPointDiscs (a CM point, possibly of
+// higher degree); pass a list [* *] when the two kinds are mixed.  false means
+// "not proved", not "coplanar".
+function CertifyNoCommonHyperplane(rows : Prec := 128)
+    g := #rows[1];
+    error if exists{r : r in rows | #r ne g}, "CertifyNoCommonHyperplane: rows of different lengths";
+    if #rows lt g then return false; end if;
+    discs := [Type(r[1]) eq Tup select r else [<Rationals()!c, 0/1, 0/1> : c in r] : r in rows];
+    for S in Subsets({1..#rows}, g) do
+        if CBAbsLower(DiscDeterminant([discs[i] : i in Sort(Setseq(S))], Prec), Prec) gt 0 then
+            return true;
+        end if;
+    end for;
+    return false;
 end function;
