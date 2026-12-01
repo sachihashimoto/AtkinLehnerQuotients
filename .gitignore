@@ -10,3 +10,6 @@ tests/logs/
 
 # Local agent/tool state, not part of the project.
 .claude/
+
+# Python bytecode.
+__pycache__/
