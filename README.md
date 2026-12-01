@@ -160,7 +160,8 @@ tests/run.sh <name>          # one suite, with its output streamed
 `--slow` means *also* run the slow suites, not *only* the slow ones. Three
 suites account for nearly all of the runtime — `test_311_jmap`,
 `test_find_examples`, and `test_degree_formula` — and are excluded from the
-default run. They are listed in `SLOW_SUITES` at the top of `tests/run.sh`.
+default run, together with `test_hnf_point_search` (about 40 s; it builds three
+levels from scratch). They are listed in `SLOW_SUITES` at the top of `tests/run.sh`.
 
 `test_311_jmap` dominates: it alone is ~31 min of the ~43 min total, because of
 the genus-26 pullbacks it does on X_0(311). Everything else put together is
@@ -185,7 +186,7 @@ magma -b tests/test_cm_points.m
 
 ## Repository layout
 
-- `src/`: the 14 core libraries, plus `AtkinLehner.m`, which loads 12 of them in the required order. The other two load separately: `triple_covers.m` (which loads `AtkinLehner.m` itself) and `hnf_canonical.m` (load it after `AtkinLehner.m`).
+- `src/`: the 14 core libraries, plus `AtkinLehner.m`, which loads 13 of them in the required order. The other one, `triple_covers.m`, loads `AtkinLehner.m` itself.
 - `scripts/`: 13 standalone scripts for generating models, running point searches, building triple covers, computing automorphism groups, and producing the paper's tables. See the table below. The tenth file, `cm_terms_overrides.m`, is a lookup table that two of the scripts load, not a script itself.
 - `tests/`: the test suites, plus `tests/assertions.m` (the shared assertion procedures every suite loads) and `tests/run.sh` (the runner). See "Running the tests" below.
 - `data/`: reference models of X₀(N)\* in the canonical saturated-HNF basis, one file per genus (`genus3_models.m`-`genus8_models.m`) with one entry per squarefree level of that genus; the degree-3 cover classification table (`triple_cover_classification.txt`); and cached data for triple-cover maps and forms (`data/starmodels/`).

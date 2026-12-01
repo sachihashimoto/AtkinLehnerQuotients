@@ -19,4 +19,5 @@ load "src/classify_covers.m";
 load "src/fields_of_definition.m";
 load "src/cm_certify.m";
 load "src/labeling.m";
+load "src/hnf_canonical.m";   // needed by point_search.m (HNF := true)
 load "src/point_search.m";
