@@ -2,7 +2,9 @@
 // Tests for the exact CM certificates in src/cm_certify.m.
 // Run: tests/run.sh test_cm_certify
 //
-// The mathematics is in notes/cm_integrality.tex. Expected values come from
+// The certificates rest on: for squarefree N and h in M_k(Gamma_0(N)) with
+// integral q-expansion and h|_k w_N = +-h, (N^(k/2) h(tau))^12 / Delta(tau)^k
+// is an algebraic integer at every CM point tau. Expected values come from
 // Magma's own real arithmetic (for the ball functions) and from the point
 // search and the existing floating-point labeling (for the CM points), never
 // from this module.
@@ -47,6 +49,7 @@ for N in [137, 311, 178] do
 end for;
 
 printf "\n=== Rational CM points are proved, level by level ===\n";
+rat_orders := {Integers()|};
 for N in [137, 311, 178] do
     rats, X, fs := point_search_X0Nstar(N, 1000);
     discs := Keys(RationalCMDiscs(N));
@@ -69,6 +72,7 @@ for N in [137, 311, 178] do
     for d in discs do
         forms := CMOrbitForms(d, N);
         e := EllipticOrderOfDisc(d, ell_pts);
+        if #d2i[d] gt 0 then Include(~rat_orders, e); end if;
         for k in [1..#forms] do
             ok, hb := CMHeightBounds(N, fs, Cs, forms[k], e);
             P := Eltseq(rats[d2i[d][k]]);
@@ -90,6 +94,11 @@ for N in [137, 311, 178] do
     printf "N=%o: %o of %o rational points are proved CM; the rest are %o\n", N, #proved, #rats,
         [j : j in [1..#rats] | j notin proved];
 end for;
+
+// The constant grows with the weight 2e, so a proved point with e >= 2 on a
+// canonical model shows the elliptic case is within reach.
+AssertEqual(~results, exists{e : e in rat_orders | e ge 2}, true,
+    Sprintf("N=137, 311, 178: a rational CM point with e >= 2 is proved (orders %o)", rat_orders));
 
 printf "\n=== A plane through a conjugate pair (N=311, D=-123) ===\n";
 N := 311;
@@ -201,5 +210,16 @@ ok := CMHeightBounds(N, fs, Cs, form, e0);
 AssertEqual(~results, ok, true, "N=137 D=-19: height bounds with the true order");
 ok := CMHeightBounds(N, fs, Cs, form, e0 + 1);
 AssertEqual(~results, ok, false, "N=137 D=-19: a wrong order is refused");
+
+printf "\n=== The constant in the integrality statement ===\n";
+// c_{N,k} = N^(k/2), written out by hand.
+AssertEqual(~results, DenominatorConstant(67, 2), 67, "DenominatorConstant(67, 2)");
+AssertEqual(~results, DenominatorConstant(30, 2), 30, "DenominatorConstant(30, 2)");
+AssertEqual(~results, DenominatorConstant(6, 4), 36, "DenominatorConstant(6, 4)");
+AssertEqual(~results, DenominatorConstant(35, 6), 35^3, "DenominatorConstant(35, 6)");
+// N = 137, s0 = 2, form [137, 15, 1] (Delta = 4*137 - 225 = 323), e = 1,
+// U = L = 1: c^2 * (323/(4*137^2)) = 137^2 * 323/(4*137^2) = 323/4.
+AssertEqual(~results, NuPowerUpper(137, [137, 15, 1], 1, 1, 1), 323/4,
+    "N=137, weight 2: NuPowerUpper by hand");
 
 Report(~results, "test_cm_certify");

@@ -1,12 +1,14 @@
 // src/cm_certify.m
 //
 // Proofs, in exact rational arithmetic, about the images of CM points on the
-// canonical model of X_0(N)*, or on its genus 2 model y^2 = P(x). The mathematics is in notes/cm_integrality.tex:
-// for an integral star form F and a CM point tau the number
-//     nu_F(tau)^sigma_0(N)
-// is the root of a rational integer when the point is rational, so an upper
-// bound below 1 proves F vanishes there, and an upper bound in general bounds
-// the height of the point.
+// canonical model of X_0(N)*, or on its genus 2 model y^2 = P(x). For an
+// integral star form F of weight k and a CM point tau the number
+//     nu_F(tau)^sigma_0(N) = c_{N,k}^s0 Im(tau)^(k s0/2) |F(tau)|^s0 / L(tau)^(k/2)
+// is a 12th root of the absolute value of an algebraic integer in the field of
+// the point, so a bound below 1 for its norm proves F vanishes there, and for
+// a rational point it bounds the height. c_{N,k} = N^(k/2) (DenominatorConstant);
+// at an elliptic point of order e the same holds with F^[e] in place of F and
+// k = 2e.
 //
 // Entry points:  CertifyRationalCMPoint(N, fs, Cs, P, form, e)
 //                CertifyVanishingAtCM(N, fs, Cs, mvec, forms, e)
@@ -150,7 +152,8 @@ function CosSinBalls(x, p)
 end function;
 
 // ---------------------------------------------------------------------------
-// Fourier coefficient bound (notes, Proposition 4.2)
+// Fourier coefficient bound |a_n(f_i)| <= C_i sigma_0(n) sqrt(n), from Deligne's
+// bound for the Hecke eigenforms
 // ---------------------------------------------------------------------------
 
 function HeckeMatrixOnStarForms(fs, ell, ncoef)
@@ -317,23 +320,39 @@ function CMBasisValues(fs, form, e, m, p)
     return sums, tail;
 end function;
 
-// Rational upper bound for nu^sigma_0(N), where U bounds |F^[e](tau)| above
-// and L bounds prod ||eta||(d tau)^4 below. Uses that sigma_0(N) is even.
-// For a polynomial of degree m in the forms, pass e*m in place of e.
+// c_{N,k} = N^(k/2): for N squarefree and h in M_k(Gamma_0(N)) with integral
+// q-expansion and h|_k w_N = +-h, (c_{N,k} h)^12 / Delta^k is integral over
+// Z[j], so its value at a CM point is an algebraic integer. k is even here:
+// k = 2e times a degree.
+function DenominatorConstant(N, k)
+    error if IsOdd(k), Sprintf("DenominatorConstant: odd weight %o", k);
+    return N^(k div 2);
+end function;
+
+// Rational upper bound for nu^sigma_0(N) = c_{N,2e}^s0 Im(tau)^(e s0) |F^[e](tau)|^s0 / L^e,
+// where U bounds |F^[e](tau)| above and L bounds prod ||eta||(d tau)^4 below.
+// Uses that sigma_0(N) is even. For a polynomial of degree m in the forms,
+// pass e*m in place of e.
 function NuPowerUpper(N, form, e, U, L)
     s0 := NumberOfDivisors(N);
     error if IsOdd(s0), "NuPowerUpper: level 1 is not supported";
     Delta := 4*form[1]*form[3] - form[2]^2;
-    return N^((e*s0) div 2)*(Delta/(4*form[1]^2))^((e*s0) div 2)*U^s0/L^e;
+    return DenominatorConstant(N, 2*e)^s0*(Delta/(4*form[1]^2))^((e*s0) div 2)*U^s0/L^e;
 end function;
 
 // One evaluation at one CM point: value balls, tail factor and eta bound.
 // Returns ok = false when the series has too few terms for the tail bound.
 //
 // The number of terms is chosen in floating point so that the tail is around
-// 2^-TailBits. That choice is only a cost estimate: the tail bound actually
-// used is the rational one CMBasisValues returns for whatever m was chosen.
-function CMEvaluationData(N, fs, form, e, p : TailBits := 48)
+// 2^-(TailBits + ExtraBits). That choice is only a cost estimate: the tail bound
+// actually used is the rational one CMBasisValues returns for whatever m was
+// chosen. Callers pass ExtraBits about log2 of the constant c_{N,k} that the
+// bound is multiplied by, so a vanishing value is enclosed tightly enough.
+// Each point's bound is (c U)^s0 times factors free of c, so this is log2(c)
+// once per point, however many conjugate points a certificate multiplies.
+function CMEvaluationData(N, fs, form, e, p : TailBits := 48, ExtraBits := 0)
+    TailBits +:= ExtraBits;
+    p := Maximum(p, TailBits + 64);
     m := Minimum([AbsolutePrecision(f) : f in fs]) - 1;
     RRf := RealField(20);
     logr := -Pi(RRf)*Sqrt(RRf!(4*form[1]*form[3] - form[2]^2))/form[1];
@@ -368,7 +387,7 @@ function CertifyVanishingAtCM(N, fs, Cs, mvec, forms, e : Prec := 128)
     if exists{f : f in forms | CMStabilizerOrder(f, N) ne e} then return false; end if;
     prod := 1/1;
     for form in forms do
-        ok, sums, tail, L := CMEvaluationData(N, fs, form, e, Prec);
+        ok, sums, tail, L := CMEvaluationData(N, fs, form, e, Prec : ExtraBits := Ilog2(DenominatorConstant(N, 2*e)));
         if not ok then return false; end if;
         prod *:= NuPowerUpper(N, form, e, LinearFormUpper(mvec, sums, tail, Cs, Prec), L);
     end for;
@@ -405,7 +424,7 @@ function CertifyRationalCMPoint(N, fs, Cs, P, form, e : Prec := 128)
     den := LCM([Denominator(c) : c in P]);
     a := [Integers() | den*c : c in P];
     a := [c div GCD(a) : c in a];
-    ok, sums, tail, L := CMEvaluationData(N, fs, form, e, Prec);
+    ok, sums, tail, L := CMEvaluationData(N, fs, form, e, Prec : ExtraBits := Ilog2(DenominatorConstant(N, 2*e)));
     if not ok then return false; end if;
     K := LLL(KernelMatrix(Transpose(Matrix(Integers(), 1, g, a))));
     error if Nrows(K) ne g - 1, "CertifyRationalCMPoint: kernel has the wrong rank";
@@ -425,8 +444,8 @@ end function;
 
 // Discs enclosing F_i^[e](tau) for each basis form, tail included, and the
 // lower bound for the eta product. ok = false if the series is too short.
-function CMValueDiscs(N, fs, Cs, form, e, p)
-    ok, sums, tail, L := CMEvaluationData(N, fs, form, e, p);
+function CMValueDiscs(N, fs, Cs, form, e, p : ExtraBits := 0)
+    ok, sums, tail, L := CMEvaluationData(N, fs, form, e, p : ExtraBits := ExtraBits);
     if not ok then return false, [], 0; end if;
     return true, [<sums[i][1], sums[i][2], sums[i][3] + Cs[i]*tail> : i in [1..#fs]], L;
 end function;
@@ -453,14 +472,16 @@ end function;
 // set of CM points of elliptic order e, each of degree at most h over Q; the
 // pairing into conjugates need not be known. For a homogeneous P of degree m
 // the form P(f_1, ..., f_g) has weight 2m and the same integrality as the
-// linear case, with nu^sigma_0 = N^(em s0/2) Im(tau)^(em s0) |P|^s0 / L^(em);
+// linear case, with nu^sigma_0 = c_{N,2em}^s0 Im(tau)^(em s0) |P|^s0 / L^(em);
 // a point's bound times the (h-1)-th power of the largest bound in the set
 // bounds the norm, so a product below 1 forces the value to vanish.
 function CertifyPolynomialsVanishAtCM(N, fs, Cs, polys, forms, h, e : Prec := 128)
     if exists{f : f in forms | CMStabilizerOrder(f, N) ne e} then return false; end if;
     data := [* *];
+    mmax := Maximum([1] cat [TotalDegree(P0) : P0 in polys | P0 ne 0]);
+    extra := Ilog2(DenominatorConstant(N, 2*e*mmax));
     for form in forms do
-        ok, vals, L := CMValueDiscs(N, fs, Cs, form, e, Prec);
+        ok, vals, L := CMValueDiscs(N, fs, Cs, form, e, Prec : ExtraBits := extra);
         if not ok then return false; end if;
         Append(~data, <form, vals, L>);
     end for;
@@ -502,13 +523,14 @@ function CertifyHyperellipticCMPoints(N, fs, Cs, G, R, chart, forms, hdeg, e : P
     G := G*LCM([Denominator(c) : c in Coefficients(G)]);
     G := G/GCD([Integers()!c : c in Coefficients(G)]);
     m := TotalDegree(G);
+    extra := Ilog2(DenominatorConstant(N, 2*e*m));
     pows := [];
     for form in forms do
         // v[k][i] encloses 12^k theta^k fs[i] (tau), for k = e-1, ..., 2e-1
         v := AssociativeArray();
         L := 0;
         for k in [e - 1..(R eq 0 select e - 1 else 2*e - 1)] do
-            ok, vals, L0 := CMValueDiscs(N, fs, Cs, form, k + 1, Prec);
+            ok, vals, L0 := CMValueDiscs(N, fs, Cs, form, k + 1, Prec : ExtraBits := extra);
             if not ok then return false; end if;
             v[k] := vals; L := L0;
         end for;

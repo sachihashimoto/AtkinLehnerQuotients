@@ -75,7 +75,10 @@ The output distinguishes numerical evidence from proof. "Confirmed" lines report
 floating-point matches. Lines starting with `Proved:`, and
 `All exceptional points on a plane with a proved CM pair: true`, report
 identifications of CM points that were proved in exact rational arithmetic by
-`src/cm_certify.m`; the mathematics is in `notes/cm_integrality.tex`.
+`src/cm_certify.m`. The proofs rest on the fact that, for squarefree N and h
+in M_k(Gamma_0(N)) with integral q-expansion and h|_k w_N = +-h,
+(N^(k/2) h(tau))^12 / Delta(tau)^k is an algebraic integer at every CM point
+tau.
 
 **3. Sweep through a whole genus.**
 
