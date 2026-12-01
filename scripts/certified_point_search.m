@@ -1,7 +1,7 @@
 // scripts/certified_point_search.m
 //
 // Certified search for the rational points of bounded height on a curve X in P^(g-1) over Q.
-// Magma port of lattice_search.gp (which is tested); THIS PORT IS UNTESTED -- written without Magma.
+// Magma port of lattice_search.gp, checked against brute force in tests/test_certified_point_search.m.
 //
 //   pts, info := CertifiedPointSearch(X, p, n, B);
 //
