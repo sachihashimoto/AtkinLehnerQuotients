@@ -1,23 +1,39 @@
 # Certificates
 
-Saved transcripts of the runs that prove the paper's CM identifications and
-triple covers. "Proved" lines come from exact-arithmetic certificates
-(`src/cm_certify.m`, `CertifyTripleCoverMap` in `src/triple_covers.m`);
-"confirmed" lines are numerical only. See "Confirmed vs. proved" in
-`CLAUDE.md`.
+Saved transcripts of the runs that prove the paper's CM identifications, triple
+covers and point-search results. "Proved" lines come from exact-arithmetic
+certificates (`src/cm_certify.m`, `CertifyTripleCoverMap` in
+`src/triple_covers.m`); "confirmed" lines are numerical only. See "Confirmed
+vs. proved" in `CLAUDE.md`.
 
-All three were run with Magma V2.30-1 on 2026-12-01, from the repository root.
+All four transcripts were made with Magma V2.30-1 on 2026-12-01, from the
+repository root, on commit 7a5d0bd of this branch merged with 7af14b7 (#30: the
+certificates use the constant N^(k/2) of the paper's appendix) and fc1742d (#32:
+cached star forms for the genus 5 to 7 levels). The certificates are only valid
+with that constant, so they are regenerated once #30 is merged here.
 
-| File | Command | Commit | What it proves |
-| --- | --- | --- | --- |
-| `plane_table.log` | `magma -b scripts/make_plane_multiplicity_table.m` | 3040fdc | At each of the 14 genus 3 and 4 levels with an exceptional point (178, 183, 246, 290, 310, 318, 329, 430, 455, 510, 137, 311, 370, 399): every CM label and the cusp label, that the exceptional point is neither cusp nor CM, and that it lies on a plane through a proved CM pair. |
-| `exceptional_table.log` | `magma -b scripts/make_exceptional_table.m` | 3040fdc | For the 11 covers in the triple-cover fiber table: the CM labels on each top curve, and that the CM partners in each exceptional point's fiber are CM of the stated discriminants ("CM partners proved for discs ... of ..."). |
-| `triple_cover_maps.log` | `magma -b scripts/certify_triple_cover_maps.m` | the commit that adds this file | Every cached map `data/starmodels/map_<M>_<label>.m` (49 maps, including the 11 above) lands on its curve, has degree 3, and has pullback differential `c*h`, through the Sturm bound. Two maps with the same pullback differential differ by a translation of E, so this fixes the fibers used in `exceptional_table.log`. |
+| File | Command | What it proves |
+| --- | --- | --- |
+| `special_points.log` | `magma -b scripts/certify_special_points.m` | At all 166 squarefree levels of genus 3 to 7, which points found by the height-10^6 search are special. Every found point is the cusp or a proved CM point, except one exceptional point at each of the 14 levels 178, 183, 246, 290, 310, 318, 329, 430, 455, 510 (genus 3) and 137, 311, 370, 399 (genus 4). With the completeness of the search: in genus 5 to 7 every rational point of height at most 10^6 is special, and in genus 3 and 4 these 14 are the only exceptional points of height at most 10^6. |
+| `pointsearch_g<g>_B1e6.jsonl` | `scripts/batch.py <models file> 1000000 <p^n target> <processes>`, for example `python3 batch.py ../data/genus5_models.m 1000000 100000 8` from `scripts/` | The input of the line above: for each level, every rational point of height at most 10^6 on the committed model (`scripts/run_search.py` and `scripts/lattice_search.gp`; the completeness argument is in the header of `lattice_search.gp` and in the paper's appendix). One JSON object per level; the PARI start-up line is part of the output. |
+| `triple_cover_maps.log` | `magma -b scripts/certify_triple_cover_maps.m` | Every cached map `data/starmodels/map_<M>_<label>.m` (49 maps) lands on its curve, has degree 3, and has pullback differential `c*h`, through the Sturm bound. Two maps with the same pullback differential differ by a translation of E, so this fixes the fibers used in `exceptional_table.log`. |
+| `exceptional_table.log` | `magma -b scripts/make_exceptional_table.m` | For the 11 covers of the triple-cover fiber table: the CM labels on each top curve, and that the CM partners in each exceptional point's fiber are CM of the stated discriminants ("CM partners proved for discs ... of ..."). |
+| `plane_table.log` | `magma -b scripts/make_plane_multiplicity_table.m` | At the 14 levels with an exceptional point: every CM label and the cusp label, that the exceptional point is neither cusp nor CM, and that it lies on a plane through a proved CM pair. Made with the script before #35, so it does not yet list the two planes at N = 246 and 318 whose sections are all rational. |
 
-`exceptional_table.log` loads the maps from the cache and does not rebuild
-them, which is why it takes about a minute; `triple_cover_maps.log` is the
-check that those cached maps are the right ones. The commit that adds
-`CertifyTripleCoverMap` changes no code the other two runs use.
+Notes.
 
-What none of these covers: the genus 5 to 8 point searches record point counts
-per level, not proved CM labels.
+- `certify_special_points.m` first proves that the cached forms, put in the
+  saturated-HNF basis, satisfy the equations of the committed model (Sturm
+  bound), so the coordinates in the `.jsonl` files and the values of the forms
+  refer to the same embedding.
+- Under N^(k/2), a rational elliptic point of order 4 or 6 is certified at
+  weight 8 or 12 and needs roughly N^(-e sigma_0(N)) of tail, which takes about
+  10^4 q-expansion terms; the cache holds 3000. At the ten levels 219, 237, 273,
+  291, 309, 327, 370, 410, 442 and 530 the script rebuilds the forms to 10000
+  terms in memory for that one orbit; the transcript says so.
+- `exceptional_table.log` loads the triple-cover maps from the cache rather than
+  rebuilding them; `triple_cover_maps.log` is the check that those maps are the
+  right ones.
+- Not covered here: that the list of special planes in `plane_table.log` is
+  complete (no other plane through the exceptional point cuts out only special
+  points).

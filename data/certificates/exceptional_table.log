@@ -65,7 +65,7 @@ M = 154, d = 154: E^C_f = 154a1 (E_f = 154a1), delta_f = 3, factors [], expected
 degree 3
 [BuildTripleCover] building model of X_0(154)* (eval_prec = 400, cached if 
 available)... [cache] loaded 3000-term star forms for level 154
-done (0.030 s)
+done (0.040 s)
 [cache] loaded triple-cover map for (M=154, 154a1)
 found 13 small rational points on X_0(154)* (bound 100000)
 found CM point at discriminant -7
@@ -111,7 +111,7 @@ M = 285, d = 57: E^C_f = 57a1 (E_f = 57a1), delta_f = 1, factors [ <5, 3> ],
 expected degree 3
 [BuildTripleCover] building model of X_0(285)* (eval_prec = 400, cached if 
 available)... [cache] loaded 3000-term star forms for level 285
-done (0.150 s)
+done (0.190 s)
 [cache] loaded triple-cover map for (M=285, 57a1)
 found 9 small rational points on X_0(285)* (bound 100000)
 found CM point at discriminant -51
@@ -150,7 +150,7 @@ M = 285, d = 285: E^C_f = 285b1 (E_f = 285b1), delta_f = 3, factors [], expected
 degree 3
 [BuildTripleCover] building model of X_0(285)* (eval_prec = 400, cached if 
 available)... [cache] loaded 3000-term star forms for level 285
-done (0.160 s)
+done (0.180 s)
 [cache] loaded triple-cover map for (M=285, 285b1)
 found 9 small rational points on X_0(285)* (bound 100000)
 found CM point at discriminant -51
@@ -189,7 +189,7 @@ M = 286, d = 143: E^C_f = 143a1 (E_f = 143a1), delta_f = 1, factors [ <2, 3> ],
 expected degree 3
 [BuildTripleCover] building model of X_0(286)* (eval_prec = 400, cached if 
 available)... [cache] loaded 3000-term star forms for level 286
-done (0.120 s)
+done (0.140 s)
 [cache] loaded triple-cover map for (M=286, 143a1)
 found 6 small rational points on X_0(286)* (bound 100000)
 found CM point at discriminant -88
@@ -218,7 +218,7 @@ M = 286, d = 286: E^C_f = 286c1 (E_f = 286c1), delta_f = 3, factors [], expected
 degree 3
 [BuildTripleCover] building model of X_0(286)* (eval_prec = 400, cached if 
 available)... [cache] loaded 3000-term star forms for level 286
-done (0.130 s)
+done (0.140 s)
 [cache] loaded triple-cover map for (M=286, 286c1)
 found 6 small rational points on X_0(286)* (bound 100000)
 found CM point at discriminant -88
@@ -354,7 +354,7 @@ M = 455, d = 91: E^C_f = 91a1 (E_f = 91a1), delta_f = 1, factors [ <5, 3> ],
 expected degree 3
 [BuildTripleCover] building model of X_0(455)* (eval_prec = 400, cached if 
 available)... [cache] loaded 3000-term star forms for level 455
-done (0.000 s)
+done (0.010 s)
 [cache] loaded triple-cover map for (M=455, 91a1)
 found 8 small rational points on X_0(455)* (bound 100000)
 found CM point at discriminant -91
@@ -419,7 +419,7 @@ M = 318, d = 318: E^C_f = 318c1 (E_f = 318c1), delta_f = 3, factors [], expected
 degree 3
 [BuildTripleCover] building model of X_0(318)* (eval_prec = 400, cached if 
 available)... [cache] loaded 3000-term star forms for level 318
-done (0.000 s)
+done (0.010 s)
 [cache] loaded triple-cover map for (M=318, 318c1)
 found 11 small rational points on X_0(318)* (bound 100000)
 found CM point at discriminant -15

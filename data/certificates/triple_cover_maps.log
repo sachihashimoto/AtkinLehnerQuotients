@@ -18,7 +18,7 @@ OK    M = 154  154a1    c = 1, Sturm bound 48  (0.7 s)
 [cache] loaded 3000-term star forms for level 154
 OK    M = 154  77a1     c = 1, Sturm bound 48  (0.6 s)
 [cache] loaded 3000-term star forms for level 163
-OK    M = 163  163a1    c = 1, Sturm bound 27  (0.1 s)
+OK    M = 163  163a1    c = 1, Sturm bound 27  (0.2 s)
 [cache] loaded 3000-term star forms for level 185
 OK    M = 185  185c2    c = 1, Sturm bound 38  (0.1 s)
 [cache] loaded 3000-term star forms for level 201
@@ -26,7 +26,7 @@ OK    M = 201  201a1    c = 1, Sturm bound 45  (0.2 s)
 [cache] loaded 3000-term star forms for level 202
 OK    M = 202  101a1    c = 1, Sturm bound 51  (0.2 s)
 [cache] loaded 3000-term star forms for level 214
-OK    M = 214  214b1    c = 1, Sturm bound 54  (0.1 s)
+OK    M = 214  214b1    c = 1, Sturm bound 54  (0.2 s)
 [cache] loaded 3000-term star forms for level 219
 OK    M = 219  219a1    c = 1, Sturm bound 49  (0.2 s)
 [cache] loaded 3000-term star forms for level 237
@@ -34,23 +34,23 @@ OK    M = 237  79a1     c = 1, Sturm bound 53  (0.2 s)
 [cache] loaded 3000-term star forms for level 246
 OK    M = 246  123b1    c = 1, Sturm bound 84  (0.1 s)
 [cache] loaded 3000-term star forms for level 249
-OK    M = 249  83a1     c = 1, Sturm bound 56  (5.0E-2 s)
+OK    M = 249  83a1     c = 1, Sturm bound 56  (7.0E-2 s)
 [cache] loaded 3000-term star forms for level 254
 OK    M = 254  254c1    c = 1, Sturm bound 64  (0.1 s)
 [cache] loaded 3000-term star forms for level 258
 OK    M = 258  258a1    c = 1, Sturm bound 88  (0.1 s)
 [cache] loaded 3000-term star forms for level 262
-OK    M = 262  131a1    c = 1, Sturm bound 66  (0.1 s)
+OK    M = 262  131a1    c = 1, Sturm bound 66  (0.2 s)
 [cache] loaded 3000-term star forms for level 262
 OK    M = 262  262b1    c = 1, Sturm bound 66  (0.2 s)
 [cache] loaded 3000-term star forms for level 267
-OK    M = 267  89a1     c = 1, Sturm bound 60  (0.1 s)
+OK    M = 267  89a1     c = 1, Sturm bound 60  (0.2 s)
 [cache] loaded 3000-term star forms for level 269
-OK    M = 269  269a1    c = 1, Sturm bound 45  (0.1 s)
+OK    M = 269  269a1    c = 1, Sturm bound 45  (0.2 s)
 [cache] loaded 3000-term star forms for level 274
 OK    M = 274  274c1    c = 1, Sturm bound 69  (0.1 s)
 [cache] loaded 3000-term star forms for level 282
-OK    M = 282  141d1    c = 1, Sturm bound 96  (8.0E-2 s)
+OK    M = 282  141d1    c = 1, Sturm bound 96  (9.0E-2 s)
 [cache] loaded 3000-term star forms for level 285
 OK    M = 285  285b1    c = 1, Sturm bound 80  (0.4 s)
 [cache] loaded 3000-term star forms for level 285
@@ -58,21 +58,21 @@ OK    M = 285  57a1     c = 1, Sturm bound 80  (0.7 s)
 [cache] loaded 3000-term star forms for level 286
 OK    M = 286  143a1    c = 1, Sturm bound 84  (0.3 s)
 [cache] loaded 3000-term star forms for level 286
-OK    M = 286  286c1    c = 1, Sturm bound 84  (0.3 s)
+OK    M = 286  286c1    c = 1, Sturm bound 84  (0.4 s)
 [cache] loaded 3000-term star forms for level 290
 OK    M = 290  58a1     c = 1, Sturm bound 90  (0.2 s)
 [cache] loaded 3000-term star forms for level 291
 OK    M = 291  291c1    c = 1, Sturm bound 65  (0.2 s)
 [cache] loaded 3000-term star forms for level 305
-OK    M = 305  61a1     c = 1, Sturm bound 62  (0.1 s)
+OK    M = 305  61a1     c = 1, Sturm bound 62  (0.2 s)
 [cache] loaded 3000-term star forms for level 310
-OK    M = 310  155c1    c = 1, Sturm bound 96  (0.1 s)
+OK    M = 310  155c1    c = 1, Sturm bound 96  (0.2 s)
 [cache] loaded 3000-term star forms for level 318
-OK    M = 318  318c1    c = 1, Sturm bound 108  (8.0E-2 s)
+OK    M = 318  318c1    c = 1, Sturm bound 108  (9.0E-2 s)
 [cache] loaded 3000-term star forms for level 354
-OK    M = 354  118a1    c = 1, Sturm bound 120  (0.1 s)
+OK    M = 354  118a1    c = 1, Sturm bound 120  (0.2 s)
 [cache] loaded 3000-term star forms for level 393
-OK    M = 393  131a1    c = 1, Sturm bound 88  (0.1 s)
+OK    M = 393  131a1    c = 1, Sturm bound 88  (0.2 s)
 [cache] loaded 3000-term star forms for level 395
 OK    M = 395  79a1     c = 1, Sturm bound 80  (0.1 s)
 [cache] loaded 7000-term star forms for level 399
@@ -82,15 +82,15 @@ OK    M = 402  201a1    c = 1, Sturm bound 136  (0.2 s)
 [cache] loaded 3000-term star forms for level 426
 OK    M = 426  142b1    c = 1, Sturm bound 144  (0.2 s)
 [cache] loaded 3000-term star forms for level 429
-OK    M = 429  143a1    c = 1, Sturm bound 112  (4.0E-2 s)
+OK    M = 429  143a1    c = 1, Sturm bound 112  (5.0E-2 s)
 [cache] loaded 3000-term star forms for level 430
 OK    M = 430  430a1    c = 1, Sturm bound 132  (0.2 s)
 [cache] loaded 3000-term star forms for level 434
-OK    M = 434  434a1    c = 1, Sturm bound 128  (0.1 s)
+OK    M = 434  434a1    c = 1, Sturm bound 128  (0.2 s)
 [cache] loaded 9000-term star forms for level 438
 OK    M = 438  219a1    c = 1, Sturm bound 148  (0.2 s)
 [cache] loaded 3000-term star forms for level 455
-OK    M = 455  91a1     c = 1, Sturm bound 112  (0.1 s)
+OK    M = 455  91a1     c = 1, Sturm bound 112  (0.2 s)
 [cache] loaded 3000-term star forms for level 462
 OK    M = 462  77a1     c = 1, Sturm bound 192  (0.1 s)
 [cache] loaded 3000-term star forms for level 465
@@ -102,13 +102,13 @@ OK    M = 570  190b1    c = 1, Sturm bound 240  (0.2 s)
 [cache] loaded 3000-term star forms for level 570
 OK    M = 570  57a1     c = 1, Sturm bound 240  (0.2 s)
 [cache] loaded 3000-term star forms for level 574
-OK    M = 574  574a1    c = 1, Sturm bound 168  (8.0E-2 s)
+OK    M = 574  574a1    c = 1, Sturm bound 168  (0.1 s)
 [cache] loaded 3000-term star forms for level 590
 OK    M = 590  118a1    c = 1, Sturm bound 180  (0.1 s)
 [cache] loaded 3000-term star forms for level 798
 OK    M = 798  57a1     c = 1, Sturm bound 320  (0.2 s)
 [cache] loaded 3000-term star forms for level 870
-OK    M = 870  58a1     c = 1, Sturm bound 360  (0.5 s)
+OK    M = 870  58a1     c = 1, Sturm bound 360  (0.6 s)
 [cache] loaded 3000-term star forms for level 910
 OK    M = 910  91a1     c = 1, Sturm bound 336  (0.2 s)
 
