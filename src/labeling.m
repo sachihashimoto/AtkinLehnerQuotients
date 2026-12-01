@@ -1450,6 +1450,63 @@ function AlgebraicDeg2Matches(X, plane_eqn, deg2pts, N, fs, ell_pts, disc_ell_pt
     return matches, inconclusive, records, comp_status, proved;
 end function;
 
+// The divisor X cap plane_eqn, one entry per closed point:
+// <kind, disc, degree, multiplicity>, sorted by kind then disc.
+//   kind  "exc" (rats[exc_idx]), "cusp", "cm", or "unlabelled"
+//   disc  the CM discriminant for kind "cm", else 0
+//   degree        number of geometric points in the Galois orbit
+//   multiplicity  intersection multiplicity of the plane at each of them
+// The sum of degree * multiplicity is 2g-2, the degree of a canonical divisor;
+// anything else is an error.
+//
+// A rational point takes its label from idx_to_disc (0 = cusp). A degree-2
+// point takes its label from comp_matches, the confirmed <component_idx, disc>
+// pairs of AlgebraicDeg2Matches. Those indices count the components of
+// Degree 2 in the order IrreducibleComponents returns them for this same
+// scheme, so the loop below counts the same way. Points with no label are
+// kept as "unlabelled" rather than dropped, so the divisor is always complete.
+//
+// IrreducibleComponents keeps the non-reduced structure: a component's Degree
+// is degree * multiplicity, and its reduced subscheme has Degree equal to the
+// degree of the point.
+function PlaneDivisor(X, plane_eqn, rats, exc_idx, idx_to_disc, comp_matches)
+    g := Genus(X);
+    Scut := Scheme(AmbientSpace(X), DefiningEquations(X) cat [plane_eqn]);
+    divisor := [];
+    deg2_idx := 0;
+    for comp in IrreducibleComponents(Scut) do
+        total := Degree(comp);
+        if total eq 2 then deg2_idx +:= 1; end if;
+        dpt := Degree(ReducedSubscheme(comp));
+        error if total mod dpt ne 0,
+            Sprintf("PlaneDivisor: component of degree %o has support of degree %o", total, dpt);
+        mult := total div dpt;
+        kind := "unlabelled"; disc := 0;
+        if dpt eq 1 then
+            pt := Eltseq(RationalPoints(ReducedSubscheme(comp))[1]);
+            js := [j : j in [1..#rats] |
+                   Rank(Matrix(Rationals(), 2, g, [Eltseq(rats[j]), pt])) eq 1];
+            if #js eq 1 then
+                j := js[1];
+                if j eq exc_idx then
+                    kind := "exc";
+                elif IsDefined(idx_to_disc, j) then
+                    disc := idx_to_disc[j];
+                    kind := disc eq 0 select "cusp" else "cm";
+                end if;
+            end if;
+        elif total eq 2 then
+            ds := {m[2] : m in comp_matches | m[1] eq deg2_idx};
+            if #ds eq 1 then kind := "cm"; disc := Rep(ds); end if;
+        end if;
+        Append(~divisor, <kind, disc, dpt, mult>);
+    end for;
+    error if &+[e[3]*e[4] : e in divisor] ne 2*g - 2,
+        Sprintf("PlaneDivisor: divisor %o has degree %o, expected 2g-2 = %o",
+                divisor, &+[e[3]*e[4] : e in divisor], 2*g - 2);
+    return Sort(divisor, func<a, b | a[1] ne b[1] select (a[1] lt b[1] select -1 else 1) else a[2] - b[2]>);
+end function;
+
 // Label rational points on a canonical X_0(N)* and run the coplanarity
 // searches. See LabelAndAnalyze_hyperelliptic above for why the hyperelliptic
 // case is a separate function.
@@ -1464,7 +1521,7 @@ end function;
 // the saved work it keeps them off the genus restrictions of the searches,
 // which apply to the analysis and not to the labeling.
 //
-// Each entry of `planes` is a 12-tuple:
+// Each entry of `planes` is a 14-tuple:
 //    1 exc_idx        the exceptional point this plane explains. Every plane
 //                     here meets X transversally there, tangent ones having
 //                     been dropped by the searches (see HyperplaneIsTangentAt),
@@ -1492,6 +1549,8 @@ end function;
 //   13 proved_component_matches  the <component_idx, disc> records of (9)
 //                     that were also proved in exact arithmetic
 //                     (src/cm_certify.m); empty with prove := false
+//   14 divisor        X cap plane_eqn point by point, with intersection
+//                     multiplicities; see PlaneDivisor
 //
 // Fields 5 and 8 answer different questions, and the distinction matters for
 // what you can claim. deg2_matched can be true because some unrelated disc
@@ -1690,6 +1749,10 @@ function LabelAndAnalyze(N, X, fs, rats, rat_cm_discs : prove := true, max_class
         end for;
     end for;
 
+    // Field 14 needs field 9 final, so it is filled once the merges are done.
+    planes := [* <p[1], p[2], p[3], p[4], p[5], p[6], p[7], p[8], p[9], p[10], p[11], p[12], p[13],
+                  PlaneDivisor(X, p[2], rats, p[1], idx_to_disc, p[9])> : p in planes *];
+
     exc_covered := {e[1] : e in planes};
     all_geometrically_covered := {j : j in exceptional_idxs} subset exc_covered;
 
@@ -1723,6 +1786,7 @@ function LabelAndAnalyze(N, X, fs, rats, rat_cm_discs : prove := true, max_class
             printf "    source_discs=%o  confirmed_source_discs=%o\n", e[7], e[8];
         end if;
         printf "    exact rational points on plane: %o\n", e[11];
+        printf "    divisor <kind, disc, degree, multiplicity>: %o\n", e[14];
         if #e[9] gt 0 then
             printf "    confirmed component matches (component_idx, disc): %o\n", e[9];
         end if;

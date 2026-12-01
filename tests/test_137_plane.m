@@ -553,4 +553,40 @@ end if;
 printf "============================================================\n";
 
 
+// ------------------------------------------------------------------------
+// PlaneDivisor on the four N=137 planes spanned by the exceptional point and
+// two rational special points (the paper's remark on N=137). Each also
+// carries one conjugate pair, left unlabelled here since no degree-2 matches
+// are passed in. Expected multiplicities: tangent at -4, -7 and the cusp on
+// the last three planes. The multiplicity-2 entries are cross-checked
+// against HyperplaneIsTangentAt, which tests tangency by linear algebra.
+// ------------------------------------------------------------------------
+
+idx_of := func<d | d eq 0 select cusp_idx else disc_to_idx[d][1]>;
+divisor_cases := [
+    <[-11, -4], [<"cm", -11, 1, 1>, <"cm", -4, 1, 1>, <"cusp", 0, 1, 1>]>,
+    <[-19, -4], [<"cm", -19, 1, 1>, <"cm", -4, 1, 2>]>,
+    <[-7, -4],  [<"cm", -7, 1, 2>, <"cm", -4, 1, 1>]>,
+    <[-8, 0],   [<"cm", -8, 1, 1>, <"cusp", 0, 1, 2>]>
+];
+for c in divisor_cases do
+    span := c[1];
+    ok, vi := HyperplaneFromPoints(g,
+        [Eltseq(rats[exc_idx])] cat [Eltseq(rats[idx_of(d)]) : d in span]);
+    AssertEqual(~results, ok, true, Sprintf("N=137: plane through exc and %o exists", span));
+    if not ok then continue; end if;
+    plane := &+[vi[l]*CoordinateRing(AmbientSpace(X)).l : l in [1..g]];
+    dv := PlaneDivisor(X, plane, rats, exc_idx, idx_to_disc, [* *]);
+    expected := Sort(c[2] cat [<"exc", 0, 1, 1>, <"unlabelled", 0, 2, 1>]);
+    AssertEqual(~results, Sort(dv), expected,
+        Sprintf("N=137: divisor of the plane through exc and %o", span));
+    for e in expected do
+        if e[1] notin {"cm", "cusp"} then continue; end if;
+        AssertEqual(~results, HyperplaneIsTangentAt(X, vi, Eltseq(rats[idx_of(e[2])])), e[4] eq 2,
+            Sprintf("N=137: plane through exc and %o, tangency at %o agrees with multiplicity %o",
+                    span, e[2] eq 0 select "cusp" else Sprint(e[2]), e[4]));
+    end for;
+end for;
+
+
 Report(~results, "test_137_plane");

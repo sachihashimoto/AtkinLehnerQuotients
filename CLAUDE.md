@@ -93,8 +93,9 @@ casually: `--slow` is ~43 min, dominated by `test_311_jmap`.
 
 Paper artifacts: `scripts/make_exceptional_table.m` reproduces the paper's
 exceptional-points table (~20 min; `fast:=1` for the ~1 min subset).
-`scripts/make_plane_multiplicity_table.m` emits the supplementary
-collinearity-plane table as LaTeX. `data/triple_cover_classification.txt`
+`scripts/make_plane_multiplicity_table.m` emits the genus-3 and genus-4
+exceptional-point tables and the supplementary collinearity-plane table as
+LaTeX, each special point marked with its intersection multiplicity. `data/triple_cover_classification.txt`
 matches the paper's triple-cover table; `tests/test_triple_cover_table.m` pins
 the two against each other.
 
