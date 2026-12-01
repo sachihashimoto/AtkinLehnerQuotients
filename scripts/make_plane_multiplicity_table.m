@@ -89,6 +89,16 @@ end function;
 // All confirmed planes for one level.  Field 5 of a plane tuple is the
 // "matched" flag printed by LabelAndAnalyze; field 4 is the confirmed
 // discriminant set; field 3 the component degrees; field 14 the divisor.
+//
+// A plane is kept in two cases:
+//   (a) it is matched: some degree-2 component is a confirmed conjugate pair
+//       of CM points;
+//   (b) every component has degree 1 and every point other than the
+//       exceptional one is labelled.  Such a plane has no degree-2 component
+//       to match, so its matched flag is false, but the section is the
+//       exceptional point plus rational special points.  N = 246
+//       (-84, -72, cusp) and N = 318 (-228, -15, cusp) are of this type.
+// The fifth entry of each returned tuple says whether the plane is of type (b).
 // ---------------------------------------------------------------------------
 function ConfirmedPlanes(N)
     fresh := check_exceptional_example(N : eval_prec := EVAL_PREC, UseCache := false);
@@ -98,16 +108,18 @@ function ConfirmedPlanes(N)
     planes := res[1][3];
     out := [* *];
     for p in planes do
-        if not p[5] then continue; end if;
         dv := p[14];
+        all_rational := Maximum(p[3]) eq 1
+                        and not exists{e : e in dv | e[1] eq "unlabelled"};
+        if not (p[5] or all_rational) then continue; end if;
         labelled := {Integers()| e[2] : e in dv | e[1] in {"cm", "cusp"}};
         error if labelled ne p[4],
             Sprintf("N = %o: plane %o has confirmed discs %o but its divisor %o labels %o",
                     N, p[2], p[4], dv, labelled);
         error if exists{e : e in dv | e[1] eq "exc" and e[4] ne 1},
             Sprintf("N = %o: plane %o is tangent at the exceptional point: %o", N, p[2], dv);
-        // discs, comp degrees, inconclusive, divisor
-        Append(~out, <p[4], p[3], p[6], dv>);
+        // discs, comp degrees, inconclusive, divisor, type (b)
+        Append(~out, <p[4], p[3], p[6], dv, all_rational and not p[5]>);
     end for;
     return out;
 end function;
@@ -121,6 +133,7 @@ for N in LEVELS do
     printf "  %o confirmed plane(s)  (%o s)\n", #cp, Cputime(t0);
     for e in cp do
         tag := (e[1] eq PUBLISHED[N]) select "  <- published row" else "";
+        if e[5] then tag cat:= "  <- all components rational"; end if;
         printf "    %o   comps = %o%o\n", e[1], e[2], tag;
         printf "      divisor <kind, disc, degree, multiplicity>: %o\n", e[4];
         if exists{x : x in e[4] | x[1] eq "unlabelled"} then
@@ -144,7 +157,8 @@ printf "\n\n%%%% ---- LaTeX, paste into the paper ----\n\n";
 for g in [3, 4] do
     printf "\\begin{table}[ht]\n\\centering\n";
     if g eq 4 then printf "\\small\n"; end if;
-    printf "\\begin{tabular}{%o}\n\\toprule\n", g eq 3 select "ccll" else "clll";
+    colspec := (g eq 3) select "ccll" else "clll";
+    printf "\\begin{tabular}{%o}\n\\toprule\n", colspec;
     printf "\\textbf{Level} & \\textbf{Factorization} & \\textbf{Collinearity} & \\textbf{Automorphism} \\\\\n";
     printf "\\midrule\n";
     all_transversal := true;
@@ -155,14 +169,18 @@ for g in [3, 4] do
         error if #pub ne 1,
             Sprintf("N = %o: the published plane %o is not among the confirmed planes", N, PUBLISHED[N]);
         if exists{x : x in pub[1][4] | x[4] gt 1} then all_transversal := false; end if;
+        aut := AUTOMORPHISM[N] select "yes" else "no";
         printf "$%o$ & $%o$ & %o & %o \\\\\n", N, FactorizationTeX(N),
-               DivisorToTeX(pub[1][4]), AUTOMORPHISM[N] select "yes" else "no";
+               DivisorToTeX(pub[1][4]), aut;
     end for;
     printf "\\bottomrule\n\\end{tabular}\n";
     printf "\\caption{Exceptional points for genus $%o$.  The Collinearity column records the\n", g;
     printf "CM discriminants involved in a collinearity relation with the exceptional point;\n";
-    printf "%o\n", g eq 3 select "several levels admit more than one, see Table~\\ref{tab:all_planes}."
-                              else "see Table~\\ref{tab:all_planes} for the full list.";
+    if g eq 3 then
+        printf "several levels admit more than one, see Table~\\ref{tab:all_planes}.\n";
+    else
+        printf "see Table~\\ref{tab:all_planes} for the full list.\n";
+    end if;
     if all_transversal then
         printf "All points meet the plane with multiplicity $1$.}\n";
     else
@@ -240,3 +258,73 @@ printf "$m$, and every other point with multiplicity $1$.  A dagger marks the pl
 printf "Tables~\\ref{tab:exceptional_points_genus_3}\n";
 printf "and~\\ref{tab:exceptional_points_genus_4}.}\n";
 printf "\\label{tab:all_planes}\n\\end{table}\n";
+
+
+// ---------------------------------------------------------------------------
+// Self-check.  Expected number of special planes per level, the two planes
+// with all components rational, and the three tangent planes at N = 137.
+// Printed after the LaTeX so that a failure does not cost the tables.
+// ---------------------------------------------------------------------------
+EXPECTED_COUNT := AssociativeArray();
+for t in [<178,5>, <183,2>, <246,4>, <290,3>, <310,3>, <318,3>, <329,2>, <430,3>,
+          <455,2>, <510,1>, <137,5>, <311,1>, <370,1>, <399,1>] do
+    EXPECTED_COUNT[t[1]] := t[2];
+end for;
+EXPECTED_RATIONAL := [ <246, {Integers()| -84, -72, CUSP}>, <318, {Integers()| -228, -15, CUSP}> ];
+// <discs of the plane, disc of the point of multiplicity 2>, all at N = 137
+EXPECTED_DOUBLE := [ <{Integers()| -427, -19, -4}, -4>, <{Integers()| -72, -7, -4}, -7>,
+                     <{Integers()| -112, -8, CUSP}, CUSP> ];
+
+procedure Check(~nfail, ok, msg)
+    if ok then
+        printf "  [ok] %o\n", msg;
+    else
+        printf "  [FAIL] %o\n", msg;
+        nfail +:= 1;
+    end if;
+end procedure;
+
+printf "\n%%%% ---- self-check ----\n";
+nfail := 0;
+nplanes := 0;
+nmulti := 0;
+for r in rows do
+    N, g, cp := Explode(r);
+    nplanes +:= #cp;
+    if #cp gt 1 then nmulti +:= 1; end if;
+    Check(~nfail, #cp eq EXPECTED_COUNT[N],
+        Sprintf("N = %o: %o special plane(s), expected %o", N, #cp, EXPECTED_COUNT[N]));
+    for e in cp do
+        // labelled points (disc, 0 for the cusp) of multiplicity > 1
+        doubled := {Integers()| x[2] : x in e[4] | x[1] in {"cm", "cusp"} and x[4] gt 1};
+        want := {Integers()|};
+        if N eq 137 then
+            for t in EXPECTED_DOUBLE do
+                if t[1] eq e[1] then Include(~want, t[2]); end if;
+            end for;
+        end if;
+        Check(~nfail, doubled eq want,
+            Sprintf("N = %o, plane %o: points of multiplicity > 1 are %o, expected %o", N, e[1], doubled, want));
+        Check(~nfail, not exists{x : x in e[4] | x[1] eq "unlabelled"},
+            Sprintf("N = %o, plane %o: no unlabelled point", N, e[1]));
+        Check(~nfail, forall{x : x in e[4] | x[4] le 2},
+            Sprintf("N = %o, plane %o: no multiplicity above 2", N, e[1]));
+    end for;
+end for;
+for t in EXPECTED_RATIONAL do
+    found := false;
+    for r in rows do
+        if r[1] ne t[1] then continue; end if;
+        for e in r[3] do
+            if e[1] eq t[2] and e[5] then found := true; end if;
+        end for;
+    end for;
+    Check(~nfail, found, Sprintf("N = %o: the all-rational plane %o is in the list", t[1], t[2]));
+end for;
+Check(~nfail, nplanes eq 36, Sprintf("%o special planes in total, expected 36", nplanes));
+Check(~nfail, nmulti eq 10, Sprintf("%o levels carry more than one plane, expected 10", nmulti));
+if nfail eq 0 then
+    printf "plane table self-check: PASS\n";
+else
+    printf "plane table self-check: FAIL (%o)\n", nfail;
+end if;
