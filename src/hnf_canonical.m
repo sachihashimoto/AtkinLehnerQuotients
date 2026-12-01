@@ -10,8 +10,9 @@
 //                HNFCanonicalCurveFromForms(N, X, bas, g)      from q-expansions
 //                HNFCanonicalCurveFromSstar(N, X, Sstar, g); from forms in hand
 //
-// Not loaded by src/AtkinLehner.m; load it afterwards, so that all_diag_basis
-// (QuadraticPoints) and src/modelsX0Nstar.m are already in scope.
+// Loaded by src/AtkinLehner.m just before src/point_search.m, after
+// QuadraticPoints (all_diag_basis) and src/modelsX0Nstar.m, which it needs.
+// Scripts that still load it a second time only redefine the same functions.
 
 // Variable names for the shared ambient P^{g-1} (g <= 8 supported).
 function AmbientVarNames(g)

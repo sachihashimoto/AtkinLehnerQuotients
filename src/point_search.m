@@ -73,7 +73,44 @@ end function;
 // the bounded search itself costs) and hangs outright at some higher-omega
 // genus-8 levels (scripts/pointsearch_g8.m's header: "unbounded at the
 // omega=4 levels"). 
-function point_search_X0Nstar(N, B : eval_prec := 3000, UseCache := true)
+//
+// HNF: on the canonical branch, re-express the model and the forms in the
+// saturated-HNF basis of the star forms before searching, so that the curve,
+// the points and fs are all in the coordinates of data/genus<g>_models.m.
+// The basis XZeroNstarWithForms / the cache work in is the reduced echelon
+// basis over Q; the two agree unless a pivot of the Hermite form is not 1
+// (N = 530 and N = 645 are the first cases), and there the points come out in
+// different coordinates from the committed models.  With HNF := true the Sstar
+// slot holds transformed fixed-precision series, like a cache hit: it cannot
+// be boosted, and retry_precision_failures rebuilds the level instead.
+// Ignored on the hyperelliptic branch, which has no canonical model.
+
+// The model X and its forms in the saturated-HNF basis.  fs and full are the
+// q-expansions X was built from, in X's coordinate order (full may be fs).
+// Returns the curve, V*fs, V*full and V, where V is the change of basis of
+// src/hnf_canonical.m.  The lattice is cut off at the same precision as in
+// HNFCanonicalCurveFromSstar, which is what scripts/gen_genus_models.m calls,
+// so the equations are the committed ones.
+function HNFStarModel(N, X, fs, full)
+    g := #fs;
+    d := Max([Degree(e) : e in DefiningPolynomials(X)]);
+    prec := ModularSturmBound(N, 2*d) + 21;
+    Rq := PowerSeriesRing(Rationals());
+    src := Min([AbsolutePrecision(f) : f in full]) ge Min([AbsolutePrecision(f) : f in fs])
+           select full else fs;
+    error if Min([AbsolutePrecision(f) : f in src]) lt prec + 1,
+        Sprintf("HNFStarModel: N = %o needs %o q-expansion terms for the HNF basis, have %o; raise eval_prec",
+                N, prec + 1, Min([AbsolutePrecision(f) : f in src]));
+    bas := [(Rq ! f) + O(Rq.1^(prec + 1)) : f in src];
+    C, V := HNFCanonicalCurveFromForms(N, X, bas, g);
+    fsQ   := [Rq ! f : f in fs];
+    fullQ := [Rq ! f : f in full];
+    new_fs   := [&+[V[i,j]*fsQ[j]   : j in [1..g]] : i in [1..g]];
+    new_full := [&+[V[i,j]*fullQ[j] : j in [1..g]] : i in [1..g]];
+    return C, new_fs, new_full, V;
+end function;
+
+function point_search_X0Nstar(N, B : eval_prec := 3000, UseCache := true, HNF := false)
     if IsHyperellipticX0Nstar(N) then
         g := GenusStarQuotient(N);
         if g le 1 then
@@ -98,6 +135,10 @@ function point_search_X0Nstar(N, B : eval_prec := 3000, UseCache := true)
             Sstar := #live gt 0 select live else full;
         else
             X, fs, Sstar := XZeroNstarWithForms(N, eval_prec);
+            full := fs;
+        end if;
+        if HNF then
+            X, fs, Sstar := HNFStarModel(N, X, fs, full);
         end if;
         pts := PointSearch(X, B : Nonsingular := true);
         return pts, X, fs, Sstar;
@@ -121,8 +162,8 @@ function count_special_points_X0Nstar(N)
 end function;
 
 
-function exceptional_pts_X0Nstar(N, B : eval_prec := 3000, UseCache := true)
-    pts, X, fs, Sstar := point_search_X0Nstar(N, B : eval_prec := eval_prec, UseCache := UseCache);
+function exceptional_pts_X0Nstar(N, B : eval_prec := 3000, UseCache := true, HNF := false)
+    pts, X, fs, Sstar := point_search_X0Nstar(N, B : eval_prec := eval_prec, UseCache := UseCache, HNF := HNF);
     if Genus(X) le 1 then return false, [], X, fs, Sstar, AssociativeArray(); end if;
     // Note: count_special_points_X0Nstar calls RationalCMDiscs dynamically and
     // works for any squarefree N, but the discriminant search bound grows with
@@ -138,14 +179,14 @@ function exceptional_pts_X0Nstar(N, B : eval_prec := 3000, UseCache := true)
 end function;
 
 
-function check_exceptional_example(N :B := 1000, eval_prec := 3000, UseCache := true)
+function check_exceptional_example(N :B := 1000, eval_prec := 3000, UseCache := true, HNF := false)
     interesting := [* *];
-    n, rats, X, fs, Sstar, cm_pts := exceptional_pts_X0Nstar(N, B : eval_prec := eval_prec, UseCache := UseCache);
+    n, rats, X, fs, Sstar, cm_pts := exceptional_pts_X0Nstar(N, B : eval_prec := eval_prec, UseCache := UseCache, HNF := HNF);
     Append(~interesting, <N, n, rats, X, fs, Sstar, cm_pts>);
     return interesting;
 end function;
 
-function check_exceptional_X0Nstar(g : B := 1000, eval_prec := 3000, skip := {}, UseCache := true)
+function check_exceptional_X0Nstar(g : B := 1000, eval_prec := 3000, skip := {}, UseCache := true, HNF := false)
   interesting := [* *];
   // Note: RationalCMDiscs assumes N is squarefree; skip non-squarefree N.
   for entry in StarQuotientsOfGenusExactly(g) do
@@ -156,7 +197,7 @@ function check_exceptional_X0Nstar(g : B := 1000, eval_prec := 3000, skip := {},
     print "--------------------------------";
     print Factorization(N);
     print "Genus:", entry[2];
-    n, rats, X, fs, Sstar, cm_pts := exceptional_pts_X0Nstar(N, B : eval_prec := eval_prec, UseCache := UseCache);
+    n, rats, X, fs, Sstar, cm_pts := exceptional_pts_X0Nstar(N, B : eval_prec := eval_prec, UseCache := UseCache, HNF := HNF);
     if Type(n) eq BoolElt then
       continue;
     end if;

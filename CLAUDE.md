@@ -31,13 +31,14 @@ Most scripts end in `quit;`/`exit;`, so they are batch-only; `certify_committed_
 do not and can also be `load`ed in a session.
 
 - `load "src/AtkinLehner.m";` pulls in `QuadraticPoints/models_and_maps.m` plus
-  12 of the 14 src modules, in dependency order. Each header says whether the
+  13 of the 14 src modules, in dependency order. Each header says whether the
   module is loadable standalone: most are not, but `cm_points.m`, `cm_orders.m`
   and `cm_numerics.m` are self-contained (`tests/test_cm_points.m` loads
   `cm_points.m` directly).
 - `src/triple_covers.m` loads `AtkinLehner.m` itself — load it *instead*, not after.
-- `src/hnf_canonical.m` is not in the chain: load it *after* `AtkinLehner.m`, so
-  `all_diag_basis` and `modelsX0Nstar.m`'s helpers are already declared.
+- `src/hnf_canonical.m` is in the chain, just before `point_search.m`, whose
+  `HNF := true` option uses it. Scripts that also load it after `AtkinLehner.m`
+  only redefine the same functions.
 - Script parameters are checked with `assigned x` and are strings, so they need
   `StringToInteger`, or comparisons like `fast eq "1"`.
 
@@ -52,7 +53,7 @@ magma -b tests/test_cm_points.m # direct, no status accounting
 
 Suites are discovered by globbing `tests/test_*.m`, so a new file is picked up
 automatically. `SLOW_SUITES` at the top of `run.sh` currently excludes
-`test_find_examples test_311_jmap test_degree_formula`. Each suite is a separate
+`test_find_examples test_311_jmap test_degree_formula test_hnf_point_search`. Each suite is a separate
 Magma process. Status comes from the `@@TEST_RESULT@@` marker that
 `Report` prints, combined with exit code: exactly one marker + PASS + exit 0 =>
 `PASS`; one marker + FAIL + exit 1 => `FAIL`; anything else (including zero
@@ -73,8 +74,8 @@ casually: `--slow` is ~43 min, dominated by `test_311_jmap`.
   `point_search.m` the driver entry points; `star_degree.m` (c_n, delta_f, E^C_f);
   `classify_covers.m` (`ClassifyTripleCovers`); `cm_certify.m` exact-arithmetic
   proofs that a rational point is a given CM point (canonical and genus 2 models; the
-  mathematics is in `notes/cm_integrality.tex`); out-of-chain `triple_covers.m` and
-  `hnf_canonical.m`.
+  mathematics is in `notes/cm_integrality.tex`); `hnf_canonical.m` (the
+  saturated-HNF basis of the committed models); out-of-chain `triple_covers.m`.
 - `scripts/` — `gen_genus_models.m` (regenerates `data/genus<g>_models.m`),
   `certify_committed_models.m`, `classify_triple_covers.m` (writes
   `data/triple_cover_classification.txt`), `run_triple_covers.m`,
