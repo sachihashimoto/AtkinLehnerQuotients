@@ -158,19 +158,21 @@ construction, so the whole sweep is fast: measured **9.26 s total** for all
 ## Running the tests
 
 ```
-tests/run.sh                 # the 23 fast suites (the default), ~6.2 min
-tests/run.sh --slow          # all 26 suites, including the slow ones, ~43 min
+tests/run.sh                 # the 26 fast suites (the default), ~8 min
+tests/run.sh --slow          # all 30 suites, including the slow ones, ~55 min
 tests/run.sh <name>          # one suite, with its output streamed
 ```
 
-`--slow` means *also* run the slow suites, not *only* the slow ones. Three
+`--slow` means *also* run the slow suites, not *only* the slow ones. Four
 suites account for nearly all of the runtime — `test_311_jmap`,
-`test_find_examples`, and `test_degree_formula` — and are excluded from the
-default run. They are listed in `SLOW_SUITES` at the top of `tests/run.sh`.
+`test_triple_cover_table`, `test_find_examples`, and `test_degree_formula` — and
+are excluded from the default run. They are listed in `SLOW_SUITES` at the top of `tests/run.sh`.
 
-`test_311_jmap` dominates: it alone is ~31 min of the ~43 min total, because of
-the genus-26 pullbacks it does on X_0(311). Everything else put together is
-about 11 minutes. Long stretches with no output during that suite are expected.
+`test_311_jmap` dominates: it alone is ~31 min of the ~55 min total, because of
+the genus-26 pullbacks it does on X_0(311); long stretches with no output during
+that suite are expected. `test_triple_cover_table` takes ~12 min, because it
+computes the exact modular degree of every class. Everything else put together is
+about 11 minutes.
 
 Each suite runs in its own Magma process and reports one of three statuses:
 
