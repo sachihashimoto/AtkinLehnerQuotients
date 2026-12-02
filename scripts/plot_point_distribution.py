@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Distribution of the number of rational points on X_0^*(N), one row per genus.
+"""Distribution of the number of rational cusps and CM points on X_0^*(N), one row per genus.
 
 Each row is a histogram for one genus: the height of the bar over k is the
 fraction of the squarefree levels N of that genus whose curve X_0^*(N) has
@@ -18,27 +18,40 @@ Only the first and third fields are used here.  Regenerate the file with
 scripts/make_point_count_table.m.
 OUTPUT defaults to outputs/x0star_distribution_profiles.pdf.
 
+The figure counts the cusp and the rational CM points only.  These are the
+rational points known on these curves; genus 9 to 20 has not been searched
+for others.
+
 Needs matplotlib.
 """
+import argparse
 import os
-import sys
 from collections import Counter
 
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-args = [a for a in sys.argv[1:] if not a.startswith("--")]
-COUNTS = "--counts" in sys.argv
-GUIDES = "--no-guides" not in sys.argv
-DATA = args[0] if len(args) > 0 else "data/x0star_point_counts.txt"
-OUTPUT = args[1] if len(args) > 1 else "outputs/x0star_distribution_profiles.pdf"
+parser = argparse.ArgumentParser(
+    description="Draw the by-genus distribution of rational cusps and CM points on X_0^*(N).")
+parser.add_argument("data", nargs="?", default="data/x0star_point_counts.txt")
+parser.add_argument("output", nargs="?", default="outputs/x0star_distribution_profiles.pdf")
+parser.add_argument("--counts", action="store_true",
+                    help="print the number of curves above each bar")
+parser.add_argument("--no-guides", action="store_true",
+                    help="leave out the dotted 10%% and 20%% lines and the right-hand axis")
+opts = parser.parse_args()
+COUNTS = opts.counts
+GUIDES = not opts.no_guides
+DATA = opts.data
+OUTPUT = opts.output
 
 by_genus = {}
-for line in open(DATA):
-    parts = line.split()
-    if parts:
-        by_genus.setdefault(int(parts[0]), []).append(int(parts[2]))
+with open(DATA) as f:
+    for line in f:
+        parts = line.split()
+        if parts:
+            by_genus.setdefault(int(parts[0]), []).append(int(parts[2]))
 rows = sorted(by_genus.items())
 
 kmin = min(min(cs) for _, cs in rows)
@@ -116,7 +129,7 @@ ax.set_xticks(ks)
 ax.set_yticks(ticks)
 ax.set_yticklabels(labels, fontsize=9)
 ax.tick_params(axis="y", length=0)
-ax.set_xlabel(r"Number of rational points on $X_0^*(N)$", fontsize=11)
+ax.set_xlabel(r"Number of rational cusps and CM points on $X_0^*(N)$", fontsize=11)
 ax.set_ylabel("Genus and sample size", fontsize=11)
 
 # Right-hand axis: the percentage scale, repeated for each row.

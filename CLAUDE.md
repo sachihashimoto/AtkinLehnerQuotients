@@ -109,8 +109,8 @@ by-genus distribution figure into `outputs/` from `data/x0star_point_counts.txt`
   (`sachihashimoto/QuadraticPoints`). Without `git submodule update --init`, the
   first `load "QuadraticPoints/models_and_maps.m"` dies with `Could not open file`.
 - **`outputs/` is git-ignored and created on demand**: each script that writes
-  there (`gen_genus_models.m`, `pointsearch_*.m`, `run_pointsearch_g8.sh`) runs
-  its own `mkdir -p outputs` first.
+  there (`gen_genus_models.m`, `pointsearch_*.m`, `run_pointsearch_g8.sh`,
+  `plot_point_distribution.py`) creates it first.
 - **Star-forms cache read vs. write.** `StarModelWithForms` reads
   `data/starmodels/starforms_<N>.m` by default (that AL diagonalization is nearly
   all the cost of a level). It creates an absent entry, but an existing entry that
