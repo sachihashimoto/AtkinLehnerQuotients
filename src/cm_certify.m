@@ -20,6 +20,10 @@
 //                CertifyHyperellipticCMPoint(N, fs, Cs, pt, form, e)
 //                CertifyHyperellipticCMPoints(N, fs, Cs, G, R, chart, forms, hdeg, e)
 //                CMHeightBounds(N, fs, Cs, form, e)
+//                CertifyNonvanishingAtCM(N, fs, Cs, P, form, e)
+//                CertifyNoCommonHyperplane(rows)
+//                CertifyRankAtLeast(rows, r)
+//                CMPointDiscs(N, fs, Cs, form, e)
 //                DeligneConstants(fs, N)
 //                CMStabilizerOrder(form, N)
 //
@@ -587,4 +591,98 @@ function CertifyHyperellipticCMPoint(N, fs, Cs, pt, form, e : Prec := 128)
         return CertifyHyperellipticCMPoints(N, fs, Cs, Z*XX - X*ZZ, (Y/Z^3)*ZZ^3, 2, [form], 1, e : Prec := Prec);
     end if;
     return CertifyHyperellipticCMPoints(N, fs, Cs, ZZ, (Y/X^3)*XX^3, 1, [form], 1, e : Prec := Prec);
+end function;
+
+// ---------------------------------------------------------------------------
+// Nonvanishing.  A disc enclosing a value and missing 0 proves the value is
+// nonzero.  Unlike the vanishing tests above this needs no integrality, only
+// the value discs.  Their radii are set by the series cutoff (TailBits in
+// CMEvaluationData), not by Prec, so raising Prec does not shrink them.  Used
+// to rule out candidate special hyperplanes: a point off a hyperplane, or
+// points that lie on no common hyperplane.
+// ---------------------------------------------------------------------------
+
+// Disc enclosing P(v_1, ..., v_g) for the discs vals, P with rational
+// coefficients.
+function PolyDisc(P, vals, p)
+    z := <0/1, 0/1, 0/1>;
+    cs := Coefficients(P); ms := Monomials(P);
+    for t in [1..#cs] do
+        w := <1/1, 0/1, 0/1>;
+        ex := Exponents(ms[t]);
+        for i in [1..#ex] do
+            for k in [1..ex[i]] do w := CBMul(w, vals[i], p); end for;
+        end for;
+        z := CBAdd(z, CBScale(Rationals()!cs[t], w));
+    end for;
+    return z;
+end function;
+
+// Discs for a coordinate vector of the canonical image of the CM point given by
+// `form`: f^[e](tau), which is proportional to (f_1(tau) : ... : f_g(tau)) away
+// from elliptic points and replaces it at a point of stabilizer order e.
+// ok = false if e is not the exact stabilizer order or the series is too short.
+function CMPointDiscs(N, fs, Cs, form, e : Prec := 128)
+    if CMStabilizerOrder(form, N) ne e then return false, []; end if;
+    ok, vals := CMValueDiscs(N, fs, Cs, form, e, Prec);
+    return ok, vals;
+end function;
+
+// Proves P(phi(x)) != 0 for the CM point x given by `form` of elliptic order e,
+// that is, phi(x) does not lie on the hypersurface P = 0.  P homogeneous.
+function CertifyNonvanishingAtCM(N, fs, Cs, P, form, e : Prec := 128)
+    error if not IsHomogeneous(P),
+        Sprintf("CertifyNonvanishingAtCM: polynomial %o is not homogeneous (level %o, form %o)", P, N, form);
+    ok, vals := CMPointDiscs(N, fs, Cs, form, e : Prec := Prec);
+    if not ok then return false; end if;
+    return CBAbsLower(PolyDisc(P, vals, Prec), Prec) gt 0;
+end function;
+
+// Disc enclosing the determinant of a square matrix of discs, by expansion
+// along the first row.  Exact zero entries are skipped.
+function DiscDeterminant(M, p)
+    n := #M;
+    if n eq 1 then return M[1][1]; end if;
+    z := <0/1, 0/1, 0/1>;
+    for j in [1..n] do
+        if M[1][j] eq <0, 0, 0> then continue; end if;
+        minor := [[M[i][k] : k in [1..n] | k ne j] : i in [2..n]];
+        t := CBMul(M[1][j], DiscDeterminant(minor, p), p);
+        z := CBAdd(z, IsOdd(j) select t else CBScale(-1, t));
+    end for;
+    return z;
+end function;
+
+// Discs for a list of points: a rational point (a sequence of g rationals)
+// becomes exact discs, a CM point (a sequence of g discs <x, y, r> from
+// CMPointDiscs) is kept.  Pass a list [* *] when the two kinds are mixed.
+function PointRowsAsDiscs(rows)
+    return [Type(r[1]) eq Tup select r else [<Rationals()!c, 0/1, 0/1> : c in r] : r in rows];
+end function;
+
+// Proves that the coordinate vectors of the points `rows` (see PointRowsAsDiscs)
+// have rank at least r, by finding an r x r minor whose disc misses 0.  Returns
+// true with the row and column indices of that minor, or false ("not proved").
+function CertifyRankAtLeast(rows, r : Prec := 128)
+    g := #rows[1];
+    error if exists{x : x in rows | #x ne g},
+        Sprintf("CertifyRankAtLeast: rows have lengths %o, expected %o", [#x : x in rows], g);
+    if #rows lt r then return false, [], []; end if;
+    discs := PointRowsAsDiscs(rows);
+    for S in Subsets({1..#rows}, r) do
+        Sl := Sort(Setseq(S));
+        for C in Subsets({1..g}, r) do
+            Cl := Sort(Setseq(C));
+            minor := [[discs[i][j] : j in Cl] : i in Sl];
+            if CBAbsLower(DiscDeterminant(minor, Prec), Prec) gt 0 then return true, Sl, Cl; end if;
+        end for;
+    end for;
+    return false, [], [];
+end function;
+
+// Proves that the points `rows` of P^(g-1) lie on no common hyperplane: their
+// coordinate vectors have rank g.  false means "not proved", not "coplanar".
+function CertifyNoCommonHyperplane(rows : Prec := 128)
+    ok := CertifyRankAtLeast(rows, #rows[1] : Prec := Prec);
+    return ok;
 end function;

@@ -1,0 +1,390 @@
+Loading "src/AtkinLehner.m"
+Loading "QuadraticPoints/models_and_maps.m"
+Loading "src/cm_points.m"
+Loading "src/cm_orders.m"
+Loading "src/star_quotients.m"
+Loading "src/modelsX0Nstar.m"
+Loading "src/star_model_cache.m"
+Loading "src/star_degree.m"
+Loading "src/cm_numerics.m"
+Loading "src/classify_covers.m"
+Loading "src/fields_of_definition.m"
+Loading "src/cm_certify.m"
+Loading "src/labeling.m"
+Loading "src/point_search.m"
+Loading "data/cm_class_numbers.m"
+found CM point at discriminant -4
+found CM point at discriminant -8
+found CM point at discriminant -16
+found CM point at discriminant -88
+found CM point at discriminant -100
+found CM point at discriminant -20
+found CM point at discriminant -72
+found CM point at discriminant -36
+found CM point at discriminant -40
+
+=== N = 178 (genus 3): P = [ 9/4, 1/2, 1 ]; 10 rational special points, 34 CM 
+orbits of degree 2..3 ===
+  special plane 2*z[2] - z[3]: divisor <disc, mult> [ <-64, 1>, <0, 1> ]
+  special plane 2*z[1] + 3*z[2] - 6*z[3]: divisor <disc, mult> [ <-292, 1>, 
+<-100, 1> ]
+  special plane 2*z[1] - z[2] - 4*z[3]: divisor <disc, mult> [ <-136, 1>, <-72, 
+1> ]
+  special plane 2*z[1] + z[2] - 5*z[3]: divisor <disc, mult> [ <-180, 1>, <-36, 
+1> ]
+  special plane 2*z[1] - 3*z[2] - 3*z[3]: divisor <disc, mult> [ <-388, 1>, 
+<-40, 1> ]
+  5 special planes; 44 sets visited, 29 ruled out by rank, 15 planes classified,
+0 pencils  (47.3 s)
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -147
+found CM point at discriminant -75
+found CM point at discriminant -123
+
+=== N = 183 (genus 3): P = [ -20/9, -7/3, 1 ]; 10 rational special points, 34 CM
+orbits of degree 2..3 ===
+  special plane 3*z[1] - 2*z[2] + 2*z[3]: divisor <disc, mult> [ <-483, 1>, 
+<-75, 1> ]
+  special plane 3*z[1] - 5*z[2] - 5*z[3]: divisor <disc, mult> [ <-408, 1>, 
+<-48, 1> ]
+  2 special planes; 44 sets visited, 32 ruled out by rank, 12 planes classified,
+0 pencils  (36.3 s)
+found CM point at discriminant -8
+found CM point at discriminant -20
+found CM point at discriminant -72
+found CM point at discriminant -36
+found CM point at discriminant -408
+found CM point at discriminant -84
+found CM point at discriminant -228
+found CM point at discriminant -168
+found CM point at discriminant -312
+found CM point at discriminant -132
+
+=== N = 246 (genus 3): P = [ 1/4, 1/2, 1 ]; 11 rational special points, 40 CM 
+orbits of degree 2..3 ===
+  special plane 2*z[2] - z[3]: divisor <disc, mult> [ <-84, 1>, <-72, 1>, <0, 1>
+]
+  special plane 2*z[1] + z[2] - z[3]: divisor <disc, mult> [ <-264, 1>, <-168, 
+1> ]
+  special plane 2*z[1] - z[2]: divisor <disc, mult> [ <-39, 1>, <-20, 1> ]
+  special plane 2*z[1] - 3*z[2] + z[3]: divisor <disc, mult> [ <-564, 1>, <-36, 
+1> ]
+  4 special planes; 51 sets visited, 37 ruled out by rank, 14 planes classified,
+0 pencils  (74.3 s)
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -36
+found CM point at discriminant -760
+found CM point at discriminant -180
+found CM point at discriminant -120
+
+=== N = 290 (genus 3): P = [ -2/9, -5/3, 1 ]; 10 rational special points, 36 CM 
+orbits of degree 2..3 ===
+  special plane 3*z[1] - 4*z[2] - 6*z[3]: divisor <disc, mult> [ <-1060, 1>, 
+<-180, 1> ]
+  special plane 3*z[1] + 2*z[2] + 4*z[3]: divisor <disc, mult> [ <-1240, 1>, 
+<-100, 1> ]
+  special plane 3*z[1] - z[2] - z[3]: divisor <disc, mult> [ <-64, 1>, <-24, 1> 
+]
+  3 special planes; 46 sets visited, 33 ruled out by rank, 13 planes classified,
+0 pencils  (80.6 s)
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+found CM point at discriminant -340
+found CM point at discriminant -520
+found CM point at discriminant -120
+
+=== N = 310 (genus 3): P = [ 6, -2, 1 ]; 7 rational special points, 40 CM orbits
+of degree 2..3 ===
+  special plane z[1] + 3*z[2]: divisor <disc, mult> [ <-1860, 1>, <-60, 1> ]
+  special plane z[1] + 2*z[2] - 2*z[3]: divisor <disc, mult> [ <-136, 1>, <-120,
+1> ]
+  special plane z[2] + 2*z[3]: divisor <disc, mult> [ <-55, 1>, <0, 1> ]
+  special plane z[1] + z[2] - 4*z[3]: divisor <disc, mult> [ <-840, 1>, <-15, 1>
+]
+  4 special planes; 47 sets visited, 36 ruled out by rank, 11 planes classified,
+0 pencils  (80.5 s)
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+found CM point at discriminant -36
+found CM point at discriminant -408
+found CM point at discriminant -228
+found CM point at discriminant -168
+found CM point at discriminant -372
+found CM point at discriminant -312
+
+=== N = 318 (genus 3): P = [ 8, -2, 1 ]; 10 rational special points, 34 CM 
+orbits of degree 2..3 ===
+  special plane z[1] + 2*z[2] - 4*z[3]: divisor <disc, mult> [ <-852, 1>, <-372,
+1> ]
+  special plane z[1] + 3*z[2] - 2*z[3]: divisor <disc, mult> [ <-600, 1>, <-312,
+1> ]
+  special plane z[2] + 2*z[3]: divisor <disc, mult> [ <-228, 1>, <-15, 1>, <0, 
+1> ]
+  3 special planes; 44 sets visited, 32 ruled out by rank, 12 planes classified,
+0 pencils  (79.3 s)
+found CM point at discriminant -19
+found CM point at discriminant -91
+found CM point at discriminant -35
+
+=== N = 329 (genus 3): P = [ -1/4, -1/2, 1 ]; 4 rational special points, 24 CM 
+orbits of degree 2..3 ===
+  special plane 2*z[1] + z[2] + z[3]: divisor <disc, mult> [ <-52, 1>, <-35, 1> 
+]
+  special plane 2*z[1] - 3*z[2] - z[3]: divisor <disc, mult> [ <-1267, 1> ]
+  special plane 2*z[2] + z[3]: divisor <disc, mult> [ <-203, 1>, <0, 1> ]
+  special plane 2*z[1] - z[2]: divisor <disc, mult> [ <-31, 1> ]
+  4 special planes; 28 sets visited, 20 ruled out by rank, 8 planes classified, 
+0 pencils  (42.7 s)
+found CM point at discriminant -20
+found CM point at discriminant -340
+found CM point at discriminant -280
+found CM point at discriminant -760
+found CM point at discriminant -180
+found CM point at discriminant -120
+
+=== N = 430 (genus 3): P = [ 3/4, 1/2, 1 ]; 7 rational special points, 31 CM 
+orbits of degree 2..3 ===
+  special plane 2*z[2] - z[3]: divisor <disc, mult> [ <-820, 1>, <0, 1> ]
+  special plane 2*z[1] + z[2] - 2*z[3]: divisor <disc, mult> [ <-220, 1>, <-120,
+1> ]
+  special plane 2*z[1] - z[2] - z[3]: divisor <disc, mult> [ <-260, 1>, <-20, 1>
+]
+  3 special planes; 38 sets visited, 28 ruled out by rank, 10 planes classified,
+0 pencils  (80.1 s)
+found CM point at discriminant -91
+found CM point at discriminant -35
+found CM point at discriminant -40
+found CM point at discriminant -315
+found CM point at discriminant -595
+found CM point at discriminant -195
+
+=== N = 455 (genus 3): P = [ 3/4, 1/2, 1 ]; 7 rational special points, 30 CM 
+orbits of degree 2..3 ===
+  special plane 2*z[2] - z[3]: divisor <disc, mult> [ <-3640, 1>, <0, 1> ]
+  special plane 2*z[1] + z[2] - 2*z[3]: divisor <disc, mult> [ <-595, 1>, <-259,
+1> ]
+  special plane 2*z[1] - z[2] - z[3]: divisor <disc, mult> [ <-819, 1>, <-195, 
+1> ]
+  3 special planes; 37 sets visited, 27 ruled out by rank, 10 planes classified,
+0 pencils  (76.3 s)
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -36
+found CM point at discriminant -84
+found CM point at discriminant -240
+found CM point at discriminant -120
+
+=== N = 510 (genus 3): P = [ 8, 3, 1 ]; 7 rational special points, 51 CM orbits 
+of degree 2..3 ===
+  special plane z[2] - 3*z[3]: divisor <disc, mult> [ <-480, 1>, <0, 1> ]
+  special plane z[1] - 5*z[2] + 7*z[3]: divisor <disc, mult> [ <-14280, 1>, 
+<-60, 1> ]
+  special plane z[1] - 4*z[2] + 4*z[3]: divisor <disc, mult> [ <-2040, 1>, <-36,
+1> ]
+  special plane z[1] - 2*z[2] - 2*z[3]: divisor <disc, mult> [ <-744, 1> ]
+  special plane z[1] - 3*z[2] + z[3]: divisor <disc, mult> [ <-1140, 1>, <-240, 
+1> ]
+  special plane z[1] - 8*z[3]: divisor <disc, mult> [ <-31620, 1> ]
+  6 special planes; 58 sets visited, 45 ruled out by rank, 13 planes classified,
+0 pencils  (164.0 s)
+found CM point at discriminant -19
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -11
+found CM point at discriminant -28
+found CM point at discriminant -16
+
+=== N = 137 (genus 4): P = [ -1/8, 3/4, -1/2, 1 ]; 8 rational special points, 83
+CM orbits of degree 2..5 ===
+  special plane 2*z[3] + z[4]: divisor <disc, mult> [ <-112, 1>, <-8, 1>, <0, 2>
+]
+  special plane 2*z[1] + z[2] - z[3] - z[4]: divisor <disc, mult> [ <-115, 1>, 
+<-112, 1>, <-28, 1> ]
+  special plane 2*z[1] + z[2] - 7*z[3] - 4*z[4]: divisor <disc, mult> [ <-148, 
+1>, <-112, 1>, <-16, 1> ]
+  special plane 2*z[1] + z[2] - 3*z[3] - 2*z[4]: divisor <disc, mult> [ <-112, 
+1>, <-36, 1>, <-4, 1> ]
+  special plane 2*z[2] + z[3] - z[4]: divisor <disc, mult> [ <-235, 1>, <-60, 
+1>, <0, 1> ]
+  special plane 2*z[1] - z[2] - 4*z[3] - z[4]: divisor <disc, mult> [ <-107, 1>,
+<-11, 2> ]
+  special plane 2*z[1] - z[2] - 2*z[3]: divisor <disc, mult> [ <-76, 1>, <-16, 
+1>, <-4, 1> ]
+  special plane 2*z[1] - 5*z[2] + 4*z[4]: divisor <disc, mult> [ <-427, 1>, 
+<-19, 1>, <-4, 2> ]
+  special plane 2*z[1] + z[2] - 5*z[3] - 3*z[4]: divisor <disc, mult> [ <-112, 
+1>, <-19, 1>, <-11, 1>, <-7, 1> ]
+  special plane 2*z[2] - z[3] - 2*z[4]: divisor <disc, mult> [ <-32, 1>, <-11, 
+1>, <-4, 1>, <0, 1> ]
+  special plane 2*z[1] - 3*z[2] - z[3] + 2*z[4]: divisor <disc, mult> [ <-72, 
+1>, <-7, 2>, <-4, 1> ]
+  11 special planes; 732 sets visited, 648 ruled out by rank, 75 planes 
+classified, 8 pencils  (1096.3 s)
+found CM point at discriminant -19
+found CM point at discriminant -43
+found CM point at discriminant -11
+
+=== N = 311 (genus 4): P = [ 8, 4, 2, 1 ]; 4 rational special points, 77 CM 
+orbits of degree 2..5 ===
+  special plane z[1] - 2*z[2]: divisor <disc, mult> [ <-155, 1>, <-43, 1> ]
+  special plane z[3] - 2*z[4]: divisor <disc, mult> [ <-283, 1>, <0, 2> ]
+  special plane z[2] - z[3] - 2*z[4]: divisor <disc, mult> [ <-55, 1>, <0, 1> ]
+  special plane z[1] - 4*z[3]: divisor <disc, mult> [ <-1411, 1>, <-43, 1> ]
+  special plane z[1] - 3*z[2] + 2*z[3]: divisor <disc, mult> [ <-883, 1>, <-43, 
+2> ]
+  special plane z[1] - z[2] - z[3] - 2*z[4]: divisor <disc, mult> [ <-232, 1>, 
+<-123, 1>, <-19, 1> ]
+  special plane z[2] - 2*z[3]: divisor <disc, mult> [ <-76, 1>, <-43, 1>, <0, 1>
+]
+  special plane z[1] - z[2] - 2*z[3]: divisor <disc, mult> [ <-172, 1>, <-43, 
+1>, <-11, 1> ]
+  special plane z[1] - 2*z[2] - z[3] + 2*z[4]: divisor <disc, mult> [ <-184, 1>,
+<-19, 1> ]
+  special plane z[1] - 3*z[2] + z[3] + 2*z[4]: divisor <disc, mult> [ <-1243, 
+1>, <-11, 1> ]
+  10 special planes; 347 sets visited, 305 ruled out by rank, 38 planes 
+classified, 4 pencils  (2041.1 s)
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -36
+found CM point at discriminant -40
+found CM point at discriminant -340
+found CM point at discriminant -280
+found CM point at discriminant -120
+
+=== N = 370 (genus 4): P = [ 25, 9, 3, 1 ]; 9 rational special points, 97 CM 
+orbits of degree 2..5 ===
+  special plane z[1] - 3*z[2] + z[3] - z[4]: divisor <disc, mult> [ <-136, 1>, 
+<-84, 1>, <-16, 1> ]
+  special plane z[1] - 5*z[2] + 7*z[3] - z[4]: divisor <disc, mult> [ <-1380, 
+1>, <-324, 1> ]
+  special plane z[2] - 2*z[3] - 3*z[4]: divisor <disc, mult> [ <-340, 1>, <-260,
+1>, <-16, 1>, <0, 1> ]
+  special plane z[1] - z[2] - 5*z[3] - z[4]: divisor <disc, mult> [ <-2680, 1>, 
+<-120, 2> ]
+  special plane z[1] - 4*z[2] + 5*z[3] - 4*z[4]: divisor <disc, mult> [ <-1120, 
+1>, <-120, 1> ]
+  special plane z[1] - 4*z[2] + 3*z[3] + 2*z[4]: divisor <disc, mult> [ <-1080, 
+1>, <-16, 2> ]
+  special plane z[1] - 3*z[2] + 3*z[3] - 7*z[4]: divisor <disc, mult> [ <-2920, 
+1>, <-160, 1> ]
+  7 special planes; 799 sets visited, 726 ruled out by rank, 64 planes 
+classified, 9 pencils  (2608.4 s)
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -147
+found CM point at discriminant -75
+found CM point at discriminant -483
+found CM point at discriminant -1995
+
+=== N = 399 (genus 4): P = [ 5, -3/2, 1, 0 ]; 9 rational special points, 77 CM 
+orbits of degree 2..5 ===
+  special plane z[1] + 4*z[2] + z[3] - 7*z[4]: divisor <disc, mult> [ <-14763, 
+1>, <-56, 1>, <-48, 1> ]
+  special plane z[1] + 2*z[2] - 2*z[3] - 4*z[4]: divisor <disc, mult> [ <-1155, 
+1>, <-483, 1>, <-420, 1> ]
+  special plane z[4]: divisor <disc, mult> [ <-483, 1>, <-48, 1>, <0, 3> ]
+  special plane z[1] + 2*z[2] - 2*z[3] - z[4]: divisor <disc, mult> [ <-1995, 
+1>, <-483, 1>, <-147, 1>, <-84, 1> ]
+  special plane z[1] + 2*z[2] - 2*z[3] - 2*z[4]: divisor <disc, mult> [ <-483, 
+1>, <-108, 1>, <-75, 1> ]
+  special plane z[1] - 5*z[3] + 3*z[4]: divisor <disc, mult> [ <-3192, 1>, 
+<-411, 1> ]
+  6 special planes; 698 sets visited, 624 ruled out by rank, 65 planes 
+classified, 9 pencils  (1404.4 s)
+
+71 special planes over 14 levels; 0 unresolved
+
+\begin{tabular}{ccl}
+\toprule
+$N$ & $g$ & Special divisor $H \cdot X - P$ \\
+\midrule
+$178$ & $3$ & $-136$, $-72$ \\
+      &     & $-180$, $-36$ \\
+      &     & $-292$, $-100$ \\
+      &     & $-388$, $-40$ \\
+      &     & $-64$, cusp \\
+$183$ & $3$ & $-408$, $-48$ \\
+      &     & $-483$, $-75$ \\
+$246$ & $3$ & $-264$, $-168$ \\
+      &     & $-39$, $-20$ \\
+      &     & $-564$, $-36$ \\
+      &     & $-84$, $-72$, cusp \\
+$290$ & $3$ & $-1060$, $-180$ \\
+      &     & $-1240$, $-100$ \\
+      &     & $-64$, $-24$ \\
+$310$ & $3$ & $-136$, $-120$ \\
+      &     & $-1860$, $-60$ \\
+      &     & $-55$, cusp \\
+      &     & $-840$, $-15$ \\
+$318$ & $3$ & $-228$, $-15$, cusp \\
+      &     & $-600$, $-312$ \\
+      &     & $-852$, $-372$ \\
+$329$ & $3$ & $-1267$ \\
+      &     & $-203$, cusp \\
+      &     & $-31$ \\
+      &     & $-52$, $-35$ \\
+$430$ & $3$ & $-220$, $-120$ \\
+      &     & $-260$, $-20$ \\
+      &     & $-820$, cusp \\
+$455$ & $3$ & $-3640$, cusp \\
+      &     & $-595$, $-259$ \\
+      &     & $-819$, $-195$ \\
+$510$ & $3$ & $-1140$, $-240$ \\
+      &     & $-14280$, $-60$ \\
+      &     & $-2040$, $-36$ \\
+      &     & $-31620$ \\
+      &     & $-480$, cusp \\
+      &     & $-744$ \\
+$137$ & $4$ & $-107$, $-11$ ($\times 2$) \\
+      &     & $-112$, $-19$, $-11$, $-7$ \\
+      &     & $-112$, $-36$, $-4$ \\
+      &     & $-112$, $-8$, cusp ($\times 2$) \\
+      &     & $-115$, $-112$, $-28$ \\
+      &     & $-148$, $-112$, $-16$ \\
+      &     & $-235$, $-60$, cusp \\
+      &     & $-32$, $-11$, $-4$, cusp \\
+      &     & $-427$, $-19$, $-4$ ($\times 2$) \\
+      &     & $-72$, $-7$ ($\times 2$), $-4$ \\
+      &     & $-76$, $-16$, $-4$ \\
+$311$ & $4$ & $-1243$, $-11$ \\
+      &     & $-1411$, $-43$ \\
+      &     & $-155$, $-43$ \\
+      &     & $-172$, $-43$, $-11$ \\
+      &     & $-184$, $-19$ \\
+      &     & $-232$, $-123$, $-19$ \\
+      &     & $-283$, cusp ($\times 2$) \\
+      &     & $-55$, cusp \\
+      &     & $-76$, $-43$, cusp \\
+      &     & $-883$, $-43$ ($\times 2$) \\
+$370$ & $4$ & $-1080$, $-16$ ($\times 2$) \\
+      &     & $-1120$, $-120$ \\
+      &     & $-136$, $-84$, $-16$ \\
+      &     & $-1380$, $-324$ \\
+      &     & $-2680$, $-120$ ($\times 2$) \\
+      &     & $-2920$, $-160$ \\
+      &     & $-340$, $-260$, $-16$, cusp \\
+$399$ & $4$ & $-1155$, $-483$, $-420$ \\
+      &     & $-14763$, $-56$, $-48$ \\
+      &     & $-1995$, $-483$, $-147$, $-84$ \\
+      &     & $-3192$, $-411$ \\
+      &     & $-483$, $-108$, $-75$ \\
+      &     & $-483$, $-48$, cusp ($\times 3$) \\
+\bottomrule
+\end{tabular}
+Wrote data/plane_completeness_table.tex
