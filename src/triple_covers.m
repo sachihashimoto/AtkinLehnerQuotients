@@ -761,9 +761,25 @@ end function;
 //             points were all proved to be so (PlaceIsProvedCM) and together
 //             account for every CM point of that discriminant
 // verbose := false gives one-line reporting suitable for sweeps.
+//
+// Base points.  The image of a CM point is found by evaluating a polynomial
+// representation (F1 : F2 : F3) of pi at its numeric coordinates.  If the CM
+// point is a base point of that representation, all three values are zero up
+// to rounding, and their ratios are noise: RationalizeImage then reports
+// whichever coordinate the noise favours, typically (0 : 1 : 0).  That is
+// what happened for D = -156 on X_0(286)* -> 286c1 and D = -55 on
+// X_0(154)* -> 77a1, whose CM points were reported in the fiber over O while
+// they map to (3 : -2 : 1) and (0 : 0 : 1).  So a triple of values below
+// base_tol is never rationalized.  The other representations of piE (the
+// extended map of CMFiberSetup, when the caller passes it) are tried in turn,
+// and if every one degenerates, pi is extended: a morphism from a smooth curve
+// has, at each point, a representation that does not vanish there, so the
+// representations of Extend(pi) give the image.  The extension is read from the
+// cache when present and otherwise computed here without being saved.  Only if
+// even those degenerate (numerically) is the point counted as not evaluated.
 // ---------------------------------------------------------------------------
 function CMFiberForDisc(pi, X, E, fs_cm, rats, idx_to_disc, labels_ok,
-    M, D, ell_pts, disc_ell_pts : cc_prec := 200, verbose := true, prove := true)
+    M, D, ell_pts, disc_ell_pts : cc_prec := 200, verbose := true, prove := true, piE := 0)
 
     hyp := Type(X) eq CrvHyp;
     CC := ComplexField(cc_prec);
@@ -773,6 +789,14 @@ function CMFiberForDisc(pi, X, E, fs_cm, rats, idx_to_disc, labels_ok,
         if D in Keys(ell_pts[ell]) then ell_order := ell; break; end if;
     end for;
     eqs := DefiningPolynomials(pi);
+    eq_sets := [eqs];
+    if Type(piE) ne RngIntElt then
+        for alt in AllDefiningPolynomials(piE) do
+            if alt notin eq_sets then Append(~eq_sets, alt); end if;
+        end for;
+    end if;
+    base_tol := 10^(-(cc_prec div 3));
+    extended := false;
 
     // CMTauReps returns [] when there is no optimal embedding of the order,
     // rather than throwing.  One tau per <Gamma_0(M), AL>-orbit: distinct
@@ -805,7 +829,30 @@ function CMFiberForDisc(pi, X, E, fs_cm, rats, idx_to_disc, labels_ok,
             continue;
         end if;
         Append(~cm_evals, coords);
-        vals := [Evaluate(f, coords) : f in eqs];
+        vals := [];
+        for pass in [1, 2] do
+            for es in eq_sets do
+                v := [Evaluate(f, coords) : f in es];
+                if Max([Abs(c) : c in v]) gt base_tol then vals := v; break; end if;
+            end for;
+            if #vals gt 0 or extended then break; end if;
+            okE, piX := LoadExtendedMap(M, X, E);
+            if not okE then piX := Extend(pi); end if;
+            for alt in AllDefiningPolynomials(piX) do
+                if alt notin eq_sets then Append(~eq_sets, alt); end if;
+            end for;
+            extended := true;
+            if verbose then
+                printf "  (CM point at tau = %o is a base point of pi's representation; using Extend(pi), %o representations)\n",
+                    ComplexField(6) ! tau, #eq_sets;
+            end if;
+        end for;
+        if #vals eq 0 then
+            nbad +:= 1;
+            printf "  WARNING: CM point at tau = %o is a base point of all %o available representation(s) of pi; image not computed\n",
+                ComplexField(6) ! tau, #eq_sets;
+            continue;
+        end if;
         ok, Q := RationalizeImage(E, vals);
         if ok then
             if verbose then
@@ -1093,7 +1140,7 @@ function AnalyzeCMFiber(pi, X, E, fs, Sstar, M, D :
         CMFiberSetup(pi, X, fs, Sstar, M : B := B, label := label, cm_terms := cm_terms, confirm_deg2 := confirm_deg2);
     printf "\ndisc-%o CM points of X_0(%o)* and their images under pi:\n", D, M;
     results, status, proved := CMFiberForDisc(pi, X, E, fs_cm, rats, idx_to_disc, labels_ok,
-        M, D, ell_pts, disc_ell_pts : cc_prec := cc_prec, verbose := true);
+        M, D, ell_pts, disc_ell_pts : cc_prec := cc_prec, verbose := true, piE := piE);
     printf "status: %o\n", status;
     printf "CM points of disc %o proved to lie in these fibers: %o\n", D, proved;
     return results, proved;
@@ -1159,7 +1206,7 @@ function SweepCMFibers(pi, X, E, fs, Sstar, M :
     for D in discs do
         printf "\n--- D = %o (h = %o) ---\n", D, ClassNumber(QuadraticField(D));
         results, status, proved := CMFiberForDisc(pi, X, E, fs_cm, rats, idx_to_disc, labels_ok,
-            M, D, ell_pts, disc_ell_pts : cc_prec := cc_prec, verbose := true);
+            M, D, ell_pts, disc_ell_pts : cc_prec := cc_prec, verbose := true, piE := piE);
         printf "status: %o\n", status;
         if #results gt 0 then
             printf "CM points of disc %o proved to lie in these fibers: %o\n", D, proved;
