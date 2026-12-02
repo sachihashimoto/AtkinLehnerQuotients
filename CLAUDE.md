@@ -81,15 +81,18 @@ casually: `--slow` is ~43 min, dominated by `test_311_jmap`.
   `make_exceptional_table.m`, `make_plane_multiplicity_table.m`,
   `pointsearch_examples.m`, `pointsearch_g8.m` + `run_pointsearch_g8.sh`,
   `check_automorphisms.m` (verifies the paper tables' Automorphism column),
-  `check_fiber_table.m` (regenerates the paper's CM-fiber table), and the
-  one-off `automorphisms_<N|genus g>.m` automorphism checks.
-  `cm_terms_overrides.m` is a lookup table `load`ed by two scripts, not a script.
+  `check_fiber_table.m` (regenerates the paper's CM-fiber table),
+  `count_elliptic_cover_explanations.m` (which exceptional points of genus 2
+  to 4 an elliptic cover of degree 2 or 3 explains), and the one-off
+  `automorphisms_<N|genus g>.m` automorphism checks.
+  `cm_terms_overrides.m` is a lookup table `load`ed by three scripts, not a script.
 - `tests/` — one `test_*.m` per topic, `assertions.m` (shared), `run.sh`,
   and `logs/` (transcripts, git-ignored).
 - `data/` — `genus3_models.m`..`genus8_models.m` (one `models[N]` record per
   squarefree level, HNF basis, all curves in one shared `P`),
-  `triple_cover_classification.txt`, and `starmodels/` (cache; all 151 files are
-  git-tracked).
+  `triple_cover_classification.txt`, `starmodels/` (cache; all 151 files are
+  git-tracked), and `certificates/` (saved runs the paper cites, listed in its
+  README).
 
 Paper artifacts: `scripts/make_exceptional_table.m` reproduces the paper's
 exceptional-points table (~20 min; `fast:=1` for the ~1 min subset).

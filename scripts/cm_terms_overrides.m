@@ -5,7 +5,8 @@
 // `load "scripts/cm_terms_overrides.m";` by:
 //   - scripts/run_triple_covers.m
 //   - scripts/make_exceptional_table.m
-// Editing this file changes behavior for both.
+//   - scripts/count_elliptic_cover_explanations.m
+// Editing this file changes behavior for all three.
 //
 // What it's for: CMFiberSetup (src/triple_covers.m) asks for `cm_terms`
 // terms of a q-expansion when trying to pin down a CM point (default
