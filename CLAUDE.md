@@ -94,7 +94,10 @@ casually: `--slow` is ~43 min, dominated by `test_311_jmap`.
   through each exceptional point, writes `data/plane_completeness_table.tex`),
   `cm_small_class_numbers.m` (writes `data/cm_class_numbers.m`),
   `count_elliptic_cover_explanations.m` (which exceptional points of genus 2
-  to 4 an elliptic cover of degree 2 or 3 explains), and the one-off
+  to 4 an elliptic cover of degree 2 or 3 explains),
+  `make_point_count_table.m` (regenerates `data/x0star_point_counts.txt`) with
+  `plot_point_distribution.py` (draws the by-genus distribution figure from
+  it; Python with matplotlib, not Magma), and the one-off
   `automorphisms_<N|genus g>.m` automorphism checks.
   `cm_terms_overrides.m` is a lookup table `load`ed by three scripts, not a script.
 - `tests/` — one `test_*.m` per topic, `assertions.m` (shared), `run.sh`,
@@ -102,9 +105,11 @@ casually: `--slow` is ~43 min, dominated by `test_311_jmap`.
 - `data/` — `genus3_models.m`..`genus8_models.m` (one `models[N]` record per
   squarefree level, HNF basis, all curves in one shared `P`),
   `triple_cover_classification.txt`, `cm_class_numbers.m` (every imaginary
-  quadratic order of class number at most 48), `starmodels/` (cache; all 151
-  files are git-tracked), and `certificates/` (saved runs the paper cites,
-  listed in its README).
+  quadratic order of class number at most 48), `x0star_point_counts.txt`
+  (rational cusp and CM point counts for the 523 squarefree levels of genus 5
+  to 20, one line per level), `starmodels/` (cache; all 151 files are
+  git-tracked), and `certificates/` (saved runs the paper cites, listed in its
+  README).
 
 Paper artifacts: `scripts/make_exceptional_table.m` reproduces the paper's
 exceptional-points table (~20 min; `fast:=1` for the ~1 min subset).
@@ -114,7 +119,8 @@ LaTeX, each special point marked with its intersection multiplicity.
 `scripts/certify_plane_completeness.m` proves the complete list of special
 planes through each exceptional point (~2.5 h). `data/triple_cover_classification.txt`
 matches the paper's triple-cover table; `tests/test_triple_cover_table.m` pins
-the two against each other.
+the two against each other. `scripts/plot_point_distribution.py` draws the
+by-genus distribution figure into `outputs/` from `data/x0star_point_counts.txt`.
 
 ## Gotchas
 
@@ -122,8 +128,8 @@ the two against each other.
   (`sachihashimoto/QuadraticPoints`). Without `git submodule update --init`, the
   first `load "QuadraticPoints/models_and_maps.m"` dies with `Could not open file`.
 - **`outputs/` is git-ignored and created on demand**: each script that writes
-  there (`gen_genus_models.m`, `pointsearch_*.m`, `run_pointsearch_g8.sh`) runs
-  its own `mkdir -p outputs` first.
+  there (`gen_genus_models.m`, `pointsearch_*.m`, `run_pointsearch_g8.sh`,
+  `plot_point_distribution.py`) creates it first.
 - **Star-forms cache read vs. write.** `StarModelWithForms` reads
   `data/starmodels/starforms_<N>.m` by default (that AL diagonalization is nearly
   all the cost of a level). It creates an absent entry, but an existing entry that
