@@ -479,7 +479,7 @@ end function;
 // Main constructor.
 // ---------------------------------------------------------------------------
 
-// The Cremona-optimal curve of the isogeny class containing E.  ModularDegree
+// The Cremona-optimal curve of the isogeny class containing E.  ExactModularDegree
 // and StarDegree are only meaningful there, while the label handed to
 // BuildTripleCover names E^C_f, which need not be optimal (185c2).
 function OptimalCurveOfClass(E)
@@ -526,7 +526,7 @@ function BuildTripleCover(M, Elabel : expected := 3, allow_Ef := false,
     printf "M = %o, d = %o: E^C_f = %o (E_f = %o), delta_f = %o, factors %o, expected degree %o\n",
         M, d, Elabel, CremonaReference(Eopt), delta, factors, expdeg;
     if to_Ef then
-        Cord := Integers() ! (delta * 2^#PrimeDivisors(d) / ModularDegree(Eopt));
+        Cord := Integers() ! (delta * 2^#PrimeDivisors(d) / ExactModularDegree(Eopt));
         expdeg := ExactQuotient(expdeg, Cord);
     end if;
     error if expdeg ne expected,

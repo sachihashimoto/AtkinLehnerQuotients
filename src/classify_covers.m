@@ -45,14 +45,14 @@ end function;
 
 // Necessary conditions on delta_f from cheap exact data only, so the
 // modular-symbols computation of C is skipped for nearly every class.  |C|
-// divides #E(Q)[2] and is 1, 2 or 4; delta_f = |C| * ModularDegree / 2^omega.
+// divides #E(Q)[2] and is 1, 2 or 4; delta_f = |C| * ExactModularDegree / 2^omega.
 // A cover needs delta_f = 3 when d = N and delta_f * F = 3|C| when d != N
 // (F a positive integer), so in both cases delta_f divides 3|C|.
 // The obstruction lemma gives C = 0 outright when E(Q)[2] = 0, which is the
 // common case.  Neither condition can discard a genuine cover.
 function StarDegreeIsPlausible(E)
     om := #PrimeDivisors(Conductor(E));
-    md := ModularDegree(E);
+    md := ExactModularDegree(E);
     T  := TorsionSubgroup(E);
     n2 := #[t : t in T | 2*t eq T ! 0];
     for n in [1, 2, 4] do
