@@ -1264,6 +1264,14 @@ function AbsoluteSplittingField(L)
     return NumberField(DefiningPolynomial(AbsoluteField(L)));
 end function;
 
+// The irreducible components of X cap plane_eqn. AlgebraicDeg2Matches numbers
+// its components by position in this list and PlaneDivisor reads those numbers
+// back, so the two must share one list: nothing guarantees that two
+// IrreducibleComponents calls return the components in the same order.
+function PlaneComponents(X, plane_eqn)
+    return IrreducibleComponents(Scheme(AmbientSpace(X), DefiningEquations(X) cat [plane_eqn]));
+end function;
+
 // For a plane with degree-2 intersection components, decide which discriminant
 // in deg2pts lies on each component. Two stages per (component, disc) pair,
 // neither using numeric coordinate recognition of the CM evaluation:
@@ -1288,8 +1296,13 @@ end function;
 // ambiguous component contributes none. inconclusive holds discs sitting on an
 // inconclusive or ambiguous component, both meaning "not a usable negative". A
 // disc whose records are all "rejected" is in neither.
+//
+// comps: the components of X cap plane_eqn from PlaneComponents. A
+// component_idx counts the Degree 2 entries of this list, so a caller that
+// reads the indices against components (PlaneDivisor) passes the same list
+// here. Computed here when not given.
 function AlgebraicDeg2Matches(X, plane_eqn, deg2pts, N, fs, ell_pts, disc_ell_pts :
-    prec_lo := 200, prec_hi := 600, resid_C := 10^3, error_max_match := 10^-12, prove := true)
+    prec_lo := 200, prec_hi := 600, resid_C := 10^3, error_max_match := 10^-12, prove := true, comps := [])
     records := [* *];
     comp_status := [* *];
     matches := {Integers()|};
@@ -1297,10 +1310,9 @@ function AlgebraicDeg2Matches(X, plane_eqn, deg2pts, N, fs, ell_pts, disc_ell_pt
     proved := [* *];
     Cs := [];
     if #Keys(deg2pts) eq 0 then return matches, inconclusive, records, comp_status, proved; end if;
-    P_amb := AmbientSpace(X);
-    Scut := Scheme(P_amb, DefiningEquations(X) cat [plane_eqn]);
+    cs := #comps gt 0 select comps else PlaneComponents(X, plane_eqn);
     comp_idx := 0;
-    for comp in IrreducibleComponents(Scut) do
+    for comp in cs do
         if Degree(comp) ne 2 then continue; end if;
         comp_idx +:= 1;
         _, split_fld := PointsOverSplittingField(comp);
@@ -1450,6 +1462,79 @@ function AlgebraicDeg2Matches(X, plane_eqn, deg2pts, N, fs, ell_pts, disc_ell_pt
     return matches, inconclusive, records, comp_status, proved;
 end function;
 
+// The divisor X cap plane_eqn, one entry per closed point:
+// <kind, label, degree, multiplicity>, sorted by kind then label.
+//   kind          "exc", "cusp", "cm", or "unlabelled"
+//   label         the CM discriminant for "cm"; for "exc" the index j of the
+//                 point rats[j], j in exc_idxs, so a plane through two
+//                 exceptional points names both; else 0
+//   degree        number of geometric points in the Galois orbit
+//   multiplicity  intersection multiplicity of the plane at each of them
+//
+// A rational point takes its label from idx_to_disc (0 = cusp). A degree-2
+// point takes its label from comp_matches, confirmed <component_idx, disc>
+// pairs of AlgebraicDeg2Matches. A component_idx counts the Degree 2 entries
+// of the component list that call used, so that list must be passed as comps
+// whenever comp_matches is nonempty (see PlaneComponents). Points with no
+// label are kept as "unlabelled" rather than dropped, so the divisor is always
+// complete. A warning says why a point is unlabelled, unless the reason is
+// only that no CM disc was confirmed on it.
+//
+// IrreducibleComponents keeps the non-reduced structure: a component's Degree
+// is degree * multiplicity, and its reduced subscheme has Degree equal to the
+// degree of the point. The degrees times multiplicities sum to 2g-2, the
+// degree of a canonical divisor. Both hold for any plane section of the
+// canonical curve, so a failure is an error. Only callers that ask for
+// divisors (divisors := true in LabelAndAnalyze) reach these checks.
+function PlaneDivisor(N, X, plane_eqn, rats, exc_idxs, idx_to_disc, comp_matches : comps := [])
+    error if #comp_matches gt 0 and #comps eq 0,
+        Sprintf("PlaneDivisor: N = %o, plane %o: comp_matches index a component list, so that list must be passed as comps",
+                N, plane_eqn);
+    g := Genus(X);
+    cs := #comps gt 0 select comps else PlaneComponents(X, plane_eqn);
+    divisor := [];
+    deg2_idx := 0;
+    for comp in cs do
+        total := Degree(comp);
+        if total eq 2 then deg2_idx +:= 1; end if;
+        dpt := Degree(ReducedSubscheme(comp));
+        error if total mod dpt ne 0,
+            Sprintf("PlaneDivisor: N = %o, plane %o: a component of degree %o has support of degree %o",
+                    N, plane_eqn, total, dpt);
+        mult := total div dpt;
+        kind := "unlabelled"; label := 0;
+        if dpt eq 1 then
+            pt := Eltseq(RationalPoints(ReducedSubscheme(comp))[1]);
+            js := [j : j in [1..#rats] |
+                   Rank(Matrix(Rationals(), 2, g, [Eltseq(rats[j]), pt])) eq 1];
+            if #js eq 0 then
+                printf "WARNING: PlaneDivisor: N = %o, plane %o: rational point %o is not among the points searched; left unlabelled\n",
+                    N, plane_eqn, pt;
+            elif js[1] in exc_idxs then
+                kind := "exc"; label := js[1];
+            elif IsDefined(idx_to_disc, js[1]) then
+                label := idx_to_disc[js[1]];
+                kind := label eq 0 select "cusp" else "cm";
+            end if;
+        elif total eq 2 then
+            ds := {m[2] : m in comp_matches | m[1] eq deg2_idx};
+            if #ds eq 1 then
+                kind := "cm"; label := Rep(ds);
+            elif #ds gt 1 then
+                printf "WARNING: PlaneDivisor: N = %o, plane %o: degree-2 component %o has confirmed discs %o, " cat
+                       "but AlgebraicDeg2Matches confirms at most one per component; left unlabelled\n",
+                    N, plane_eqn, deg2_idx, Sort(Setseq(ds));
+            end if;
+        end if;
+        Append(~divisor, <kind, label, dpt, mult>);
+    end for;
+    deg := &+[Integers() | e[3]*e[4] : e in divisor];
+    error if deg ne 2*g - 2,
+        Sprintf("PlaneDivisor: N = %o, plane %o: divisor %o has degree %o, expected 2g-2 = %o",
+                N, plane_eqn, divisor, deg, 2*g - 2);
+    return Sort(divisor, func<a, b | a[1] ne b[1] select (a[1] lt b[1] select -1 else 1) else a[2] - b[2]>);
+end function;
+
 // Label rational points on a canonical X_0(N)* and run the coplanarity
 // searches. See LabelAndAnalyze_hyperelliptic above for why the hyperelliptic
 // case is a separate function.
@@ -1464,7 +1549,7 @@ end function;
 // the saved work it keeps them off the genus restrictions of the searches,
 // which apply to the analysis and not to the labeling.
 //
-// Each entry of `planes` is a 12-tuple:
+// Each entry of `planes` is a 14-tuple:
 //    1 exc_idx        the exceptional point this plane explains. Every plane
 //                     here meets X transversally there, tangent ones having
 //                     been dropped by the searches (see HyperplaneIsTangentAt),
@@ -1492,6 +1577,9 @@ end function;
 //   13 proved_component_matches  the <component_idx, disc> records of (9)
 //                     that were also proved in exact arithmetic
 //                     (src/cm_certify.m); empty with prove := false
+//   14 divisor        X cap plane_eqn point by point, with intersection
+//                     multiplicities; see PlaneDivisor. Empty unless
+//                     divisors := true
 //
 // Fields 5 and 8 answer different questions, and the distinction matters for
 // what you can claim. deg2_matched can be true because some unrelated disc
@@ -1513,7 +1601,10 @@ end function;
 // rc_cache: passed to Degree2Points and returned updated, so a caller looping
 //   over several N can share one cache rather than rebuilding a shared
 //   discriminant's fields per level.
-function LabelAndAnalyze(N, X, fs, rats, rat_cm_discs : prove := true, max_class_num := 0, analyze := true, confirm_deg2 := true, rc_cache := AssociativeArray(), prec_lo := 200, prec_hi := 600, resid_C := 10^3, recon_C := 10, error_max_recon := 10^-12, error_max_match := 10^-12)
+// divisors: default false. True fills field 14 (see PlaneDivisor), which
+//   costs extra exact computations per plane, so only
+//   scripts/make_plane_multiplicity_table.m asks for it.
+function LabelAndAnalyze(N, X, fs, rats, rat_cm_discs : prove := true, max_class_num := 0, analyze := true, confirm_deg2 := true, divisors := false, rc_cache := AssociativeArray(), prec_lo := 200, prec_hi := 600, resid_C := 10^3, recon_C := 10, error_max_recon := 10^-12, error_max_match := 10^-12)
     g := Genus(X);
     CC := ComplexField(200); tol := 10^-15;
     rats_cc := [[CC!c : c in Eltseq(r)] : r in rats];
@@ -1582,6 +1673,14 @@ function LabelAndAnalyze(N, X, fs, rats, rat_cm_discs : prove := true, max_class
     deg2pts, rc_cache := Degree2Points(N : max_class_num := max_class_num, compute_fields := confirm_deg2, rc_cache := rc_cache);
     print "Done.";
 
+    // Field 14, when asked for. A plane's components are computed once and
+    // given to both AlgebraicDeg2Matches and PlaneDivisor, so the component
+    // indices of field 9 refer to the list PlaneDivisor reads. With
+    // divisors := false, AlgebraicDeg2Matches computes its own.
+    plane_comps := func<eqn | divisors select PlaneComponents(X, eqn) else []>;
+    plane_divisor := func<eqn, comps, comp_matches | divisors select
+        PlaneDivisor(N, X, eqn, rats, exceptional_idxs, idx_to_disc, comp_matches : comps := comps) else []>;
+
     // Build the planes list (schema in the header above). Fields 7 and 8 are
     // sets because one plane geometry can legitimately be built from several
     // discriminants; merging keeps both provenances, where discarding either
@@ -1592,12 +1691,14 @@ function LabelAndAnalyze(N, X, fs, rats, rat_cm_discs : prove := true, max_class
         for e in r1_deg1 do
             on_cm := {idx_to_disc[j] : j in e[4] | IsDefined(idx_to_disc, j)};
             Append(~planes, <exc_idx, e[2], e[3], on_cm, false, {Integers()|},
-                             {Integers()|}, {Integers()|}, [* *], [* *], [rats[j] : j in e[4]], true, [* *]>);
+                             {Integers()|}, {Integers()|}, [* *], [* *], [rats[j] : j in e[4]], true, [* *],
+                             plane_divisor(e[2], plane_comps(e[2]), [* *])>);
         end for;
         for e in r1_deg2 do
             on_cm := {idx_to_disc[j] : j in e[4] | IsDefined(idx_to_disc, j)};
+            comps := plane_comps(e[2]);
             if confirm_deg2 then
-                alg_discs, inconclusive_discs, _, comp_status, comp_proved := AlgebraicDeg2Matches(X, e[2], deg2pts, N, fs, ell_pts, disc_ell_pts : prec_lo := prec_lo, prec_hi := prec_hi, resid_C := resid_C, error_max_match := error_max_match, prove := prove);
+                alg_discs, inconclusive_discs, _, comp_status, comp_proved := AlgebraicDeg2Matches(X, e[2], deg2pts, N, fs, ell_pts, disc_ell_pts : prec_lo := prec_lo, prec_hi := prec_hi, resid_C := resid_C, error_max_match := error_max_match, prove := prove, comps := comps);
             else
                 alg_discs := {Integers()|}; inconclusive_discs := {Integers()|}; comp_status := [* *]; comp_proved := [* *];
             end if;
@@ -1607,11 +1708,13 @@ function LabelAndAnalyze(N, X, fs, rats, rat_cm_discs : prove := true, max_class
             // if one disc is confirmed on two components of this plane and one
             // of those is ambiguous, its membership in alg_discs, earned on the
             // other component, would wrongly mark the ambiguous one confirmed.
+            confirmed_pairs := ComponentStatusPairs(comp_status, {"confirmed"});
             Append(~planes, <exc_idx, e[2], e[3], on_cm join alg_discs, #alg_discs gt 0, inconclusive_discs,
                              {Integers()|}, {Integers()|},
-                             ComponentStatusPairs(comp_status, {"confirmed"}),
+                             confirmed_pairs,
                              ComponentStatusPairs(comp_status, {"inconclusive", "ambiguous"}),
-                             [rats[j] : j in e[4]], true, comp_proved>);
+                             [rats[j] : j in e[4]], true, comp_proved,
+                             plane_divisor(e[2], comps, confirmed_pairs)>);
         end for;
     end for;
 
@@ -1656,8 +1759,9 @@ function LabelAndAnalyze(N, X, fs, rats, rat_cm_discs : prove := true, max_class
                 error_max_recon := error_max_recon, error_max_match := error_max_match);
             for e in r2 do
                 on_cm := {idx_to_disc[j] : j in e[4] | IsDefined(idx_to_disc, j)};
+                comps := plane_comps(e[2]);
                 if confirm_deg2 then
-                    alg_discs, inconclusive_discs, _, comp_status, comp_proved := AlgebraicDeg2Matches(X, e[2], deg2pts, N, fs, ell_pts, disc_ell_pts : prec_lo := prec_lo, prec_hi := prec_hi, resid_C := resid_C, error_max_match := error_max_match, prove := prove);
+                    alg_discs, inconclusive_discs, _, comp_status, comp_proved := AlgebraicDeg2Matches(X, e[2], deg2pts, N, fs, ell_pts, disc_ell_pts : prec_lo := prec_lo, prec_hi := prec_hi, resid_C := resid_C, error_max_match := error_max_match, prove := prove, comps := comps);
                 else
                     alg_discs := {Integers()|}; inconclusive_discs := {Integers()|}; comp_status := [* *]; comp_proved := [* *];
                 end if;
@@ -1670,11 +1774,13 @@ function LabelAndAnalyze(N, X, fs, rats, rat_cm_discs : prove := true, max_class
                     conf := source_disc in alg_discs select {source_disc} else {Integers()|};
                     // Built from comp_status, not by filtering records against
                     // alg_discs; see the Search 1 branch above for why.
+                    confirmed_pairs := ComponentStatusPairs(comp_status, {"confirmed"});
                     Append(~planes, <exc_idx, e[2], e[3], on_cm join alg_discs, #alg_discs gt 0, inconclusive_discs,
                                      src, conf,
-                                     ComponentStatusPairs(comp_status, {"confirmed"}),
+                                     confirmed_pairs,
                                      ComponentStatusPairs(comp_status, {"inconclusive", "ambiguous"}),
-                                     [rats[j] : j in e[4]], true, comp_proved>);
+                                     [rats[j] : j in e[4]], true, comp_proved,
+                                     plane_divisor(e[2], comps, confirmed_pairs)>);
                 else
                     // Same geometry found again via a different discriminant:
                     // merge it into the existing record rather than discard it.
@@ -1683,7 +1789,7 @@ function LabelAndAnalyze(N, X, fs, rats, rat_cm_discs : prove := true, max_class
                     new_src := p[7] join {source_disc};
                     new_conf := p[8];
                     if source_disc in alg_discs then Include(~new_conf, source_disc); end if;
-                    planes[pi] := <p[1], p[2], p[3], p[4], p[5], p[6], new_src, new_conf, p[9], p[10], p[11], p[12], p[13]>;
+                    planes[pi] := <p[1], p[2], p[3], p[4], p[5], p[6], new_src, new_conf, p[9], p[10], p[11], p[12], p[13], p[14]>;
                 end if;
             end for;
             if covered(exc_idx, planes) then break; end if;
@@ -1723,6 +1829,9 @@ function LabelAndAnalyze(N, X, fs, rats, rat_cm_discs : prove := true, max_class
             printf "    source_discs=%o  confirmed_source_discs=%o\n", e[7], e[8];
         end if;
         printf "    exact rational points on plane: %o\n", e[11];
+        if #e[14] gt 0 then
+            printf "    divisor <kind, label, degree, multiplicity>: %o\n", e[14];
+        end if;
         if #e[9] gt 0 then
             printf "    confirmed component matches (component_idx, disc): %o\n", e[9];
         end if;
