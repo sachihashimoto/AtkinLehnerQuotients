@@ -2,7 +2,9 @@
 // Tests for the exact CM certificates in src/cm_certify.m.
 // Run: tests/run.sh test_cm_certify
 //
-// The mathematics is in notes/cm_integrality.tex. Expected values come from
+// The certificates rest on the integrality result in the appendix of the paper
+// (Proposition prop:algebraic, Theorem thm:cmpoints, Remark rem:ellipticpoints;
+// summarized in the header of src/cm_certify.m). Expected values come from
 // Magma's own real arithmetic (for the ball functions) and from the point
 // search and the existing floating-point labeling (for the CM points), never
 // from this module.
@@ -47,6 +49,7 @@ for N in [137, 311, 178] do
 end for;
 
 printf "\n=== Rational CM points are proved, level by level ===\n";
+direct := AssociativeArray();   // <N, D> -> <e, proved by CertifyRationalCMPoint>
 for N in [137, 311, 178] do
     rats, X, fs := point_search_X0Nstar(N, 1000);
     discs := Keys(RationalCMDiscs(N));
@@ -76,6 +79,7 @@ for N in [137, 311, 178] do
             a := [Integers()!(den*c) : c in P]; a := [c div GCD(a) : c in a];
             AssertEqual(~results, ok and forall{i : i in [1..#a] | Abs(a[i]) le hb[i]}, true,
                 Sprintf("N=%o D=%o orbit %o: coordinates %o within proved bounds %o", N, d, k, a, hb));
+            if k eq 1 then direct[<N, d>] := <e, CertifyRationalCMPoint(N, fs, Cs, P, forms[k], e)>; end if;
         end for;
     end for;
 
@@ -89,6 +93,13 @@ for N in [137, 311, 178] do
     end for;
     printf "N=%o: %o of %o rational points are proved CM; the rest are %o\n", N, #proved, #rats,
         [j : j in [1..#rats] | j notin proved];
+end for;
+
+// The constant N^e grows with the elliptic order e, so check direct
+// CertifyRationalCMPoint proofs at elliptic points of order 2 and 4.
+for t in [<137, -4, 2>, <178, -8, 2>, <178, -4, 4>] do
+    AssertEqual(~results, IsDefined(direct, <t[1], t[2]>) select direct[<t[1], t[2]>] else <0, false>, <t[3], true>,
+        Sprintf("N=%o D=%o: CertifyRationalCMPoint proves the point, elliptic order %o", t[1], t[2], t[3]));
 end for;
 
 printf "\n=== A plane through a conjugate pair (N=311, D=-123) ===\n";
@@ -201,5 +212,22 @@ ok := CMHeightBounds(N, fs, Cs, form, e0);
 AssertEqual(~results, ok, true, "N=137 D=-19: height bounds with the true order");
 ok := CMHeightBounds(N, fs, Cs, form, e0 + 1);
 AssertEqual(~results, ok, false, "N=137 D=-19: a wrong order is refused");
+// Callers round at the precision CMEvaluationData returns, which must grow
+// with ExtraBits (TailBits 48 plus 64 guard bits).
+ok, _, _, _, p := CMEvaluationData(N, fs, form, e0, 128 : ExtraBits := 150);
+AssertEqual(~results, <ok, p>, <true, 48 + 150 + 64>, "N=137 D=-19: working precision covers ExtraBits = 150");
+ok, _, _, _, p := CMEvaluationData(N, fs, form, e0, 128);
+AssertEqual(~results, <ok, p>, <true, 128>, "N=137 D=-19: working precision is Prec when ExtraBits = 0");
+
+printf "\n=== The constant in the integrality statement ===\n";
+// c_{N,k} = N^(k/2), written out by hand.
+AssertEqual(~results, DenominatorConstant(67, 2), 67, "DenominatorConstant(67, 2)");
+AssertEqual(~results, DenominatorConstant(30, 2), 30, "DenominatorConstant(30, 2)");
+AssertEqual(~results, DenominatorConstant(6, 4), 36, "DenominatorConstant(6, 4)");
+AssertEqual(~results, DenominatorConstant(35, 6), 35^3, "DenominatorConstant(35, 6)");
+// N = 137, s0 = 2, form [137, 15, 1] (Delta = 4*137 - 225 = 323), e = 1,
+// U = L = 1: c^2 * (323/(4*137^2)) = 137^2 * 323/(4*137^2) = 323/4.
+AssertEqual(~results, NuPowerUpper(137, [137, 15, 1], 1, 1, 1), 323/4,
+    "N=137, weight 2: NuPowerUpper by hand");
 
 Report(~results, "test_cm_certify");

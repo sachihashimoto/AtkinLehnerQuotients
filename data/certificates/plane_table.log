@@ -48,50 +48,80 @@ Planes found: 10 (5 with algebraic CM match)
   exc=rats[8]: 2*z[1] - z[2] - 4*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -136, -72 }  
 matched=true
     exact rational points on plane: [ (1 : -2 : 1), (9/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -136, 2, 1>, <"cm", 
+-72, 1, 1>, <"exc", 8, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -136> *]
     proved component matches (component_idx, disc): [* <1, -136> *]
   exc=rats[8]: 2*z[1] - 5*z[2] - 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -20 }  
 matched=false
     exact rational points on plane: [ (9/4 : 1/2 : 1), (1 : 0 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -20, 1, 1>, <"exc", 8,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[8]: 2*z[1] + z[2] - 5*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -180, -36 }  
 matched=true
     exact rational points on plane: [ (2 : 1 : 1), (9/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -180, 2, 1>, <"cm", 
+-36, 1, 1>, <"exc", 8, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -180> *]
     proved component matches (component_idx, disc): [* <1, -180> *]
   exc=rats[8]: 2*z[1] - 3*z[2] - 3*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -388, -40 }  
 matched=true
     exact rational points on plane: [ (0 : -1 : 1), (9/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -388, 2, 1>, <"cm", 
+-40, 1, 1>, <"exc", 8, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -388> *]
     proved component matches (component_idx, disc): [* <1, -388> *]
   exc=rats[8]: 2*z[1] + 3*z[2] - 6*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -292, -100 } 
 matched=true
     exact rational points on plane: [ (3 : 0 : 1), (9/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -292, 2, 1>, <"cm", 
+-100, 1, 1>, <"exc", 8, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -292> *]
     proved component matches (component_idx, disc): [* <1, -292> *]
   exc=rats[8]: 2*z[1] - 9*z[2]=0  comps=[ 1, 1, 2 ]  CM={ -88 }  matched=false
     exact rational points on plane: [ (0 : 0 : 1), (9/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -88, 1, 1>, <"exc", 8,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[8]: 2*z[1] + 5*z[2] - 7*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -8 }  
 matched=false
     exact rational points on plane: [ (1 : 1 : 1), (9/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -8, 1, 1>, <"exc", 8, 
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[8]: 4*z[1] - 4*z[2] - 7*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -4 }  
 matched=false
     exact rational points on plane: [ (1/2 : -5/4 : 1), (9/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -4, 1, 1>, <"exc", 8, 
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[8]: 4*z[1] - 9*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -16 }  matched=false
     exact rational points on plane: [ (9/4 : 1/2 : 1), (0 : 1 : 0) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -16, 1, 1>, <"exc", 8,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[8]: 2*z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -64, cusp }  
 matched=true
     exact rational points on plane: [ (9/4 : 1/2 : 1), (1 : 0 : 0) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -64, 2, 1>, <"cusp", 
+0, 1, 1>, <"exc", 8, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -64> *]
     proved component matches (component_idx, disc): [* <1, -64> *]
 All exceptional points geometrically covered: true
 All exceptional points CM-confirmed: true
 All exceptional points on a plane with a proved CM pair: true
-  5 confirmed plane(s)  (20.460 s)
+  5 confirmed plane(s)  (18.110 s)
     { -136, -72 }   comps = [ 1, 1, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -136, 2, 1>, <"cm", 
+-72, 1, 1>, <"exc", 8, 1, 1> ]
     { -180, -36 }   comps = [ 1, 1, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -180, 2, 1>, <"cm", 
+-36, 1, 1>, <"exc", 8, 1, 1> ]
     { -388, -40 }   comps = [ 1, 1, 2 ]  <- published row
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -388, 2, 1>, <"cm", 
+-40, 1, 1>, <"exc", 8, 1, 1> ]
     { -292, -100 }   comps = [ 1, 1, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -292, 2, 1>, <"cm", 
+-100, 1, 1>, <"exc", 8, 1, 1> ]
     { -64, 0 }   comps = [ 1, 1, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -64, 2, 1>, <"cusp",
+0, 1, 1>, <"exc", 8, 1, 1> ]
 === N = 183 (genus 3) ===
 found CM point at discriminant -3
 found CM point at discriminant -27
@@ -128,42 +158,66 @@ Planes found: 10 (2 with algebraic CM match)
   exc=rats[11]: 15*z[1] - 19*z[2] - 11*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -12 }  
 matched=false
     exact rational points on plane: [ (2 : 1 : 1), (-20/9 : -7/3 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -12, 1, 1>, <"exc", 
+11, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[11]: 60*z[1] - 67*z[2] - 23*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -60 }  
 matched=false
     exact rational points on plane: [ (3/2 : 1 : 1), (-20/9 : -7/3 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -60, 1, 1>, <"exc", 
+11, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[11]: 6*z[1] - 7*z[2] - 3*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -15 }  
 matched=false
     exact rational points on plane: [ (1/2 : 0 : 1), (-20/9 : -7/3 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -15, 1, 1>, <"exc", 
+11, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[11]: 21*z[1] - 38*z[2] - 42*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -147 }  
 matched=false
     exact rational points on plane: [ (2 : 0 : 1), (-20/9 : -7/3 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -147, 1, 1>, <"exc", 
+11, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[11]: 21*z[1] - 29*z[2] - 21*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -3 }  
 matched=false
     exact rational points on plane: [ (30 : 21 : 1), (-20/9 : -7/3 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -3, 1, 1>, <"exc", 11,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[11]: 3*z[2] + 7*z[3]=0  comps=[ 1, 1, 2 ]  CM={ cusp }  matched=false
     exact rational points on plane: [ (1 : 0 : 0), (-20/9 : -7/3 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cusp", 0, 1, 1>, <"exc", 
+11, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[11]: 21*z[1] - 20*z[2]=0  comps=[ 1, 1, 2 ]  CM={ -27 }  
 matched=false
     exact rational points on plane: [ (0 : 0 : 1), (-20/9 : -7/3 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -27, 1, 1>, <"exc", 
+11, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[11]: 3*z[1] - 2*z[2] + 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -483, -75 } 
 matched=true
     exact rational points on plane: [ (0 : 1 : 1), (-20/9 : -7/3 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -483, 2, 1>, <"cm", 
+-75, 1, 1>, <"exc", 11, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -483> *]
     proved component matches (component_idx, disc): [* <1, -483> *]
   exc=rats[11]: 3*z[1] - 5*z[2] - 5*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -408, -48 } 
 matched=true
     exact rational points on plane: [ (0 : -1 : 1), (-20/9 : -7/3 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -408, 2, 1>, <"cm", 
+-48, 1, 1>, <"exc", 11, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -408> *]
     proved component matches (component_idx, disc): [* <1, -408> *]
   exc=rats[11]: 3*z[1] - 20*z[2] - 40*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -123 }  
 matched=false
     exact rational points on plane: [ (0 : -2 : 1), (-20/9 : -7/3 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -123, 1, 1>, <"exc", 
+11, 1, 1>, <"unlabelled", 0, 2, 1> ]
 All exceptional points geometrically covered: true
 All exceptional points CM-confirmed: true
 All exceptional points on a plane with a proved CM pair: true
-  2 confirmed plane(s)  (15.600 s)
+  2 confirmed plane(s)  (13.570 s)
     { -483, -75 }   comps = [ 1, 1, 2 ]  <- published row
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -483, 2, 1>, <"cm", 
+-75, 1, 1>, <"exc", 11, 1, 1> ]
     { -408, -48 }   comps = [ 1, 1, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -408, 2, 1>, <"cm", 
+-48, 1, 1>, <"exc", 11, 1, 1> ]
 === N = 246 (genus 3) ===
 found CM point at discriminant -8
 found CM point at discriminant -20
@@ -203,41 +257,65 @@ Planes found: 9 (3 with algebraic CM match)
 matched=false
     exact rational points on plane: [ (1/4 : 1/2 : 1), (1 : 0 : 0), (1 : 1/2 : 
 1), (0 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -84, 1, 1>, <"cm", 
+-72, 1, 1>, <"cusp", 0, 1, 1>, <"exc", 1, 1, 1> ]
   exc=rats[1]: 2*z[1] + 5*z[2] - 3*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -228 }  
 matched=false
     exact rational points on plane: [ (1/4 : 1/2 : 1), (-1 : 1 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -228, 1, 1>, <"exc", 
+1, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[1]: 2*z[1] - 7*z[2] + 3*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -408 }  
 matched=false
     exact rational points on plane: [ (1/4 : 1/2 : 1), (2 : 1 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -408, 1, 1>, <"exc", 
+1, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[1]: 2*z[1] - 3*z[2] + z[3]=0  comps=[ 1, 1, 2 ]  CM={ -564, -36 }  
 matched=true
     exact rational points on plane: [ (1/4 : 1/2 : 1), (1 : 1 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -564, 2, 1>, <"cm", 
+-36, 1, 1>, <"exc", 1, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -564> *]
     proved component matches (component_idx, disc): [* <1, -564> *]
   exc=rats[1]: 2*z[1] + z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -264, -168 }  
 matched=true
     exact rational points on plane: [ (1/4 : 1/2 : 1), (1 : -1 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -264, 2, 1>, <"cm", 
+-168, 1, 1>, <"exc", 1, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -264> *]
     proved component matches (component_idx, disc): [* <1, -264> *]
   exc=rats[1]: 4*z[1] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -132 }  matched=false
     exact rational points on plane: [ (1/4 : 1/2 : 1), (0 : 1 : 0) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -132, 1, 1>, <"exc", 
+1, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[1]: 6*z[1] - z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -8 }  
 matched=false
     exact rational points on plane: [ (1/4 : 1/2 : 1), (0 : -1 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -8, 1, 1>, <"exc", 1, 
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[1]: 2*z[1] + 3*z[2] - 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -312 }  
 matched=false
     exact rational points on plane: [ (1/4 : 1/2 : 1), (-2 : 2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -312, 1, 1>, <"exc", 
+1, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[1]: 2*z[1] - z[2]=0  comps=[ 1, 1, 2 ]  CM={ -39, -20 }  matched=true
     exact rational points on plane: [ (1/4 : 1/2 : 1), (0 : 0 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -39, 2, 1>, <"cm", 
+-20, 1, 1>, <"exc", 1, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -39> *]
     proved component matches (component_idx, disc): [* <1, -39> *]
 All exceptional points geometrically covered: true
 All exceptional points CM-confirmed: true
 All exceptional points on a plane with a proved CM pair: true
-  3 confirmed plane(s)  (34.940 s)
+  3 confirmed plane(s)  (27.340 s)
     { -564, -36 }   comps = [ 1, 1, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -564, 2, 1>, <"cm", 
+-36, 1, 1>, <"exc", 1, 1, 1> ]
     { -264, -168 }   comps = [ 1, 1, 2 ]  <- published row
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -264, 2, 1>, <"cm", 
+-168, 1, 1>, <"exc", 1, 1, 1> ]
     { -39, -20 }   comps = [ 1, 1, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -39, 2, 1>, <"cm", 
+-20, 1, 1>, <"exc", 1, 1, 1> ]
 === N = 290 (genus 3) ===
 found CM point at discriminant -4
 found CM point at discriminant -16
@@ -274,43 +352,69 @@ Planes found: 10 (3 with algebraic CM match)
   exc=rats[5]: 12*z[1] - 7*z[2] - 9*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -20 }  
 matched=false
     exact rational points on plane: [ (-1 : -3 : 1), (-2/9 : -5/3 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -20, 1, 1>, <"exc", 5,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[5]: 9*z[1] - 9*z[2] - 13*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -4 }  
 matched=false
     exact rational points on plane: [ (-2/9 : -5/3 : 1), (5/3 : 2/9 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -4, 1, 1>, <"exc", 5, 
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[5]: 24*z[1] - 29*z[2] - 43*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -760 }  
 matched=false
     exact rational points on plane: [ (-2/9 : -5/3 : 1), (3 : 1 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -760, 1, 1>, <"exc", 
+5, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[5]: 3*z[1] - 4*z[2] - 6*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -1060, -180 }
 matched=true
     exact rational points on plane: [ (2 : 0 : 1), (-2/9 : -5/3 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -1060, 2, 1>, <"cm", 
+-180, 1, 1>, <"exc", 5, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -1060> *]
     proved component matches (component_idx, disc): [* <1, -1060> *]
   exc=rats[5]: 15*z[1] - 2*z[2]=0  comps=[ 1, 1, 2 ]  CM={ -120 }  matched=false
     exact rational points on plane: [ (-2/9 : -5/3 : 1), (0 : 0 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -120, 1, 1>, <"exc", 
+5, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[5]: 3*z[1] - z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -64, -24 }  
 matched=true
     exact rational points on plane: [ (0 : -1 : 1), (-2/9 : -5/3 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -64, 2, 1>, <"cm", 
+-24, 1, 1>, <"exc", 5, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -64> *]
     proved component matches (component_idx, disc): [* <1, -64> *]
   exc=rats[5]: 3*z[1] + 2*z[2] + 4*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -1240, -100 }
 matched=true
     exact rational points on plane: [ (0 : -2 : 1), (-2/9 : -5/3 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -1240, 2, 1>, <"cm", 
+-100, 1, 1>, <"exc", 5, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -1240> *]
     proved component matches (component_idx, disc): [* <1, -1240> *]
   exc=rats[5]: 9*z[1] + 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -36 }  matched=false
     exact rational points on plane: [ (-2/9 : -5/3 : 1), (0 : 1 : 0) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -36, 1, 1>, <"exc", 5,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[5]: 15*z[1] - 11*z[2] - 15*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -16 }  
 matched=false
     exact rational points on plane: [ (-2/9 : -5/3 : 1), (1 : 0 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -16, 1, 1>, <"exc", 5,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[5]: 3*z[2] + 5*z[3]=0  comps=[ 1, 1, 2 ]  CM={ cusp }  matched=false
     exact rational points on plane: [ (-2/9 : -5/3 : 1), (1 : 0 : 0) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cusp", 0, 1, 1>, <"exc", 5,
+1, 1>, <"unlabelled", 0, 2, 1> ]
 All exceptional points geometrically covered: true
 All exceptional points CM-confirmed: true
 All exceptional points on a plane with a proved CM pair: true
-  3 confirmed plane(s)  (40.610 s)
+  3 confirmed plane(s)  (34.050 s)
     { -1060, -180 }   comps = [ 1, 1, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -1060, 2, 1>, <"cm",
+-180, 1, 1>, <"exc", 5, 1, 1> ]
     { -64, -24 }   comps = [ 1, 1, 2 ]  <- published row
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -64, 2, 1>, <"cm", 
+-24, 1, 1>, <"exc", 5, 1, 1> ]
     { -1240, -100 }   comps = [ 1, 1, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -1240, 2, 1>, <"cm",
+-100, 1, 1>, <"exc", 5, 1, 1> ]
 === N = 310 (genus 3) ===
 found CM point at discriminant -15
 found CM point at discriminant -60
@@ -340,35 +444,55 @@ Planes found: 7 (3 with algebraic CM match)
   exc=rats[1]: z[2] + 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -55, cusp }  
 matched=true
     exact rational points on plane: [ (6 : -2 : 1), (1 : 0 : 0) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -55, 2, 1>, <"cusp", 
+0, 1, 1>, <"exc", 1, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -55> *]
     proved component matches (component_idx, disc): [* <1, -55> *]
   exc=rats[1]: z[1] + 2*z[2] - 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -136, -120 }  
 matched=true
     exact rational points on plane: [ (6 : -2 : 1), (1 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -136, 2, 1>, <"cm", 
+-120, 1, 1>, <"exc", 1, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -136> *]
     proved component matches (component_idx, disc): [* <1, -136> *]
   exc=rats[1]: z[1] + z[2] - 4*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -840, -15 }  
 matched=true
     exact rational points on plane: [ (6 : -2 : 1), (2 : 2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -840, 2, 1>, <"cm", 
+-15, 1, 1>, <"exc", 1, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -840> *]
     proved component matches (component_idx, disc): [* <1, -840> *]
   exc=rats[1]: 3*z[1] + 8*z[2] - 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -520 }  
 matched=false
     exact rational points on plane: [ (6 : -2 : 1), (2 : -1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -520, 1, 1>, <"exc", 
+1, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[1]: z[1] + 3*z[2]=0  comps=[ 1, 1, 2 ]  CM={ -60 }  matched=false
     exact rational points on plane: [ (6 : -2 : 1), (0 : 0 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -60, 1, 1>, <"exc", 1,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[1]: z[1] - 6*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -24 }  matched=false
     exact rational points on plane: [ (6 : -2 : 1), (0 : 1 : 0) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -24, 1, 1>, <"exc", 1,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[1]: 3*z[1] + 4*z[2] - 10*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -340 }  
 matched=false
     exact rational points on plane: [ (6 : -2 : 1), (2 : 1 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -340, 1, 1>, <"exc", 
+1, 1, 1>, <"unlabelled", 0, 2, 1> ]
 All exceptional points geometrically covered: true
 All exceptional points CM-confirmed: true
 All exceptional points on a plane with a proved CM pair: true
-  3 confirmed plane(s)  (35.770 s)
+  3 confirmed plane(s)  (30.840 s)
     { -55, 0 }   comps = [ 1, 1, 2 ]  <- published row
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -55, 2, 1>, <"cusp",
+0, 1, 1>, <"exc", 1, 1, 1> ]
     { -136, -120 }   comps = [ 1, 1, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -136, 2, 1>, <"cm", 
+-120, 1, 1>, <"exc", 1, 1, 1> ]
     { -840, -15 }   comps = [ 1, 1, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -840, 2, 1>, <"cm", 
+-15, 1, 1>, <"exc", 1, 1, 1> ]
 === N = 318 (genus 3) ===
 found CM point at discriminant -15
 found CM point at discriminant -60
@@ -406,35 +530,55 @@ Planes found: 8 (2 with algebraic CM match)
 matched=false
     exact rational points on plane: [ (-1 : -2 : 1), (1 : 0 : 0), (8 : -2 : 1), 
 (0 : -2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -228, 1, 1>, <"cm", 
+-15, 1, 1>, <"cusp", 0, 1, 1>, <"exc", 9, 1, 1> ]
   exc=rats[9]: z[1] + 4*z[2]=0  comps=[ 1, 1, 2 ]  CM={ -36 }  matched=false
     exact rational points on plane: [ (0 : 0 : 1), (8 : -2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -36, 1, 1>, <"exc", 9,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[9]: z[1] + 3*z[2] - 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -600, -312 }  
 matched=true
     exact rational points on plane: [ (2 : 0 : 1), (8 : -2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -600, 2, 1>, <"cm", 
+-312, 1, 1>, <"exc", 9, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -600> *]
     proved component matches (component_idx, disc): [* <1, -600> *]
   exc=rats[9]: z[1] - z[2] - 10*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -408 }  
 matched=false
     exact rational points on plane: [ (2 : -8 : 1), (8 : -2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -408, 1, 1>, <"exc", 
+9, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[9]: z[1] + 8*z[2] + 8*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -24 }  
 matched=false
     exact rational points on plane: [ (0 : -1 : 1), (8 : -2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -24, 1, 1>, <"exc", 9,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[9]: z[1] + 2*z[2] - 4*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -852, -372 }  
 matched=true
     exact rational points on plane: [ (2 : 1 : 1), (8 : -2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -852, 2, 1>, <"cm", 
+-372, 1, 1>, <"exc", 9, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -852> *]
     proved component matches (component_idx, disc): [* <1, -852> *]
   exc=rats[9]: 2*z[1] + 7*z[2] - 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -60 }  
 matched=false
     exact rational points on plane: [ (1 : 0 : 1), (8 : -2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -60, 1, 1>, <"exc", 9,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[9]: z[1] - 8*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -168 }  matched=false
     exact rational points on plane: [ (8 : -2 : 1), (0 : 1 : 0) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -168, 1, 1>, <"exc", 
+9, 1, 1>, <"unlabelled", 0, 2, 1> ]
 All exceptional points geometrically covered: true
 All exceptional points CM-confirmed: true
 All exceptional points on a plane with a proved CM pair: true
-  2 confirmed plane(s)  (33.650 s)
+  2 confirmed plane(s)  (29.830 s)
     { -600, -312 }   comps = [ 1, 1, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -600, 2, 1>, <"cm", 
+-312, 1, 1>, <"exc", 9, 1, 1> ]
     { -852, -372 }   comps = [ 1, 1, 2 ]  <- published row
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -852, 2, 1>, <"cm", 
+-372, 1, 1>, <"exc", 9, 1, 1> ]
 === N = 329 (genus 3) ===
 found CM point at discriminant -19
 found CM point at discriminant -91
@@ -457,25 +601,37 @@ Done.
 Planes found: 4 (2 with algebraic CM match)
   exc=rats[1]: 4*z[1] + z[3]=0  comps=[ 1, 1, 2 ]  CM={ -19 }  matched=false
     exact rational points on plane: [ (-1/4 : -1/2 : 1), (0 : 1 : 0) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -19, 1, 1>, <"exc", 1,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[1]: 2*z[2] + z[3]=0  comps=[ 1, 1, 2 ]  CM={ -203, cusp }  
 matched=true
     exact rational points on plane: [ (-1/4 : -1/2 : 1), (1 : 0 : 0) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -203, 2, 1>, <"cusp", 
+0, 1, 1>, <"exc", 1, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -203> *]
     proved component matches (component_idx, disc): [* <1, -203> *]
   exc=rats[1]: 2*z[1] + z[2] + z[3]=0  comps=[ 1, 1, 2 ]  CM={ -52, -35 }  
 matched=true
     exact rational points on plane: [ (-1/4 : -1/2 : 1), (0 : -1 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -52, 2, 1>, <"cm", 
+-35, 1, 1>, <"exc", 1, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -52> *]
     proved component matches (component_idx, disc): [* <1, -52> *]
   exc=rats[1]: 4*z[1] - 4*z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -91 }  
 matched=false
     exact rational points on plane: [ (-1/4 : -1/2 : 1), (1 : 1 : 0) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -91, 1, 1>, <"exc", 1,
+1, 1>, <"unlabelled", 0, 2, 1> ]
 All exceptional points geometrically covered: true
 All exceptional points CM-confirmed: true
 All exceptional points on a plane with a proved CM pair: true
-  2 confirmed plane(s)  (11.970 s)
+  2 confirmed plane(s)  (16.120 s)
     { -203, 0 }   comps = [ 1, 1, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -203, 2, 1>, 
+<"cusp", 0, 1, 1>, <"exc", 1, 1, 1> ]
     { -52, -35 }   comps = [ 1, 1, 2 ]  <- published row
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -52, 2, 1>, <"cm", 
+-35, 1, 1>, <"exc", 1, 1, 1> ]
 === N = 430 (genus 3) ===
 found CM point at discriminant -20
 found CM point at discriminant -340
@@ -505,36 +661,56 @@ Planes found: 7 (3 with algebraic CM match)
   exc=rats[8]: 8*z[1] + 2*z[2] - 7*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -180 }  
 matched=false
     exact rational points on plane: [ (1 : -1/2 : 1), (3/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -180, 1, 1>, <"exc", 
+8, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[8]: 2*z[1] - 3*z[2]=0  comps=[ 1, 1, 2 ]  CM={ -340 }  matched=false
     exact rational points on plane: [ (-3 : -2 : 1), (3/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -340, 1, 1>, <"exc", 
+8, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[8]: 4*z[1] + 8*z[2] - 7*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -760 }  
 matched=false
     exact rational points on plane: [ (-2 : 1 : 0), (3/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -760, 1, 1>, <"exc", 
+8, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[8]: 2*z[1] + z[2] - 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -220, -120 }  
 matched=true
     exact rational points on plane: [ (1 : 0 : 1), (3/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -220, 2, 1>, <"cm", 
+-120, 1, 1>, <"exc", 8, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -220> *]
     proved component matches (component_idx, disc): [* <1, -220> *]
   exc=rats[8]: 4*z[1] - 4*z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -280 }  
 matched=false
     exact rational points on plane: [ (1 : 1 : 0), (3/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -280, 1, 1>, <"exc", 
+8, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[8]: 2*z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -820, cusp }  
 matched=true
     exact rational points on plane: [ (1 : 0 : 0), (3/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -820, 2, 1>, <"cusp", 
+0, 1, 1>, <"exc", 8, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -820> *]
     proved component matches (component_idx, disc): [* <1, -820> *]
   exc=rats[8]: 2*z[1] - z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -260, -20 }  
 matched=true
     exact rational points on plane: [ (1 : 1 : 1), (3/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -260, 2, 1>, <"cm", 
+-20, 1, 1>, <"exc", 8, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -260> *]
     proved component matches (component_idx, disc): [* <1, -260> *]
 All exceptional points geometrically covered: true
 All exceptional points CM-confirmed: true
 All exceptional points on a plane with a proved CM pair: true
-  3 confirmed plane(s)  (35.350 s)
+  3 confirmed plane(s)  (45.780 s)
     { -220, -120 }   comps = [ 1, 1, 2 ]  <- published row
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -220, 2, 1>, <"cm", 
+-120, 1, 1>, <"exc", 8, 1, 1> ]
     { -820, 0 }   comps = [ 1, 1, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -820, 2, 1>, 
+<"cusp", 0, 1, 1>, <"exc", 8, 1, 1> ]
     { -260, -20 }   comps = [ 1, 1, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -260, 2, 1>, <"cm", 
+-20, 1, 1>, <"exc", 8, 1, 1> ]
 === N = 455 (genus 3) ===
 found CM point at discriminant -91
 found CM point at discriminant -35
@@ -564,31 +740,49 @@ Planes found: 7 (2 with algebraic CM match)
   exc=rats[5]: 2*z[1] - z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ -819, -195 }  
 matched=true
     exact rational points on plane: [ (0 : -1 : 1), (3/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -819, 2, 1>, <"cm", 
+-195, 1, 1>, <"exc", 5, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -819> *]
     proved component matches (component_idx, disc): [* <1, -819> *]
   exc=rats[5]: 4*z[1] + 4*z[2] - 5*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -91 }  
 matched=false
     exact rational points on plane: [ (-1 : 1 : 0), (3/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -91, 1, 1>, <"exc", 5,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[5]: 8*z[1] - 2*z[2] - 5*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -40 }  
 matched=false
     exact rational points on plane: [ (1/2 : -1/2 : 1), (3/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -40, 1, 1>, <"exc", 5,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[5]: 4*z[1] - 3*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -35 }  matched=false
     exact rational points on plane: [ (3/4 : 1/2 : 1), (0 : 1 : 0) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -35, 1, 1>, <"exc", 5,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[5]: 2*z[1] - 3*z[2]=0  comps=[ 1, 1, 2 ]  CM={ -315 }  matched=false
     exact rational points on plane: [ (-1 : -2/3 : 1), (3/4 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -315, 1, 1>, <"exc", 
+5, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[5]: 2*z[2] - z[3]=0  comps=[ 1, 1, 2 ]  CM={ cusp }  matched=false
     exact rational points on plane: [ (3/4 : 1/2 : 1), (1 : 0 : 0) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cusp", 0, 1, 1>, <"exc", 5,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[5]: 2*z[1] + z[2] - 2*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -595, -259 }  
 matched=true
     exact rational points on plane: [ (3/4 : 1/2 : 1), (1 : 0 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -595, 1, 1>, <"cm", 
+-259, 2, 1>, <"exc", 5, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -259> *]
     proved component matches (component_idx, disc): [* <1, -259> *]
 All exceptional points geometrically covered: true
 All exceptional points CM-confirmed: true
 All exceptional points on a plane with a proved CM pair: true
-  2 confirmed plane(s)  (34.680 s)
+  2 confirmed plane(s)  (35.110 s)
     { -819, -195 }   comps = [ 1, 1, 2 ]  <- published row
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -819, 2, 1>, <"cm", 
+-195, 1, 1>, <"exc", 5, 1, 1> ]
     { -595, -259 }   comps = [ 1, 1, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -595, 1, 1>, <"cm", 
+-259, 2, 1>, <"exc", 5, 1, 1> ]
 === N = 510 (genus 3) ===
 found CM point at discriminant -15
 found CM point at discriminant -60
@@ -618,30 +812,46 @@ Planes found: 7 (1 with algebraic CM match)
   exc=rats[3]: z[1] - 5*z[2] + 7*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -60 }  
 matched=false
     exact rational points on plane: [ (4/3 : 5/3 : 1), (8 : 3 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -60, 1, 1>, <"exc", 3,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[3]: z[1] - 3*z[2] + z[3]=0  comps=[ 1, 1, 2 ]  CM={ -240 }  
 matched=false
     exact rational points on plane: [ (0 : 1/3 : 1), (8 : 3 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -240, 1, 1>, <"exc", 
+3, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[3]: z[1] - 4*z[2] + 4*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -36 }  
 matched=false
     exact rational points on plane: [ (8 : 3 : 1), (0 : 1 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -36, 1, 1>, <"exc", 3,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[3]: 3*z[1] - 8*z[2]=0  comps=[ 1, 1, 2 ]  CM={ -84 }  matched=false
     exact rational points on plane: [ (8 : 3 : 1), (0 : 0 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -84, 1, 1>, <"exc", 3,
+1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[3]: 2*z[1] - 3*z[2] - 7*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -120 }  
 matched=false
     exact rational points on plane: [ (8 : 3 : 1), (2 : -1 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -120, 1, 1>, <"exc", 
+3, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[3]: z[2] - 3*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -480, cusp }  
 matched=true
     exact rational points on plane: [ (8 : 3 : 1), (1 : 0 : 0) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -480, 2, 1>, <"cusp", 
+0, 1, 1>, <"exc", 3, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -480> *]
     proved component matches (component_idx, disc): [* <1, -480> *]
   exc=rats[3]: z[1] - z[2] - 5*z[3]=0  comps=[ 1, 1, 2 ]  CM={ -15 }  
 matched=false
     exact rational points on plane: [ (8 : 3 : 1), (4 : -1 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -15, 1, 1>, <"exc", 3,
+1, 1>, <"unlabelled", 0, 2, 1> ]
 All exceptional points geometrically covered: true
 All exceptional points CM-confirmed: true
 All exceptional points on a plane with a proved CM pair: true
-  1 confirmed plane(s)  (71.690 s)
+  1 confirmed plane(s)  (64.080 s)
     { -480, 0 }   comps = [ 1, 1, 2 ]  <- published row
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -480, 2, 1>, 
+<"cusp", 0, 1, 1>, <"exc", 3, 1, 1> ]
 === N = 137 (genus 4) ===
 found CM point at discriminant -19
 found CM point at discriminant -4
@@ -681,49 +891,73 @@ Planes found: 7 (5 with algebraic CM match)
 -11, -8 }  matched=false
     exact rational points on plane: [ (0 : 1 : 0 : 0), (1 : 2 : 0 : 1), (1 : 1 :
 0 : 1), (-1/8 : 3/4 : -1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -16, 1, 1>, <"cm", 
+-11, 1, 1>, <"cm", -8, 1, 1>, <"exc", 8, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[8]: 2*z[2] - z[3] - 2*z[4]=0  comps=[ 1, 1, 1, 1, 2 ]  CM={ -32, -11,
 -4, cusp }  matched=true
     exact rational points on plane: [ (3 : 2 : 2 : 1), (1 : 0 : 0 : 0), (1 : 1 :
 0 : 1), (-1/8 : 3/4 : -1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -32, 2, 1>, <"cm", 
+-11, 1, 1>, <"cm", -4, 1, 1>, <"cusp", 0, 1, 1>, <"exc", 8, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -32> *]
     proved component matches (component_idx, disc): [* <1, -32> *]
   exc=rats[8]: 4*z[2] - 4*z[3] - 5*z[4]=0  comps=[ 1, 1, 1, 1, 2 ]  CM={ -28, 
 -7, cusp }  matched=false
     exact rational points on plane: [ (0 : 1 : 1 : 0), (1 : 0 : 0 : 0), (-1/8 : 
 3/4 : -1/2 : 1), (2 : 1 : 1 : 0) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -28, 1, 1>, <"cm", -7,
+1, 1>, <"cusp", 0, 1, 1>, <"exc", 8, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[8]: 2*z[1] + z[2] - 5*z[3] - 3*z[4]=0  comps=[ 1, 1, 1, 1, 2 ]  CM={ 
 -112, -19, -11, -7 }  matched=true
     exact rational points on plane: [ (3 : 2 : 1 : 1), (1 : 1 : 0 : 1), (-1/8 : 
 3/4 : -1/2 : 1), (2 : 1 : 1 : 0) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -112, 2, 1>, <"cm", 
+-19, 1, 1>, <"cm", -11, 1, 1>, <"cm", -7, 1, 1>, <"exc", 8, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -112> *]
     proved component matches (component_idx, disc): [* <1, -112> *]
   exc=rats[8]: 2*z[1] - 5*z[2] + 4*z[4]=0  comps=[ 1, 1, 2, 2 ]  CM={ -427, -19,
 -4 }  matched=true
     exact rational points on plane: [ (3 : 2 : 1 : 1), (3 : 2 : 2 : 1), (-1/8 : 
 3/4 : -1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -427, 2, 1>, <"cm", 
+-19, 1, 1>, <"cm", -4, 1, 2>, <"exc", 8, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <2, -427> *]
     proved component matches (component_idx, disc): [* <2, -427> *]
   exc=rats[8]: 2*z[1] - 3*z[2] - z[3] + 2*z[4]=0  comps=[ 1, 1, 2, 2 ]  CM={ 
 -72, -7, -4 }  matched=true
     exact rational points on plane: [ (3 : 2 : 2 : 1), (-1/8 : 3/4 : -1/2 : 1), 
 (2 : 1 : 1 : 0) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -72, 2, 1>, <"cm", -7,
+1, 2>, <"cm", -4, 1, 1>, <"exc", 8, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <2, -72> *]
     proved component matches (component_idx, disc): [* <2, -72> *]
   exc=rats[8]: 2*z[3] + z[4]=0  comps=[ 1, 1, 2, 2 ]  CM={ -112, -8, cusp }  
 matched=true
     exact rational points on plane: [ (0 : 1 : 0 : 0), (1 : 0 : 0 : 0), (-1/8 : 
 3/4 : -1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -112, 2, 1>, <"cm", 
+-8, 1, 1>, <"cusp", 0, 1, 2>, <"exc", 8, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -112> *]
     proved component matches (component_idx, disc): [* <1, -112> *]
 All exceptional points geometrically covered: true
 All exceptional points CM-confirmed: true
 All exceptional points on a plane with a proved CM pair: true
-  5 confirmed plane(s)  (9.160 s)
+  5 confirmed plane(s)  (8.510 s)
     { -32, -11, -4, 0 }   comps = [ 1, 1, 1, 1, 2 ]  <- published row
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -32, 2, 1>, <"cm", 
+-11, 1, 1>, <"cm", -4, 1, 1>, <"cusp", 0, 1, 1>, <"exc", 8, 1, 1> ]
     { -112, -19, -11, -7 }   comps = [ 1, 1, 1, 1, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -112, 2, 1>, <"cm", 
+-19, 1, 1>, <"cm", -11, 1, 1>, <"cm", -7, 1, 1>, <"exc", 8, 1, 1> ]
     { -427, -19, -4 }   comps = [ 1, 1, 2, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -427, 2, 1>, <"cm", 
+-19, 1, 1>, <"cm", -4, 1, 2>, <"exc", 8, 1, 1> ]
     { -72, -7, -4 }   comps = [ 1, 1, 2, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -72, 2, 1>, <"cm", 
+-7, 1, 2>, <"cm", -4, 1, 1>, <"exc", 8, 1, 1> ]
     { -112, -8, 0 }   comps = [ 1, 1, 2, 2 ]
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -112, 2, 1>, <"cm", 
+-8, 1, 1>, <"cusp", 0, 1, 2>, <"exc", 8, 1, 1> ]
 === N = 311 (genus 4) ===
 found CM point at discriminant -19
 found CM point at discriminant -43
@@ -748,14 +982,18 @@ Planes found: 1 (1 with algebraic CM match)
 -123, -19 }  matched=true
     source_discs={ -232 }  confirmed_source_discs={ -232 }
     exact rational points on plane: [ (1 : 0 : 1 : 0), (8 : 4 : 2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -232, 2, 1>, <"cm", 
+-123, 2, 1>, <"cm", -19, 1, 1>, <"exc", 3, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -232>, <2, -123> 
 *]
     proved component matches (component_idx, disc): [* <1, -232>, <2, -123> *]
 All exceptional points geometrically covered: true
 All exceptional points CM-confirmed: true
 All exceptional points on a plane with a proved CM pair: true
-  1 confirmed plane(s)  (8.380 s)
+  1 confirmed plane(s)  (6.880 s)
     { -232, -123, -19 }   comps = [ 1, 1, 2, 2 ]  <- published row
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -232, 2, 1>, <"cm", 
+-123, 2, 1>, <"cm", -19, 1, 1>, <"exc", 3, 1, 1> ]
 === N = 370 (genus 4) ===
 found CM point at discriminant -4
 found CM point at discriminant -16
@@ -791,29 +1029,41 @@ Planes found: 5 (1 with algebraic CM match)
 -260, -16, cusp }  matched=true
     exact rational points on plane: [ (0 : -1 : -2 : 1), (-2 : 3 : 0 : 1), (1 : 
 0 : 0 : 0), (25 : 9 : 3 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -340, 1, 1>, <"cm", 
+-260, 2, 1>, <"cm", -16, 1, 1>, <"cusp", 0, 1, 1>, <"exc", 9, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -260> *]
     proved component matches (component_idx, disc): [* <1, -260> *]
   exc=rats[9]: 13*z[1] - 17*z[2] - 43*z[3] - 43*z[4]=0  comps=[ 1, 1, 1, 1, 2 ] 
 CM={ -280, -40, -4 }  matched=false
     exact rational points on plane: [ (0 : 0 : -1 : 1), (-2 : 1 : -2 : 1), (25 :
 9 : 3 : 1), (-16/15 : -7/3 : -2/5 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -280, 1, 1>, <"cm", 
+-40, 1, 1>, <"cm", -4, 1, 1>, <"exc", 9, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[9]: 3*z[2] - 10*z[3] + 3*z[4]=0  comps=[ 1, 1, 1, 1, 2 ]  CM={ -120, 
 -4, cusp }  matched=false
     exact rational points on plane: [ (0 : -1 : 0 : 1), (1 : 0 : 0 : 0), (25 : 9
 : 3 : 1), (-16/15 : -7/3 : -2/5 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -120, 1, 1>, <"cm", 
+-4, 1, 1>, <"cusp", 0, 1, 1>, <"exc", 9, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[9]: z[1] - 2*z[2] - z[3] - 4*z[4]=0  comps=[ 1, 1, 1, 1, 2 ]  CM={ 
 -100, -16, -4 }  matched=false
     exact rational points on plane: [ (0 : -1 : -2 : 1), (1 : 0 : 1 : 0), (25 : 
 9 : 3 : 1), (-16/15 : -7/3 : -2/5 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -100, 1, 1>, <"cm", 
+-16, 1, 1>, <"cm", -4, 1, 1>, <"exc", 9, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[9]: z[1] + z[2] - 11*z[3] - z[4]=0  comps=[ 1, 1, 1, 1, 2 ]  CM={ 
 -340, -36, -4 }  matched=false
     exact rational points on plane: [ (2/3 : 1/3 : 0 : 1), (-2 : 3 : 0 : 1), (25
 : 9 : 3 : 1), (-16/15 : -7/3 : -2/5 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -340, 1, 1>, <"cm", 
+-36, 1, 1>, <"cm", -4, 1, 1>, <"exc", 9, 1, 1>, <"unlabelled", 0, 2, 1> ]
 All exceptional points geometrically covered: true
 All exceptional points CM-confirmed: true
 All exceptional points on a plane with a proved CM pair: true
-  1 confirmed plane(s)  (48.020 s)
+  1 confirmed plane(s)  (40.510 s)
     { -340, -260, -16, 0 }   comps = [ 1, 1, 1, 1, 2 ]  <- published row
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -340, 1, 1>, <"cm", 
+-260, 2, 1>, <"cm", -16, 1, 1>, <"cusp", 0, 1, 1>, <"exc", 9, 1, 1> ]
 === N = 399 (genus 4) ===
 found CM point at discriminant -3
 found CM point at discriminant -27
@@ -851,20 +1101,73 @@ Planes found: 2 (1 with algebraic CM match)
 -3, cusp }  matched=false
     exact rational points on plane: [ (21/166 : 167/83 : -29/166 : 1), (1 : 0 : 
 0 : 0), (5 : -3/2 : 1 : 0), (0 : 1 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -147, 1, 1>, <"cm", 
+-3, 1, 1>, <"cusp", 0, 1, 1>, <"exc", 9, 1, 1>, <"unlabelled", 0, 2, 1> ]
   exc=rats[9]: z[1] + 2*z[2] - 2*z[3] - z[4]=0  comps=[ 1, 1, 1, 1, 2 ]  CM={ 
 -1995, -483, -147, -84 }  matched=true
     exact rational points on plane: [ (3 : 1 : 2 : 1), (-2 : 2 : 1 : 0), (5 : 
 -3/2 : 1 : 0), (0 : 1 : 1/2 : 1) ]
+    divisor <kind, label, degree, multiplicity>: [ <"cm", -1995, 1, 1>, <"cm", 
+-483, 1, 1>, <"cm", -147, 1, 1>, <"cm", -84, 2, 1>, <"exc", 9, 1, 1> ]
     confirmed component matches (component_idx, disc): [* <1, -84> *]
     proved component matches (component_idx, disc): [* <1, -84> *]
 All exceptional points geometrically covered: true
 All exceptional points CM-confirmed: true
 All exceptional points on a plane with a proved CM pair: true
-  1 confirmed plane(s)  (53.570 s)
+  1 confirmed plane(s)  (43.120 s)
     { -1995, -483, -147, -84 }   comps = [ 1, 1, 1, 1, 2 ]  <- published row
+      divisor <kind, label, degree, multiplicity>: [ <"cm", -1995, 1, 1>, <"cm",
+-483, 1, 1>, <"cm", -147, 1, 1>, <"cm", -84, 2, 1>, <"exc", 9, 1, 1> ]
 
 
 %% ---- LaTeX, paste into the paper ----
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{ccll}
+\toprule
+\textbf{Level} & \textbf{Factorization} & \textbf{Collinearity} & 
+\textbf{Automorphism} \\
+\midrule
+$178$ & $2 \cdot 89$ & $-388$, $-40$ & yes \\
+$183$ & $3 \cdot 61$ & $-483$, $-75$ & yes \\
+$246$ & $2 \cdot 3 \cdot 41$ & $-264$, $-168$ & yes \\
+$290$ & $2 \cdot 5 \cdot 29$ & $-64$, $-24$ & yes \\
+$310$ & $2 \cdot 5 \cdot 31$ & $-55$, cusp & no \\
+$318$ & $2 \cdot 3 \cdot 53$ & $-852$, $-372$ & yes \\
+$329$ & $7 \cdot 47$ & $-52$, $-35$ & no \\
+$430$ & $2 \cdot 5 \cdot 43$ & $-220$, $-120$ & yes \\
+$455$ & $5 \cdot 7 \cdot 13$ & $-819$, $-195$ & yes \\
+$510$ & $2 \cdot 3 \cdot 5 \cdot 17$ & $-480$, cusp & yes \\
+\bottomrule
+\end{tabular}
+\caption{Exceptional points for genus $3$.  The Collinearity column records the
+CM discriminants involved in a collinearity relation with the exceptional point;
+several levels admit more than one, see Table~\ref{tab:all_planes}.
+All points meet the plane with multiplicity $1$.}
+\label{tab:exceptional_points_genus_3}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{clll}
+\toprule
+\textbf{Level} & \textbf{Factorization} & \textbf{Collinearity} & 
+\textbf{Automorphism} \\
+\midrule
+$137$ & $137$ & $-32$, $-11$, $-4$, cusp & no \\
+$311$ & $311$ & $-232$, $-123$, $-19$ & no \\
+$370$ & $2 \cdot 5 \cdot 37$ & $-340$, $-260$, $-16$, cusp & yes \\
+$399$ & $3 \cdot 7 \cdot 19$ & $-1995$, $-483$, $-147$, $-84$ & no \\
+\bottomrule
+\end{tabular}
+\caption{Exceptional points for genus $4$.  The Collinearity column records the
+CM discriminants involved in a collinearity relation with the exceptional point;
+see Table~\ref{tab:all_planes} for the full list.
+All points meet the plane with multiplicity $1$.}
+\label{tab:exceptional_points_genus_4}
+\end{table}
 
 \begin{table}[ht]
 \centering
@@ -890,9 +1193,12 @@ cusp$^{\dagger}$ \\
 cusp$^{\dagger}$ \\
       &     & $-39$, $-20$               &       &     & $-112$, $-19$, $-11$, 
 $-7$ \\
-$290$ & $3$ & $-1060$, $-180$            &       &     & $-427$, $-19$, $-4$ \\
-      &     & $-64$, $-24$$^{\dagger}$   &       &     & $-72$, $-7$, $-4$ \\
-      &     & $-1240$, $-100$            &       &     & $-112$, $-8$, cusp \\
+$290$ & $3$ & $-1060$, $-180$            &       &     & $-427$, $-19$, $-4$ 
+($\times 2$) \\
+      &     & $-64$, $-24$$^{\dagger}$   &       &     & $-72$, $-7$ ($\times 
+2$), $-4$ \\
+      &     & $-1240$, $-100$            &       &     & $-112$, $-8$, cusp 
+($\times 2$) \\
 $310$ & $3$ & $-55$, cusp$^{\dagger}$    & $311$ & $4$ & $-232$, $-123$, 
 $-19$$^{\dagger}$ \\
       &     & $-136$, $-120$             & $370$ & $4$ & $-340$, $-260$, $-16$, 
@@ -907,7 +1213,9 @@ $318$ & $3$ & $-600$, $-312$             &       &     &  \\
 point of $X_0^*(N)$ in genus $3$ and $4$, computed at
 $\texttt{eval\_prec} = 7000$.  Each collinearity is listed by the CM
 discriminants (and the cusp, where it occurs) of the special divisor
-cut out.  A dagger marks the plane recorded in
+cut out; a point marked $(\times m)$ meets the plane with multiplicity
+$m$, and every other point with multiplicity $1$.  A dagger marks the plane 
+recorded in
 Tables~\ref{tab:exceptional_points_genus_3}
 and~\ref{tab:exceptional_points_genus_4}.}
 \label{tab:all_planes}

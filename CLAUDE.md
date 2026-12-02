@@ -75,8 +75,11 @@ casually: `--slow` is ~43 min, dominated by `test_311_jmap`.
   discs; `labeling.m` labels points and fits planes through CM triples;
   `point_search.m` the driver entry points; `star_degree.m` (c_n, delta_f, E^C_f);
   `classify_covers.m` (`ClassifyTripleCovers`); `cm_certify.m` exact-arithmetic
-  proofs that a rational point is a given CM point (canonical and genus 2 models; the
-  mathematics is in `notes/cm_integrality.tex`); out-of-chain `triple_covers.m`,
+  proofs that a rational point is a given CM point (canonical and genus 2 models),
+  resting on the integrality of (N^(k/2) h(tau))^12 / Delta(tau)^k at CM points
+  for h in M_k(Gamma_0(N)) with h and h|_k W_N integral, multiplied over the
+  Atkin-Lehner orbit of tau (paper appendix: Proposition prop:algebraic, Theorem
+  thm:cmpoints, Remark rem:ellipticpoints); out-of-chain `triple_covers.m`,
   `cm_fiber_certify.m` (proof, for each degree-2 CM pair {P, P'} and triple cover
   pi, that pi(P) != pi(P') or that the pair lies in an exactly computed fiber
   over a rational point; and, for each rational special point y, the exact
@@ -93,21 +96,24 @@ casually: `--slow` is ~43 min, dominated by `test_311_jmap`.
   `make_exceptional_table.m`, `make_plane_multiplicity_table.m`,
   `pointsearch_examples.m`, `pointsearch_g8.m` + `run_pointsearch_g8.sh`,
   `check_automorphisms.m` (verifies the paper tables' Automorphism column),
-  `check_fiber_table.m` (regenerates the paper's CM-fiber table), and the
-  one-off `automorphisms_<N|genus g>.m` automorphism checks.
-  `cm_terms_overrides.m` is a lookup table `load`ed by two scripts, not a script.
+  `check_fiber_table.m` (regenerates the paper's CM-fiber table),
+  `count_elliptic_cover_explanations.m` (which exceptional points of genus 2
+  to 4 an elliptic cover of degree 2 or 3 explains), and the one-off
+  `automorphisms_<N|genus g>.m` automorphism checks.
+  `cm_terms_overrides.m` is a lookup table `load`ed by three scripts, not a script.
 - `tests/` — one `test_*.m` per topic, `assertions.m` (shared), `run.sh`,
   and `logs/` (transcripts, git-ignored).
 - `data/` — `genus3_models.m`..`genus8_models.m` (one `models[N]` record per
   squarefree level, HNF basis, all curves in one shared `P`),
-  `triple_cover_classification.txt`, `certificates/` (saved transcripts of the
-  proof runs, see its README), and `starmodels/` (cache; all 151 files are
-  git-tracked).
+  `triple_cover_classification.txt`, `starmodels/` (cache; all 151 files are
+  git-tracked), and `certificates/` (saved runs the paper cites, listed in its
+  README).
 
 Paper artifacts: `scripts/make_exceptional_table.m` reproduces the paper's
 exceptional-points table (~20 min; `fast:=1` for the ~1 min subset).
-`scripts/make_plane_multiplicity_table.m` emits the supplementary
-collinearity-plane table as LaTeX. `data/triple_cover_classification.txt`
+`scripts/make_plane_multiplicity_table.m` emits the genus-3 and genus-4
+exceptional-point tables and the supplementary collinearity-plane table as
+LaTeX, each special point marked with its intersection multiplicity. `data/triple_cover_classification.txt`
 matches the paper's triple-cover table; `tests/test_triple_cover_table.m` pins
 the two against each other.
 

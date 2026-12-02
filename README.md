@@ -75,7 +75,13 @@ The output distinguishes numerical evidence from proof. "Confirmed" lines report
 floating-point matches. Lines starting with `Proved:`, and
 `All exceptional points on a plane with a proved CM pair: true`, report
 identifications of CM points that were proved in exact rational arithmetic by
-`src/cm_certify.m`; the mathematics is in `notes/cm_integrality.tex`.
+`src/cm_certify.m`. The proofs rest on the appendix of the paper. For
+squarefree N and h in M_k(Gamma_0(N)) such that h and h|_k W_N have integral
+q-expansions, (N^(k/2) h(tau))^12 / Delta(tau)^k is an algebraic integer at
+every CM point tau (Proposition prop:algebraic). The certificates bound the
+product of these values over the Atkin-Lehner orbit of tau, an algebraic
+integer in the field of the point, through its 12th root Psi (Theorem
+thm:cmpoints, and Remark rem:ellipticpoints at elliptic points).
 
 **3. Sweep through a whole genus.**
 
@@ -186,9 +192,9 @@ magma -b tests/test_cm_points.m
 ## Repository layout
 
 - `src/`: the 15 core libraries, plus `AtkinLehner.m`, which loads 12 of them in the required order. The other three load separately: `triple_covers.m` (which loads `AtkinLehner.m` itself), `cm_fiber_certify.m` (which loads `triple_covers.m` itself) and `hnf_canonical.m` (load it after `AtkinLehner.m`).
-- `scripts/`: 16 standalone scripts for generating models, running point searches, building triple covers, computing automorphism groups, and producing the paper's tables. See the table below. One more file, `cm_terms_overrides.m`, is a lookup table that two of the scripts load, not a script itself.
+- `scripts/`: 22 standalone Magma scripts, and the Python, PARI/GP and shell scripts of the height-10^6 point search and the period-map certificates, for generating models, running point searches, building triple covers, computing automorphism groups, and producing the paper's tables. See the table below. One more file, `cm_terms_overrides.m`, is a lookup table that three of the scripts load, not a script itself.
 - `tests/`: the test suites, plus `tests/assertions.m` (the shared assertion procedures every suite loads) and `tests/run.sh` (the runner). See "Running the tests" below.
-- `data/`: reference models of X₀(N)\* in the canonical saturated-HNF basis, one file per genus (`genus3_models.m`-`genus8_models.m`) with one entry per squarefree level of that genus; the degree-3 cover classification table (`triple_cover_classification.txt`); cached data for triple-cover maps and forms (`data/starmodels/`); and `data/certificates/`, saved transcripts of the runs that prove the paper's CM labels and triple covers.
+- `data/`: reference models of X₀(N)\* in the canonical saturated-HNF basis, one file per genus (`genus3_models.m`-`genus8_models.m`) with one entry per squarefree level of that genus; the degree-3 cover classification table (`triple_cover_classification.txt`); cached data for triple-cover maps and forms (`data/starmodels/`); and saved runs the paper cites (`data/certificates/`, see its README).
 - `QuadraticPoints/`: see submodule section below.
 
 ## Script table
@@ -203,6 +209,7 @@ magma -b tests/test_cm_points.m
 | Certify the special points         | Proves which rational points of height at most 10^6 on the genus 3–7 models are special (cusp or CM), from the search output in `data/certificates/pointsearch_g<g>_B1e6.jsonl`, and lists the rest. | `magma -b scripts/certify_special_points.m`                                                          | ~22 min (all 166 levels)                            | One OK/FAIL/SKIP line per level; exit 1 unless every level is OK |
 | Certify the degree-2 CM fibers    | For every cover of the classification and every discriminant whose CM points are a conjugate pair {P, P'}, proves either pi(P) != pi(P') (disc enclosures) or that the pair lies in the exact fiber over a rational point, with the third point classified. | `magma -b scripts/certify_deg2_cm_fibers.m` (or `levels:=286` for one level) | ~16 min (971 s for the 753 cases) | `data/certificates/deg2_cm_fibers.log`; exit 1 if anything is not proved |
 | Certify the rational special fibers | For every cover of the classification and every rational special point y (the cusp and the rational CM points, each proved on the model), computes the exact fiber pi^*(pi(y)) and classifies its other points: rational points as cusp, CM or exceptional, degree-2 places as a CM pair or not special. | `magma -b scripts/certify_rational_special_fibers.m` (or `levels:=285` for one level) | ~24 min (1414 s for the 389 fibers) | `data/certificates/rational_special_fibers.log`; exit 1 if anything is not proved |
+| Count elliptic-cover explanations  | For every exceptional point of genus 2–4, whether a bielliptic involution or a triple cover explains it (paper, Definition 2.10), and the totals. | `magma -b scripts/count_elliptic_cover_explanations.m` | ~14 min (822 s) | `data/certificates/elliptic_cover_counts.log` |
 | Search for a triple cover          | Runs the search for a single case. Optional flags: `bigB:=1` (higher search bound), `ramified:=1`, `cuspfiber:=1`. | `magma -b caseidx:=<n> scripts/run_triple_covers.m`                                                  | ~2–112 s per case (median ~8 s); all 48 cases ~8.4 min | Cached map files in `data/starmodels/`                        |
 | Search genus-8 points              | Runs the full genus-8 point search. The script defaults to `B=10^6`; edit `B` near the top to change the bound.    | `bash scripts/run_pointsearch_g8.sh`                                                                 | ~27.7 CPU-hours at `B=10^5` (~3.1 h wall, 8 shards) | `outputs/special_vs_found_g8_sqfree_B<B>.txt`                 |
 | Point-search examples              | Runs several example point searches.                                                                               | `magma -b scripts/pointsearch_examples.m`                                                            | 662–9597 s depending on the example                 | `outputs/` (private repository only)                          |
