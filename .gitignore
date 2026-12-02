@@ -26,3 +26,6 @@ docs/superpowers/
 *.synctex.gz
 /*.log
 /*.out
+
+# Python bytecode.
+__pycache__/

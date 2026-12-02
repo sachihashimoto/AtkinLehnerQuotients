@@ -25,14 +25,16 @@ printf "\n== %o covers ==\n", #rows;
 out := "Complete classification of degree-3 covers of X_0(N)* (N squarefree).\n";
 out cat:= "Reproduce with:  magma -b scripts/classify_triple_covers.m\n";
 out cat:= "Pinned against the paper's table by tests/test_triple_cover_table.m\n\n";
-out cat:= "deg(pi_f) = delta_f * prod_{l | N/d} (l + 1 + a_l(f)) = 3, where f is a\n";
-out cat:= "newform of level d | N with rational coefficients and all Atkin-Lehner\n";
-out cat:= "eigenvalues +1, C := im(c) subset E_f(Q)[2] is the AL translation subgroup,\n";
-out cat:= "and delta_f = |C| * deg(phi_d) / 2^omega(d).  The cover lands on\n";
-out cat:= "E^C_f = E_f/C, which differs from E_f exactly when |C| > 1.\n";
-out cat:= "'factors' lists (l, l + 1 + a_l(f)) for each l | N/d; each row satisfies\n";
-out cat:= "3 = delta * product of those factors.\n\n";
-header := "  " cat Pad("N", 7) cat Pad("d", 7) cat Pad("E^C_f", 9) cat Pad("E_f", 9)
+out cat:= "f is a newform of level d | N with rational coefficients and all\n";
+out cat:= "Atkin-Lehner eigenvalues +1, C := im(c) subset E_f(Q)[2] is the AL\n";
+out cat:= "translation subgroup, delta_f = |C| * deg(phi_d) / 2^omega(d), and\n";
+out cat:= "F = prod_{l | N/d} (l + 1 + a_l(f)).  The degree-3 cover is\n";
+out cat:= "  d = N:   pi_f  : X_0(N)* -> E^C_f = E_f/C, of degree delta_f = 3;\n";
+out cat:= "  d != N:  pi_f' : X_0(N)* -> E_f,         of degree delta_f * F / |C| = 3.\n";
+out cat:= "So 'target' differs from E_f only when d = N and |C| > 1, and a row with\n";
+out cat:= "d != N has delta * F = 3|C|.  'factors' lists (l, l + 1 + a_l(f)) for\n";
+out cat:= "each l | N/d.\n\n";
+header := "  " cat Pad("N", 7) cat Pad("d", 7) cat Pad("target", 9) cat Pad("E_f", 9)
           cat Pad("|C|", 5) cat Pad("delta", 7) cat Pad("factors", 24) cat "g";
 out cat:= header cat "\n";
 printf "%o\n", header;

@@ -33,14 +33,16 @@ ROWS := [
     <285, "57a1">,
     <286, "143a1">,
     <310, "155c1">,
-    <246, "123b1">
+    <246, "123b1">,
+    <399, "57a1">,
+    <555, "185c1">     // d = 185 != N with c != 0: the target is E_f, needs allow_Ef
 ];
 
 for r in ROWS do
     N, lab := Explode(r);
     printf "\n=== N = %o -> %o ===\n", N, lab;
     t0 := Cputime();
-    pi, X, E, fs, Sstar, c := BuildTripleCover(N, lab);
+    pi, X, E, fs, Sstar, c := BuildTripleCover(N, lab : allow_Ef := true);
     printf "  built (%o s)\n", Cputime(t0);
     rows := SweepCMFibers(pi, X, E, fs, Sstar, N);
     printf "  %o fiber rows\n", #rows;
