@@ -158,8 +158,8 @@ construction, so the whole sweep is fast: measured **9.26 s total** for all
 ## Running the tests
 
 ```
-tests/run.sh                 # the 26 fast suites (the default), ~8 min
-tests/run.sh --slow          # all 30 suites, including the slow ones, ~55 min
+tests/run.sh                 # the 28 fast suites (the default), ~8 min
+tests/run.sh --slow          # all 32 suites, including the slow ones, ~55 min
 tests/run.sh <name>          # one suite, with its output streamed
 ```
 
@@ -194,7 +194,7 @@ magma -b tests/test_cm_points.m
 ## Repository layout
 
 - `src/`: the 14 core libraries, plus `AtkinLehner.m`, which loads 12 of them in the required order. The other two load separately: `triple_covers.m` (which loads `AtkinLehner.m` itself) and `hnf_canonical.m` (load it after `AtkinLehner.m`).
-- `scripts/`: 21 standalone Magma scripts, and the Python, PARI/GP and shell scripts of the height-10^6 point search, the period-map certificates and the distribution figure, for generating models, running point searches, building triple covers, computing automorphism groups, and producing the paper's tables and its distribution figure. See the table below. One more file, `cm_terms_overrides.m`, is a lookup table that three of the scripts load, not a script itself.
+- `scripts/`: 23 standalone Magma scripts, and the Python, PARI/GP and shell scripts of the height-10^6 point search, the period-map certificates and the distribution figure, for generating models, running point searches, building triple covers, computing automorphism groups, and producing the paper's tables and its distribution figure. See the table below. One more file, `cm_terms_overrides.m`, is a lookup table that three of the scripts load, not a script itself.
 - `tests/`: the test suites, plus `tests/assertions.m` (the shared assertion procedures every suite loads) and `tests/run.sh` (the runner). See "Running the tests" below.
 - `data/`: reference models of X₀(N)\* in the canonical saturated-HNF basis, one file per genus (`genus3_models.m`-`genus8_models.m`) with one entry per squarefree level of that genus; the degree-3 cover classification table (`triple_cover_classification.txt`); the rational cusp and CM point counts for the squarefree levels of genus 5–20 (`x0star_point_counts.txt`); cached data for triple-cover maps and forms (`data/starmodels/`); and saved runs the paper cites (`data/certificates/`, see its README).
 - `QuadraticPoints/`: see submodule section below.
