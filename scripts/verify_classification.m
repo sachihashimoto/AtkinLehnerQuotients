@@ -23,7 +23,7 @@
 // Entry point: the script itself.  Depends on src/triple_covers.m (which loads
 // src/AtkinLehner.m, hence classify_covers.m and star_degree.m).
 // Run from the repo root:   magma -b scripts/verify_classification.m
-// Runtime: about 8 minutes.
+// Runtime: about 18 minutes.
 
 load "src/triple_covers.m";      // loads src/AtkinLehner.m (classify_covers.m, star_degree.m)
 
@@ -53,7 +53,7 @@ for N in levels do
             end if;
             nC := nCof[lab];
             F  := &*[Integers() | l + 1 + TraceOfFrobenius(E, l) : l in PrimeDivisors(N div d)];
-            D  := ModularDegree(E) * F / 2^#PrimeDivisors(d);
+            D  := ExactModularDegree(E) * F / 2^#PrimeDivisors(d);
             if d eq N then D *:= nC; end if;
             error if Denominator(D) ne 1,
                 Sprintf("non-integral degree %o at N = %o, %o", D, N, lab);

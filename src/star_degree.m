@@ -5,6 +5,7 @@
 // the c_n are read off from modular symbols, not approximated.
 //
 // Entry points:  TotallyPlusOptimalCurves(d)     the eligible curves of level d
+//                ExactModularDegree(E)           deg(X_0(d) -> E_f), from modular symbols
 //                StarDegree(E)                   delta_f
 //                StarTargetCurve(E)              E^C_f
 //
@@ -71,13 +72,20 @@ function ALTranslations(E)
     return #C, classes;
 end function;
 
+// The degree of the optimal parametrization X_0(d) -> E_f, as the square root of
+// the order of the modular kernel, computed exactly from modular symbols.
+// ModularDegree(E) on the curve itself may use an analytic method that Magma
+// documents as conditional in some cases.
+function ExactModularDegree(E)
+    return ModularDegree(ModularSymbols(E));
+end function;
+
 // delta_f = |C| * deg(phi_d) / 2^omega(d) = deg(X_0^*(d) -> E^C_f).
-// E must be the Cremona-optimal curve of its class: ModularDegree is deg(phi_d)
-// only there.
+// E must be the Cremona-optimal curve of its class, the target of phi_d.
 function StarDegree(E)
     d  := Conductor(E);
     nC := ALTranslations(E);
-    r  := nC * ModularDegree(E) / 2^#PrimeDivisors(d);
+    r  := nC * ExactModularDegree(E) / 2^#PrimeDivisors(d);
     error if Denominator(r) ne 1 or r le 0,
         Sprintf("StarDegree: delta_f = %o is not a positive integer for %o; the lemma guarantees it is",
             r, CremonaReference(E));

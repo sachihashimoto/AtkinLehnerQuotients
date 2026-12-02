@@ -52,14 +52,14 @@ magma -b tests/test_cm_points.m # direct, no status accounting
 
 Suites are discovered by globbing `tests/test_*.m`, so a new file is picked up
 automatically. `SLOW_SUITES` at the top of `run.sh` currently excludes
-`test_find_examples test_311_jmap test_degree_formula`. Each suite is a separate
+`test_find_examples test_311_jmap test_degree_formula test_triple_cover_table`. Each suite is a separate
 Magma process. Status comes from the `@@TEST_RESULT@@` marker that
 `Report` prints, combined with exit code: exactly one marker + PASS + exit 0 =>
 `PASS`; one marker + FAIL + exit 1 => `FAIL`; anything else (including zero
 markers) => `INCOMPLETE`. `INCOMPLETE` means the test itself did not run — crash,
 broken fixture, or a suite that asserted nothing (`Report` raises when
 `nassert eq 0`, deliberately emitting no marker). Do not run the full suite
-casually: `--slow` is ~43 min, dominated by `test_311_jmap`.
+casually: `--slow` is ~55 min, dominated by `test_311_jmap`.
 
 ## Layout
 

@@ -36,7 +36,7 @@ env:
 jobs:
 
   # Enumerate suites so each gets its own job: the slow ones (test_find_examples,
-  # test_311_jmap, test_degree_formula -- see SLOW_SUITES in run.sh) then run
+  # test_311_jmap, test_degree_formula, test_triple_cover_table -- see SLOW_SUITES in run.sh) then run
   # concurrently with the fast ones instead of serialising behind them.
   # tests/assertions.m is a helper, not a suite, and does not match test_*.m.
   matrix:
