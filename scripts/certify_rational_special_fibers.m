@@ -20,6 +20,7 @@
 
 load "src/cm_fiber_certify.m";
 SetQuitOnError(true);
+SetColumns(0);   // Write would otherwise wrap the long lines of the log
 
 rows := ClassifiedTripleCovers();
 if not assigned levels then levels := ""; end if;
