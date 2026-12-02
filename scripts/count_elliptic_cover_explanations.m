@@ -198,8 +198,9 @@ for line in Split(Read("data/triple_cover_classification.txt"), "\n") do
         Append(~covers, <StringToInteger(tok[1]), tok[3]>);
     end if;
 end for;
-error if #covers ne 48,
-    Sprintf("read %o covers from data/triple_cover_classification.txt, expected the 48 it lists", #covers);
+// The table lists 49 covers; only those with top level of genus 2 to 4 are used.
+error if #covers ne 49,
+    Sprintf("read %o covers from data/triple_cover_classification.txt, expected the 49 it lists", #covers);
 
 // One record per exceptional point: <genus, N, point, labels proved,
 // degree-2 explanations, degree-3 explanations>.  A degree-2 explanation is a
