@@ -22,6 +22,7 @@
 //                CMHeightBounds(N, fs, Cs, form, e)
 //                CertifyNonvanishingAtCM(N, fs, Cs, P, form, e)
 //                CertifyNoCommonHyperplane(rows)
+//                CertifyRankAtLeast(rows, r)
 //                CMPointDiscs(N, fs, Cs, form, e)
 //                DeligneConstants(fs, N)
 //                CMStabilizerOrder(form, N)
@@ -652,22 +653,36 @@ function DiscDeterminant(M, p)
     return z;
 end function;
 
-// Proves that the points `rows` of P^(g-1) lie on no common hyperplane, by
-// finding g of them whose coordinate vectors have a determinant provably
-// nonzero.  A row is either a sequence of g rationals (a rational point) or a
-// sequence of g discs <x, y, r> from CMPointDiscs (a CM point, possibly of
-// higher degree); pass a list [* *] when the two kinds are mixed.  false means
-// "not proved", not "coplanar".
-function CertifyNoCommonHyperplane(rows : Prec := 128)
+// Discs for a list of points: a rational point (a sequence of g rationals)
+// becomes exact discs, a CM point (a sequence of g discs <x, y, r> from
+// CMPointDiscs) is kept.  Pass a list [* *] when the two kinds are mixed.
+function PointRowsAsDiscs(rows)
+    return [Type(r[1]) eq Tup select r else [<Rationals()!c, 0/1, 0/1> : c in r] : r in rows];
+end function;
+
+// Proves that the coordinate vectors of the points `rows` (see PointRowsAsDiscs)
+// have rank at least r, by finding an r x r minor whose disc misses 0.  Returns
+// true with the row and column indices of that minor, or false ("not proved").
+function CertifyRankAtLeast(rows, r : Prec := 128)
     g := #rows[1];
-    error if exists{r : r in rows | #r ne g},
-        Sprintf("CertifyNoCommonHyperplane: rows have lengths %o, expected %o", [#r : r in rows], g);
-    if #rows lt g then return false; end if;
-    discs := [Type(r[1]) eq Tup select r else [<Rationals()!c, 0/1, 0/1> : c in r] : r in rows];
-    for S in Subsets({1..#rows}, g) do
-        if CBAbsLower(DiscDeterminant([discs[i] : i in Sort(Setseq(S))], Prec), Prec) gt 0 then
-            return true;
-        end if;
+    error if exists{x : x in rows | #x ne g},
+        Sprintf("CertifyRankAtLeast: rows have lengths %o, expected %o", [#x : x in rows], g);
+    if #rows lt r then return false, [], []; end if;
+    discs := PointRowsAsDiscs(rows);
+    for S in Subsets({1..#rows}, r) do
+        Sl := Sort(Setseq(S));
+        for C in Subsets({1..g}, r) do
+            Cl := Sort(Setseq(C));
+            minor := [[discs[i][j] : j in Cl] : i in Sl];
+            if CBAbsLower(DiscDeterminant(minor, Prec), Prec) gt 0 then return true, Sl, Cl; end if;
+        end for;
     end for;
-    return false;
+    return false, [], [];
+end function;
+
+// Proves that the points `rows` of P^(g-1) lie on no common hyperplane: their
+// coordinate vectors have rank g.  false means "not proved", not "coplanar".
+function CertifyNoCommonHyperplane(rows : Prec := 128)
+    ok := CertifyRankAtLeast(rows, #rows[1] : Prec := Prec);
+    return ok;
 end function;

@@ -158,19 +158,21 @@ construction, so the whole sweep is fast: measured **9.26 s total** for all
 ## Running the tests
 
 ```
-tests/run.sh                 # the 23 fast suites (the default), ~6.2 min
-tests/run.sh --slow          # all 26 suites, including the slow ones, ~43 min
+tests/run.sh                 # the 30 fast suites (the default), ~8 min
+tests/run.sh --slow          # all 34 suites, including the slow ones, ~55 min
 tests/run.sh <name>          # one suite, with its output streamed
 ```
 
-`--slow` means *also* run the slow suites, not *only* the slow ones. Three
+`--slow` means *also* run the slow suites, not *only* the slow ones. Four
 suites account for nearly all of the runtime — `test_311_jmap`,
-`test_find_examples`, and `test_degree_formula` — and are excluded from the
-default run. They are listed in `SLOW_SUITES` at the top of `tests/run.sh`.
+`test_triple_cover_table`, `test_find_examples`, and `test_degree_formula` — and
+are excluded from the default run. They are listed in `SLOW_SUITES` at the top of `tests/run.sh`.
 
-`test_311_jmap` dominates: it alone is ~31 min of the ~43 min total, because of
-the genus-26 pullbacks it does on X_0(311). Everything else put together is
-about 11 minutes. Long stretches with no output during that suite are expected.
+`test_311_jmap` dominates: it alone is ~31 min of the ~55 min total, because of
+the genus-26 pullbacks it does on X_0(311); long stretches with no output during
+that suite are expected. `test_triple_cover_table` takes ~12 min, because it
+computes the exact modular degree of every class. Everything else put together is
+about 11 minutes.
 
 Each suite runs in its own Magma process and reports one of three statuses:
 
@@ -192,7 +194,7 @@ magma -b tests/test_cm_points.m
 ## Repository layout
 
 - `src/`: the 15 core libraries, plus `AtkinLehner.m`, which loads 12 of them in the required order. The other three load separately: `triple_covers.m` (which loads `AtkinLehner.m` itself), `cm_fiber_certify.m` (which loads `triple_covers.m` itself) and `hnf_canonical.m` (load it after `AtkinLehner.m`).
-- `scripts/`: 23 standalone Magma scripts, and the Python, PARI/GP and shell scripts of the height-10^6 point search, the period-map certificates and the distribution figure, for generating models, running point searches, building triple covers, computing automorphism groups, and producing the paper's tables and its distribution figure. See the table below. One more file, `cm_terms_overrides.m`, is a lookup table that three of the scripts load, not a script itself.
+- `scripts/`: 25 standalone Magma scripts, and the Python, PARI/GP and shell scripts of the height-10^6 point search, the period-map certificates and the distribution figure, for generating models, running point searches, building triple covers, computing automorphism groups, and producing the paper's tables and its distribution figure. See the table below. One more file, `cm_terms_overrides.m`, is a lookup table that three of the scripts load, not a script itself.
 - `tests/`: the test suites, plus `tests/assertions.m` (the shared assertion procedures every suite loads) and `tests/run.sh` (the runner). See "Running the tests" below.
 - `data/`: reference models of X₀(N)\* in the canonical saturated-HNF basis, one file per genus (`genus3_models.m`-`genus8_models.m`) with one entry per squarefree level of that genus; the degree-3 cover classification table (`triple_cover_classification.txt`); the rational cusp and CM point counts for the squarefree levels of genus 5–20 (`x0star_point_counts.txt`); cached data for triple-cover maps and forms (`data/starmodels/`); and saved runs the paper cites (`data/certificates/`, see its README).
 - `QuadraticPoints/`: see submodule section below.
@@ -205,6 +207,7 @@ magma -b tests/test_cm_points.m
 | Classify triple covers             | Classifies triple covers and prints the results.                                                                   | `magma -b scripts/classify_triple_covers.m > out.txt`                                                | ~2–4 h                                              | Printed to the terminal (redirect to a file with `> out.txt`) |
 | Build the exceptional-points table | Generates the exceptional-points table.                                                                            | `magma -b scripts/make_exceptional_table.m > out.txt` (or `fast:=1` for a ~41 s test run)            | ~20 min; ~41 s with `fast:=1`                       | Printed to the terminal (redirect to a file)                  |
 | Build the plane-multiplicity table | Finds *every* confirmed special hyperplane through the exceptional point at each of the 14 genus 3–4 levels, recomputed from scratch at `eval_prec := 7000`, and emits the supplementary LaTeX table. | `magma -b scripts/make_plane_multiplicity_table.m > out.txt`                                          | ~10 min (583 s, 371 MB peak); each level takes 10–100 s and prints as it finishes | A progress line per level, then a LaTeX `tabular`, on the terminal (redirect to a file) |
+| Prove the list of special planes   | Proves, at each of the 14 genus 3–4 levels, the complete list of rational hyperplanes H through the exceptional point P with H.X = P + D, where P has multiplicity 1 and D is supported on special points (exact certificates; 0 unresolved expected). | `magma -b scripts/certify_plane_completeness.m > out.txt` (or `levels:=178,183` for a subset) | ~2.5 h; 35–165 s per genus 3 level, 18–43 min per genus 4 level | A block per level, then a LaTeX `tabular`, also written to `data/plane_completeness_table.tex` (all levels only) |
 | Certify the triple-cover maps     | Proves every cached map `data/starmodels/map_<M>_<label>.m` is the degree-3 cover with the expected pullback differential that sends the cusp to O (exact image check, degree, Sturm bound, image of the cusp). | `magma -b scripts/certify_triple_cover_maps.m`                                                       | ~10 s (all 49 maps)                                 | One OK/FAIL/SKIP line per map; exit 1 unless every map is OK  |
 | Certify the special points         | Proves which rational points of height at most 10^6 on the genus 3–7 models are special (cusp or CM), from the search output in `data/certificates/pointsearch_g<g>_B1e6.jsonl`, and lists the rest. | `magma -b scripts/certify_special_points.m`                                                          | ~22 min (all 166 levels)                            | One OK/FAIL/SKIP line per level; exit 1 unless every level is OK |
 | Certify the degree-2 CM fibers    | For every cover of the classification and every discriminant whose CM points are a conjugate pair {P, P'}, proves either pi(P) != pi(P') (disc enclosures) or that the pair lies in the exact fiber over a rational point, with the third point classified. | `magma -b scripts/certify_deg2_cm_fibers.m` (or `levels:=286` for one level) | ~16 min (971 s for the 753 cases) | `data/certificates/deg2_cm_fibers.log`; exit 1 if anything is not proved |
