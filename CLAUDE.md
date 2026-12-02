@@ -90,6 +90,9 @@ casually: `--slow` is ~43 min, dominated by `test_311_jmap`.
   `pointsearch_examples.m`, `pointsearch_g8.m` + `run_pointsearch_g8.sh`,
   `check_automorphisms.m` (verifies the paper tables' Automorphism column),
   `check_fiber_table.m` (regenerates the paper's CM-fiber table),
+  `certify_plane_completeness.m` (proves the complete list of special planes
+  through each exceptional point, writes `data/plane_completeness_table.tex`),
+  `cm_small_class_numbers.m` (writes `data/cm_class_numbers.m`),
   `count_elliptic_cover_explanations.m` (which exceptional points of genus 2
   to 4 an elliptic cover of degree 2 or 3 explains),
   `make_point_count_table.m` (regenerates `data/x0star_point_counts.txt`) with
@@ -101,16 +104,20 @@ casually: `--slow` is ~43 min, dominated by `test_311_jmap`.
   and `logs/` (transcripts, git-ignored).
 - `data/` — `genus3_models.m`..`genus8_models.m` (one `models[N]` record per
   squarefree level, HNF basis, all curves in one shared `P`),
-  `triple_cover_classification.txt`, `x0star_point_counts.txt` (rational cusp
-  and CM point counts for the 523 squarefree levels of genus 5 to 20, one line
-  per level), `starmodels/` (cache; all 151 files are git-tracked), and
-  `certificates/` (saved runs the paper cites, listed in its README).
+  `triple_cover_classification.txt`, `cm_class_numbers.m` (every imaginary
+  quadratic order of class number at most 48), `x0star_point_counts.txt`
+  (rational cusp and CM point counts for the 523 squarefree levels of genus 5
+  to 20, one line per level), `starmodels/` (cache; all 151 files are
+  git-tracked), and `certificates/` (saved runs the paper cites, listed in its
+  README).
 
 Paper artifacts: `scripts/make_exceptional_table.m` reproduces the paper's
 exceptional-points table (~20 min; `fast:=1` for the ~1 min subset).
 `scripts/make_plane_multiplicity_table.m` emits the genus-3 and genus-4
 exceptional-point tables and the supplementary collinearity-plane table as
-LaTeX, each special point marked with its intersection multiplicity. `data/triple_cover_classification.txt`
+LaTeX, each special point marked with its intersection multiplicity.
+`scripts/certify_plane_completeness.m` proves the complete list of special
+planes through each exceptional point (~2.5 h). `data/triple_cover_classification.txt`
 matches the paper's triple-cover table; `tests/test_triple_cover_table.m` pins
 the two against each other. `scripts/plot_point_distribution.py` draws the
 by-genus distribution figure into `outputs/` from `data/x0star_point_counts.txt`.
