@@ -595,9 +595,10 @@ end function;
 // ---------------------------------------------------------------------------
 // Nonvanishing.  A disc enclosing a value and missing 0 proves the value is
 // nonzero.  Unlike the vanishing tests above this needs no integrality, only
-// the value discs, so it holds at any precision that separates the value from
-// 0.  Used to rule out candidate special hyperplanes: a point off a hyperplane,
-// or points that lie on no common hyperplane.
+// the value discs.  Their radii are set by the series cutoff (TailBits in
+// CMEvaluationData), not by Prec, so raising Prec does not shrink them.  Used
+// to rule out candidate special hyperplanes: a point off a hyperplane, or
+// points that lie on no common hyperplane.
 // ---------------------------------------------------------------------------
 
 // Disc enclosing P(v_1, ..., v_g) for the discs vals, P with rational
@@ -629,7 +630,8 @@ end function;
 // Proves P(phi(x)) != 0 for the CM point x given by `form` of elliptic order e,
 // that is, phi(x) does not lie on the hypersurface P = 0.  P homogeneous.
 function CertifyNonvanishingAtCM(N, fs, Cs, P, form, e : Prec := 128)
-    error if not IsHomogeneous(P), "CertifyNonvanishingAtCM: polynomial is not homogeneous";
+    error if not IsHomogeneous(P),
+        Sprintf("CertifyNonvanishingAtCM: polynomial %o is not homogeneous (level %o, form %o)", P, N, form);
     ok, vals := CMPointDiscs(N, fs, Cs, form, e : Prec := Prec);
     if not ok then return false; end if;
     return CBAbsLower(PolyDisc(P, vals, Prec), Prec) gt 0;
@@ -658,7 +660,8 @@ end function;
 // "not proved", not "coplanar".
 function CertifyNoCommonHyperplane(rows : Prec := 128)
     g := #rows[1];
-    error if exists{r : r in rows | #r ne g}, "CertifyNoCommonHyperplane: rows of different lengths";
+    error if exists{r : r in rows | #r ne g},
+        Sprintf("CertifyNoCommonHyperplane: rows have lengths %o, expected %o", [#r : r in rows], g);
     if #rows lt g then return false; end if;
     discs := [Type(r[1]) eq Tup select r else [<Rationals()!c, 0/1, 0/1> : c in r] : r in rows];
     for S in Subsets({1..#rows}, g) do
