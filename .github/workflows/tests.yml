@@ -79,21 +79,60 @@ jobs:
           echo "$matrix" | jq .
           echo "matrix=$matrix" >> $GITHUB_OUTPUT
 
-  # The MAGMA_* secrets are not set on a fresh fork, and Magma is licensed
-  # software that cannot be fetched without them.  Rather than fail every run
-  # with a confusing download error, gate the test job on the secret being
-  # present so it skips cleanly instead.
+  # Two gates, both decided here once per run.
+  #
+  #  - The MAGMA_* secrets are not set on a fresh fork, and Magma is licensed
+  #    software that cannot be fetched without them.  Without the secret the
+  #    run skips the Magma jobs cleanly instead of failing on the download.
+  #
+  #  - SECURITY: pull_request_target runs with this repository's secrets, and
+  #    the test job checks out the PR head, i.e. untrusted code with access to
+  #    the Magma credentials.  The permission check below is the only thing
+  #    preventing an arbitrary fork PR from exfiltrating them.  Do not remove
+  #    it, and keep every job that checks out the PR head behind
+  #    has_access == 'true'.  This job itself checks out nothing.
   has_access:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     outputs:
-      has_access: ${{ steps.my-key.outputs.has_access }}
+      has_access: ${{ steps.permission.outputs.has_access }}
     steps:
-      - id: my-key
+      - id: secret
         env:
           MAGMA_URL: ${{ secrets.MAGMA_URL }}
         if: "${{ env.MAGMA_URL != '' }}"
         run: |
-          echo "has_access=true" >> $GITHUB_OUTPUT
+          echo "present=true" >> $GITHUB_OUTPUT
+
+      # The API reports "admin", "write", "read" or "none" ("maintain" counts
+      # as "write" here).  A failed request is retried and then fails the
+      # job with its own message, so it cannot pass for missing permission.
+      - id: permission
+        if: steps.secret.outputs.present == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          ACTOR: ${{ github.actor }}
+        run: |
+          perm=""
+          for attempt in 1 2 3 4 5; do
+            if perm=$(gh api "repos/$REPO/collaborators/$ACTOR/permission" --jq .permission); then
+              break
+            fi
+            perm=""
+            echo "::warning::permission lookup for $ACTOR failed (attempt $attempt); retrying"
+            sleep $((attempt * 10))
+          done
+          if [ -z "$perm" ]; then
+            echo "::error::could not look up the permission of $ACTOR"
+            exit 1
+          fi
+          echo "$ACTOR has permission: $perm"
+          case "$perm" in
+            admin|write) echo "has_access=true" >> $GITHUB_OUTPUT ;;
+            *) echo "::error::$ACTOR needs write access to run the Magma tests"; exit 1 ;;
+          esac
 
   # Download Magma ONCE and populate the shared cache before the matrix fans
   # out.  On a cold cache the matrix jobs would otherwise each fire the same
@@ -135,33 +174,14 @@ jobs:
       matrix: ${{ fromJson(needs.matrix.outputs.matrix) }}
 
     steps:
-      # SECURITY: pull_request_target runs with this repository's secrets while
-      # checking out the PR head below -- i.e. untrusted code with access to the
-      # Magma credentials.  This permission gate is the only thing preventing an
-      # arbitrary fork PR from exfiltrating them.  Do not remove it, and do not
-      # move it after the checkout.
-      - name: Check user permission
-        id: check
-        uses: scherermichael-oss/action-has-permission@17f29510f1bf987b916c8cbb451566a56eed23f1 # master, pinned 2026-08-30
-        with:
-          required-permission: write
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Stop workflow for users with no write access
-        if: steps.check.outputs.has-permission != '1'
-        run: |
-          echo "Sorry! Your permissions are insufficient."
-          false
-
       - name: Checkout for a push event
         uses: actions/checkout@v4
         if: ${{ github.event_name == 'push' }}
         with:
           submodules: recursive
 
-      # The opt-in below is what the permission gate above exists to make
-      # safe: this step is reached only for users with write access.
+      # The opt-in below is what the permission check in has_access exists to
+      # make safe: this job runs only when that check passed.
       - name: Checkout for a PR event
         uses: actions/checkout@v4
         if: ${{ github.event_name == 'pull_request_target' }}
@@ -172,8 +192,8 @@ jobs:
 
       # NOTE: on a pull_request_target run this local action comes from the
       # checked-out PR head.  That is within the existing trust model -- the
-      # permission gate above already ensures only write-access users reach
-      # this point, after which head code runs with secrets regardless.
+      # permission check in has_access already ensures only write-access users
+      # reach this point, after which head code runs with secrets regardless.
       # Fallback: normally skipped because prime-magma warmed the cache.
       - name: Install magma
         uses: ./.github/actions/install-magma
