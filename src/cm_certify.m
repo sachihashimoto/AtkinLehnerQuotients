@@ -1,12 +1,18 @@
 // src/cm_certify.m
 //
 // Proofs, in exact rational arithmetic, about the images of CM points on the
-// canonical model of X_0(N)*, or on its genus 2 model y^2 = P(x). The mathematics is in notes/cm_integrality.tex:
-// for an integral star form F and a CM point tau the number
-//     nu_F(tau)^sigma_0(N)
-// is the root of a rational integer when the point is rational, so an upper
-// bound below 1 proves F vanishes there, and an upper bound in general bounds
-// the height of the point.
+// canonical model of X_0(N)*, or on its genus 2 model y^2 = P(x).
+//
+// Why the proofs work. The appendix of the paper (Proposition prop:algebraic,
+// Theorem thm:cmpoints, Remark rem:ellipticpoints) attaches to a modular form
+// and a CM point an algebraic integer, and bounds its size by a number Psi
+// computed from the value of the form at the point. If Psi is below 1 at
+// every conjugate of the point, the integer is 0, so the form vanishes there;
+// at a rational point, Psi bounds the height. NuPowerUpper computes the bound
+// on Psi from DenominatorConstant (the factor N^(k/2) for weight k) and
+// EtaNormProductLower (a lower bound for the Dedekind eta values Psi divides
+// by). At an elliptic point the forms are replaced by suitable derivatives,
+// as in the Remark.
 //
 // Entry points:  CertifyRationalCMPoint(N, fs, Cs, P, form, e)
 //                CertifyVanishingAtCM(N, fs, Cs, mvec, forms, e)
@@ -153,7 +159,8 @@ function CosSinBalls(x, p)
 end function;
 
 // ---------------------------------------------------------------------------
-// Fourier coefficient bound (notes, Proposition 4.2)
+// Fourier coefficient bound |a_n(f_i)| <= C_i sigma_0(n) sqrt(n), from Deligne's
+// bound for the Hecke eigenforms
 // ---------------------------------------------------------------------------
 
 function HeckeMatrixOnStarForms(fs, ell, ncoef)
@@ -258,9 +265,10 @@ function CMStabilizerOrder(form, N)
 end function;
 
 // Rational lower bound for prod_{d | N} ||eta||(d*tau)^4, with
-// ||eta||(z) = |eta(z)| Im(z)^(1/4), which is SL_2(Z)-invariant. So each
-// factor is evaluated at the root z of the reduced form equivalent to that of
-// d*tau, where |e^(2 pi i z)| <= e^(-pi sqrt 3).
+// ||eta||(z) = |eta(z)| Im(z)^(1/4), which is SL_2(Z)-invariant. This is the
+// product of ||eta||(w_d tau)^4 over the Atkin-Lehner orbit, since w_d tau and
+// d*tau differ by SL_2(Z). Each factor is evaluated at the root z of the
+// reduced form equivalent to that of d*tau, where |e^(2 pi i z)| <= e^(-pi sqrt 3).
 function EtaNormProductLower(form, N, p)
     A := form[1]; B := form[2]; C := form[3];
     pib := PiBall(p);
@@ -320,30 +328,53 @@ function CMBasisValues(fs, form, e, m, p)
     return sums, tail;
 end function;
 
-// Rational upper bound for nu^sigma_0(N), where U bounds |F^[e](tau)| above
-// and L bounds prod ||eta||(d tau)^4 below. Uses that sigma_0(N) is even.
-// For a polynomial of degree m in the forms, pass e*m in place of e.
+// c_{N,k} = N^(k/2), the constant that makes (c_{N,k} h)^12 / Delta^k an
+// algebraic integer at CM points (Proposition prop:algebraic in the appendix
+// of the paper; see the file header). k is even here: k = 2e times a degree.
+function DenominatorConstant(N, k)
+    error if IsOdd(k), Sprintf("DenominatorConstant: odd weight %o", k);
+    return N^(k div 2);
+end function;
+
+// Rational upper bound for Psi_k(F^[e](tau), tau) with k = 2e (Theorem
+// thm:cmpoints and Remark rem:ellipticpoints in the appendix of the paper):
+//     Psi = c_{N,2e}^s0 Im(tau)^(e s0) |F^[e](tau)|^s0 / L^e,
+// the 12th root of |H(x)| for the algebraic integer H(x) of the file header.
+// U bounds |F^[e](tau)| above and L bounds prod_{d | N} ||eta||(d tau)^4
+// below; ||eta||(d tau) = ||eta||(w_d tau), so L^e is the product over the
+// Atkin-Lehner orbit of tau. Uses that sigma_0(N) is even. For a polynomial
+// of degree m in the forms, pass e*m in place of e (weight k = 2em).
 function NuPowerUpper(N, form, e, U, L)
     s0 := NumberOfDivisors(N);
     error if IsOdd(s0), "NuPowerUpper: level 1 is not supported";
     Delta := 4*form[1]*form[3] - form[2]^2;
-    return N^((e*s0) div 2)*(Delta/(4*form[1]^2))^((e*s0) div 2)*U^s0/L^e;
+    return DenominatorConstant(N, 2*e)^s0*(Delta/(4*form[1]^2))^((e*s0) div 2)*U^s0/L^e;
 end function;
 
-// One evaluation at one CM point: value balls, tail factor and eta bound.
-// Returns ok = false when the series has too few terms for the tail bound.
+// One evaluation at one CM point: value balls, tail factor, eta bound, and the
+// working precision p used. Returns ok = false when the series has too few
+// terms for the tail bound.
 //
 // The number of terms is chosen in floating point so that the tail is around
-// 2^-TailBits. That choice is only a cost estimate: the tail bound actually
-// used is the rational one CMBasisValues returns for whatever m was chosen.
-function CMEvaluationData(N, fs, form, e, p : TailBits := 48)
+// 2^-(TailBits + ExtraBits). That choice is only a cost estimate: the tail bound
+// actually used is the rational one CMBasisValues returns for whatever m was
+// chosen. Callers pass ExtraBits about log2 of the constant c_{N,k} that the
+// bound is multiplied by, so a vanishing value is enclosed tightly enough.
+// Each point's bound is (c U)^s0 times factors free of c, so this is log2(c)
+// once per point, however many conjugate points a certificate multiplies.
+// The precision is raised with ExtraBits too, and callers must round at the
+// returned p: rounding at the requested p adds up to 2^-p to U, and c 2^-p
+// exceeds 1 once log2(c) reaches p.
+function CMEvaluationData(N, fs, form, e, p : TailBits := 48, ExtraBits := 0)
+    TailBits +:= ExtraBits;
+    p := Maximum(p, TailBits + 64);
     m := Minimum([AbsolutePrecision(f) : f in fs]) - 1;
     RRf := RealField(20);
     logr := -Pi(RRf)*Sqrt(RRf!(4*form[1]*form[3] - form[2]^2))/form[1];
     m := Minimum(m, Ceiling((TailBits*Log(RRf!2) + 30 + 8*e)/(-logr)));
     sums, tail := CMBasisValues(fs, form, e, m, p);
-    if tail lt 0 then return false, 0, 0, 0; end if;
-    return true, sums, tail, EtaNormProductLower(form, N, p);
+    if tail lt 0 then return false, 0, 0, 0, p; end if;
+    return true, sums, tail, EtaNormProductLower(form, N, p), p;
 end function;
 
 // Upper bound for |F^[e](tau)| with F = sum mvec[i]*fs[i].
@@ -371,9 +402,9 @@ function CertifyVanishingAtCM(N, fs, Cs, mvec, forms, e : Prec := 128)
     if exists{f : f in forms | CMStabilizerOrder(f, N) ne e} then return false; end if;
     prod := 1/1;
     for form in forms do
-        ok, sums, tail, L := CMEvaluationData(N, fs, form, e, Prec);
+        ok, sums, tail, L, p := CMEvaluationData(N, fs, form, e, Prec : ExtraBits := Ilog2(DenominatorConstant(N, 2*e)));
         if not ok then return false; end if;
-        prod *:= NuPowerUpper(N, form, e, LinearFormUpper(mvec, sums, tail, Cs, Prec), L);
+        prod *:= NuPowerUpper(N, form, e, LinearFormUpper(mvec, sums, tail, Cs, p), L);
     end for;
     return prod lt 1;
 end function;
@@ -383,14 +414,14 @@ end function;
 // is too short.
 function CMHeightBounds(N, fs, Cs, form, e : Prec := 128)
     if CMStabilizerOrder(form, N) ne e then return false, []; end if;
-    ok, sums, tail, L := CMEvaluationData(N, fs, form, e, Prec);
+    ok, sums, tail, L, p := CMEvaluationData(N, fs, form, e, Prec : ExtraBits := Ilog2(DenominatorConstant(N, 2*e)));
     if not ok then return false, []; end if;
     s0 := NumberOfDivisors(N);
     unit := [Integers() | 0 : i in [1..#fs]];
     bounds := [];
     for i in [1..#fs] do
         mvec := unit; mvec[i] := 1;
-        nu := NuPowerUpper(N, form, e, LinearFormUpper(mvec, sums, tail, Cs, Prec), L);
+        nu := NuPowerUpper(N, form, e, LinearFormUpper(mvec, sums, tail, Cs, p), L);
         fl := Floor(nu);
         Append(~bounds, fl eq 0 select 0 else Iroot(fl, s0));
     end for;
@@ -408,30 +439,31 @@ function CertifyRationalCMPoint(N, fs, Cs, P, form, e : Prec := 128)
     den := LCM([Denominator(c) : c in P]);
     a := [Integers() | den*c : c in P];
     a := [c div GCD(a) : c in a];
-    ok, sums, tail, L := CMEvaluationData(N, fs, form, e, Prec);
+    ok, sums, tail, L, p := CMEvaluationData(N, fs, form, e, Prec : ExtraBits := Ilog2(DenominatorConstant(N, 2*e)));
     if not ok then return false; end if;
     K := LLL(KernelMatrix(Transpose(Matrix(Integers(), 1, g, a))));
     error if Nrows(K) ne g - 1, "CertifyRationalCMPoint: kernel has the wrong rank";
     for r in [1..g - 1] do
         mvec := Eltseq(K[r]);
-        if NuPowerUpper(N, form, e, LinearFormUpper(mvec, sums, tail, Cs, Prec), L) ge 1 then
+        if NuPowerUpper(N, form, e, LinearFormUpper(mvec, sums, tail, Cs, p), L) ge 1 then
             return false;
         end if;
     end for;
     nonzero := false;
     for i in [1..g] do
         if a[i] eq 0 then continue; end if;
-        if CBAbsLower(sums[i], Prec) gt Cs[i]*tail then nonzero := true; break; end if;
+        if CBAbsLower(sums[i], p) gt Cs[i]*tail then nonzero := true; break; end if;
     end for;
     return nonzero;
 end function;
 
-// Discs enclosing F_i^[e](tau) for each basis form, tail included, and the
-// lower bound for the eta product. ok = false if the series is too short.
-function CMValueDiscs(N, fs, Cs, form, e, p)
-    ok, sums, tail, L := CMEvaluationData(N, fs, form, e, p);
-    if not ok then return false, [], 0; end if;
-    return true, [<sums[i][1], sums[i][2], sums[i][3] + Cs[i]*tail> : i in [1..#fs]], L;
+// Discs enclosing F_i^[e](tau) for each basis form, tail included, the lower
+// bound for the eta product, and the working precision to round at (see
+// CMEvaluationData). ok = false if the series is too short.
+function CMValueDiscs(N, fs, Cs, form, e, p : ExtraBits := 0)
+    ok, sums, tail, L, p := CMEvaluationData(N, fs, form, e, p : ExtraBits := ExtraBits);
+    if not ok then return false, [], 0, p; end if;
+    return true, [<sums[i][1], sums[i][2], sums[i][3] + Cs[i]*tail> : i in [1..#fs]], L, p;
 end function;
 
 // Upper bound for |P(v_1, ..., v_g)| over the discs vals, P a polynomial with
@@ -455,24 +487,27 @@ end function;
 // variables (denominators are cleared here). `forms` must be a Galois-stable
 // set of CM points of elliptic order e, each of degree at most h over Q; the
 // pairing into conjugates need not be known. For a homogeneous P of degree m
-// the form P(f_1, ..., f_g) has weight 2m and the same integrality as the
-// linear case, with nu^sigma_0 = N^(em s0/2) Im(tau)^(em s0) |P|^s0 / L^(em);
+// the bound is Psi_k with k = 2em applied to P(f_1^[e], ..., f_g^[e]) (see
+// the file header):
+//     Psi = c_{N,2em}^s0 Im(tau)^(em s0) |P|^s0 / L^(em);
 // a point's bound times the (h-1)-th power of the largest bound in the set
 // bounds the norm, so a product below 1 forces the value to vanish.
 function CertifyPolynomialsVanishAtCM(N, fs, Cs, polys, forms, h, e : Prec := 128)
     if exists{f : f in forms | CMStabilizerOrder(f, N) ne e} then return false; end if;
     data := [* *];
+    mmax := Maximum([1] cat [TotalDegree(P0) : P0 in polys | P0 ne 0]);
+    extra := Ilog2(DenominatorConstant(N, 2*e*mmax));
     for form in forms do
-        ok, vals, L := CMValueDiscs(N, fs, Cs, form, e, Prec);
+        ok, vals, L, p := CMValueDiscs(N, fs, Cs, form, e, Prec : ExtraBits := extra);
         if not ok then return false; end if;
-        Append(~data, <form, vals, L>);
+        Append(~data, <form, vals, L, p>);
     end for;
     for P0 in polys do
         if P0 eq 0 then continue; end if;
         error if not IsHomogeneous(P0), "CertifyPolynomialsVanishAtCM: polynomial is not homogeneous";
         P := P0*LCM([Denominator(c) : c in Coefficients(P0)]);
         m := TotalDegree(P);
-        pows := [NuPowerUpper(N, d[1], e*m, PolyDiscUpper(P, d[2], Prec), d[3]) : d in data];
+        pows := [NuPowerUpper(N, d[1], e*m, PolyDiscUpper(P, d[2], d[4]), d[3]) : d in data];
         M := Maximum([1] cat pows);
         if exists{x : x in pows | x*M^(h - 1) ge 1} then return false; end if;
     end for;
@@ -505,19 +540,20 @@ function CertifyHyperellipticCMPoints(N, fs, Cs, G, R, chart, forms, hdeg, e : P
     G := G*LCM([Denominator(c) : c in Coefficients(G)]);
     G := G/GCD([Integers()!c : c in Coefficients(G)]);
     m := TotalDegree(G);
+    extra := Ilog2(DenominatorConstant(N, 2*e*m));
     pows := [];
     for form in forms do
         // v[k][i] encloses 12^k theta^k fs[i] (tau), for k = e-1, ..., 2e-1
         v := AssociativeArray();
-        L := 0;
+        L := 0; p := Prec;
         for k in [e - 1..(R eq 0 select e - 1 else 2*e - 1)] do
-            ok, vals, L0 := CMValueDiscs(N, fs, Cs, form, k + 1, Prec);
+            ok, vals, L0, p0 := CMValueDiscs(N, fs, Cs, form, k + 1, Prec : ExtraBits := extra);
             if not ok then return false; end if;
-            v[k] := vals; L := L0;
+            v[k] := vals; L := L0; p := p0;
         end for;
         lead := v[e - 1];
-        Append(~pows, NuPowerUpper(N, form, e*m, PolyDiscUpper(G, lead, Prec), L));
-        if CBAbsLower(lead[chart], Prec) le 0 then return false; end if;
+        Append(~pows, NuPowerUpper(N, form, e*m, PolyDiscUpper(G, lead, p), L));
+        if CBAbsLower(lead[chart], p) le 0 then return false; end if;
         if R eq 0 then continue; end if;
 
         // 12^(3e-2) times the leading coefficient of W
@@ -526,7 +562,7 @@ function CertifyHyperellipticCMPoints(N, fs, Cs, G, R, chart, forms, hdeg, e : P
             j := 3*e - 2 - i;
             if j eq i then continue; end if;
             c := Factorial(e - 1)^3*(j - i)/(Factorial(i)*Factorial(j));
-            w := CBAdd(w, CBScale(c, CBMul(v[i][2], v[j][1], Prec)));
+            w := CBAdd(w, CBScale(c, CBMul(v[i][2], v[j][1], p)));
         end for;
         // 12^(3e-3) times R(f, h), term by term
         r := <0/1, 0/1, 0/1>;
@@ -535,11 +571,11 @@ function CertifyHyperellipticCMPoints(N, fs, Cs, G, R, chart, forms, hdeg, e : P
             z := <1/1, 0/1, 0/1>;
             ex := Exponents(ms[t]);
             for i in [1..2] do
-                for k in [1..ex[i]] do z := CBMul(z, lead[i], Prec); end for;
+                for k in [1..ex[i]] do z := CBMul(z, lead[i], p); end for;
             end for;
             r := CBAdd(r, CBScale(cs[t], z));
         end for;
-        if CBAbsLower(CBAdd(w, CBScale(12, r)), Prec) le 0 then return false; end if;
+        if CBAbsLower(CBAdd(w, CBScale(12, r)), p) le 0 then return false; end if;
     end for;
     M := Maximum([1] cat pows);
     return forall{x : x in pows | x*M^(hdeg - 1) lt 1};
