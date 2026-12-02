@@ -1,0 +1,2384 @@
+Loading "src/AtkinLehner.m"
+Loading "QuadraticPoints/models_and_maps.m"
+Loading "src/cm_points.m"
+Loading "src/cm_orders.m"
+Loading "src/star_quotients.m"
+Loading "src/modelsX0Nstar.m"
+Loading "src/star_model_cache.m"
+Loading "src/star_degree.m"
+Loading "src/cm_numerics.m"
+Loading "src/classify_covers.m"
+Loading "src/fields_of_definition.m"
+Loading "src/cm_certify.m"
+Loading "src/labeling.m"
+Loading "src/point_search.m"
+Loading "src/hnf_canonical.m"
+Loading "data/genus3_models.m"
+
+===== genus 3 (data/certificates/pointsearch_g3_B1e6.jsonl) =====
+found CM point at discriminant -19
+found CM point at discriminant -3
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -12
+  disc = -3 -> rats[6] -> [ 2, -2, 1 ] (CM)
+  disc = -43 -> rats[2] -> [ 0, 1, 1 ] (CM)
+  disc = -12 -> rats[1] -> [ 0, 0, 1 ] (CM)
+  disc = -8 -> rats[5] -> [ 1, 1, 1 ] (CM)
+  disc = -19 -> rats[4] -> [ 1, 0, 1 ] (CM)
+  disc = -27 -> rats[7] -> [ 2, 1, 1 ] (CM)
+OK    N = 139  7 points: the cusp, 6 proved CM points (discs [ -43, -27, -19, 
+-12, -8, -3 ]), 0 exceptional  (0.9 s)
+found CM point at discriminant -3
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -16
+  disc = -3 -> rats[9] -> [ 3, 5, 2 ] (CM)
+  disc = -4 -> rats[1] -> [ 0, 0, 1 ] (CM)
+  disc = -43 -> rats[7] -> [ 2, 1, 1 ] (CM)
+  disc = -12 -> rats[4] -> [ 1, 1, 0 ] (CM)
+  disc = -7 -> rats[5] -> [ 1, 1, 1 ] (CM)
+  disc = -16 -> rats[8] -> [ 2, 2, 1 ] (CM)
+  disc = -27 -> rats[2] -> [ 0, 1, 1 ] (CM)
+  disc = -28 -> rats[6] -> [ 1, 3, 1 ] (CM)
+OK    N = 109  9 points: the cusp, 8 proved CM points (discs [ -43, -28, -27, 
+-16, -12, -7, -4, -3 ]), 0 exceptional  (0.9 s)
+found CM point at discriminant -3
+found CM point at discriminant -7
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -67
+  disc = -3 -> rats[8] -> [ 5, 3, 2 ] (CM)
+  disc = -67 -> rats[7] -> [ 4, 2, 1 ] (CM)
+  disc = -43 -> rats[1] -> [ 0, 1, 0 ] (CM)
+  disc = -12 -> rats[5] -> [ 1, 1, 0 ] (CM)
+  disc = -7 -> rats[6] -> [ 2, 1, 1 ] (CM)
+  disc = -27 -> rats[4] -> [ 1, 0, 1 ] (CM)
+  disc = -28 -> rats[2] -> [ 0, 1, 1 ] (CM)
+OK    N = 127  8 points: the cusp, 7 proved CM points (discs [ -67, -43, -28, 
+-27, -12, -7, -3 ]), 0 exceptional  (0.8 s)
+found CM point at discriminant -3
+found CM point at discriminant -7
+found CM point at discriminant -27
+found CM point at discriminant -163
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -67
+  disc = -3 -> rats[3] -> [ 1, 2, -1 ] (CM)
+  disc = -67 -> rats[5] -> [ 2, 0, 1 ] (CM)
+  disc = -12 -> rats[4] -> [ 1, 2, 1 ] (CM)
+  disc = -7 -> rats[1] -> [ 0, 1, 0 ] (CM)
+  disc = -163 -> rats[7] -> [ 4, 2, 1 ] (CM)
+  disc = -27 -> rats[6] -> [ 2, 1, 1 ] (CM)
+  disc = -28 -> rats[8] -> [ 4, 3, 2 ] (CM)
+OK    N = 151  8 points: the cusp, 7 proved CM points (discs [ -163, -67, -28, 
+-27, -12, -7, -3 ]), 0 exceptional  (0.9 s)
+found CM point at discriminant -19
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -16
+found CM point at discriminant -67
+  disc = -4 -> rats[1] -> [ 0, 0, 1 ] (CM)
+  disc = -67 -> rats[7] -> [ 3, 2, 1 ] (CM)
+  disc = -7 -> rats[5] -> [ 1, 1, 1 ] (CM)
+  disc = -19 -> rats[4] -> [ 1, 0, 1 ] (CM)
+  disc = -16 -> rats[6] -> [ 2, 0, 1 ] (CM)
+  disc = -28 -> rats[2] -> [ 1, -1, 1 ] (CM)
+OK    N = 149  7 points: the cusp, 6 proved CM points (discs [ -67, -28, -19, 
+-16, -7, -4 ]), 0 exceptional  (0.8 s)
+found CM point at discriminant -3
+found CM point at discriminant -4
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -163
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -16
+  disc = -3 -> rats[6] -> [ 1, 2, 1 ] (CM)
+  disc = -4 -> rats[5] -> [ 1, 1, 1 ] (CM)
+  disc = -11 -> rats[4] -> [ 1, 1, 0 ] (CM)
+  disc = -43 -> rats[1] -> [ 0, 1, 0 ] (CM)
+  disc = -12 -> rats[3] -> [ 1, 0, 1 ] (CM)
+  disc = -163 -> rats[10] -> [ 12, 5, 2 ] (CM)
+  disc = -8 -> rats[7] -> [ 2, 1, 1 ] (CM)
+  disc = -16 -> rats[8] -> [ 3, 1, 1 ] (CM)
+  disc = -27 -> rats[9] -> [ 4, 2, 1 ] (CM)
+OK    N = 97   10 points: the cusp, 9 proved CM points (discs [ -163, -43, -27, 
+-16, -12, -11, -8, -4, -3 ]), 0 exceptional  (1.0 s)
+found CM point at discriminant -4
+found CM point at discriminant -8
+found CM point at discriminant -16
+found CM point at discriminant -88
+found CM point at discriminant -100
+found CM point at discriminant -20
+found CM point at discriminant -72
+found CM point at discriminant -36
+found CM point at discriminant -40
+  disc = -4 -> rats[8] -> [ 2, -5, 4 ] (CM)
+  disc = -88 -> rats[1] -> [ 0, 0, 1 ] (CM)
+  disc = -36 -> rats[9] -> [ 2, 1, 1 ] (CM)
+  disc = -100 -> rats[10] -> [ 3, 0, 1 ] (CM)
+  disc = -8 -> rats[7] -> [ 1, 1, 1 ] (CM)
+  disc = -40 -> rats[2] -> [ 0, 1, -1 ] (CM)
+  disc = -72 -> rats[4] -> [ 1, -2, 1 ] (CM)
+  disc = -20 -> rats[6] -> [ 1, 0, 1 ] (CM)
+  disc = -16 -> rats[3] -> [ 0, 1, 0 ] (CM)
+OK    N = 178  11 points: the cusp, 9 proved CM points (discs [ -100, -88, -72, 
+-40, -36, -20, -16, -8, -4 ]), 1 exceptional [
+[ 9, 2, 4 ]
+]  (2.1 s)
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -91
+found CM point at discriminant -112
+found CM point at discriminant -35
+  disc = -112 -> rats[5] -> [ 3, 2, 1 ] (CM)
+  disc = -91 -> rats[3] -> [ 2, 2, 1 ] (CM)
+  disc = -35 -> rats[4] -> [ 3, 1, 1 ] (CM)
+  disc = -7 -> rats[2] -> [ 1, 0, 1 ] (CM)
+  disc = -28 -> rats[6] -> [ 5, 4, 1 ] (CM)
+OK    N = 203  6 points: the cusp, 5 proved CM points (discs [ -112, -91, -35, 
+-28, -7 ]), 0 exceptional  (1.0 s)
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -163
+found CM point at discriminant -11
+found CM point at discriminant -28
+found CM point at discriminant -16
+  disc = -4 -> rats[7] -> [ 3, 2, 1 ] (CM)
+  disc = -11 -> rats[4] -> [ 1, 1, 0 ] (CM)
+  disc = -7 -> rats[1] -> [ 0, 1, 0 ] (CM)
+  disc = -163 -> rats[8] -> [ 6, 3, 1 ] (CM)
+  disc = -8 -> rats[5] -> [ 2, 1, 1 ] (CM)
+  disc = -16 -> rats[3] -> [ 1, 0, 1 ] (CM)
+  disc = -28 -> rats[6] -> [ 2, 1, 2 ] (CM)
+OK    N = 113  8 points: the cusp, 7 proved CM points (discs [ -163, -28, -16, 
+-11, -8, -7, -4 ]), 0 exceptional  (0.8 s)
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -147
+found CM point at discriminant -75
+found CM point at discriminant -123
+  disc = -60 -> rats[9] -> [ 3, 2, 2 ] (CM)
+  disc = -3 -> rats[11] -> [ 30, 21, 1 ] (CM)
+  disc = -123 -> rats[4] -> [ 0, 2, -1 ] (CM)
+  disc = -12 -> rats[8] -> [ 2, 1, 1 ] (CM)
+  disc = -75 -> rats[3] -> [ 0, 1, 1 ] (CM)
+  disc = -15 -> rats[6] -> [ 1, 0, 2 ] (CM)
+  disc = -48 -> rats[2] -> [ 0, 1, -1 ] (CM)
+  disc = -27 -> rats[1] -> [ 0, 0, 1 ] (CM)
+  disc = -147 -> rats[7] -> [ 2, 0, 1 ] (CM)
+OK    N = 183  11 points: the cusp, 9 proved CM points (discs [ -147, -123, -75,
+-60, -48, -27, -15, -12, -3 ]), 1 exceptional [
+[ 20, 21, -9 ]
+]  (1.9 s)
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -91
+found CM point at discriminant -427
+  disc = -91 -> rats[3] -> [ 2, 0, 1 ] (CM)
+  disc = -3 -> rats[5] -> [ 7, 1, 5 ] (CM)
+  disc = -12 -> rats[2] -> [ 1, 1, 1 ] (CM)
+  disc = -427 -> rats[6] -> [ 8, 3, 3 ] (CM)
+  disc = -27 -> rats[4] -> [ 4, 1, 2 ] (CM)
+OK    N = 217  6 points: the cusp, 5 proved CM points (discs [ -427, -91, -27, 
+-12, -3 ]), 0 exceptional  (1.3 s)
+found CM point at discriminant -19
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -51
+found CM point at discriminant -187
+  disc = -187 -> rats[6] -> [ 2, -1, 2 ] (CM)
+  disc = -43 -> rats[1] -> [ 0, 0, 1 ] (CM)
+  disc = -8 -> rats[2] -> [ 0, 1, 0 ] (CM)
+  disc = -19 -> rats[5] -> [ 1, 1, 0 ] (CM)
+  disc = -51 -> rats[3] -> [ 1, -2, -1 ] (CM)
+OK    N = 187  6 points: the cusp, 5 proved CM points (discs [ -187, -51, -43, 
+-19, -8 ]), 0 exceptional  (0.9 s)
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -163
+found CM point at discriminant -11
+found CM point at discriminant -28
+  disc = -11 -> rats[5] -> [ 1, 1, 1 ] (CM)
+  disc = -7 -> rats[4] -> [ 1, 0, 1 ] (CM)
+  disc = -163 -> rats[2] -> [ 1, -3, -1 ] (CM)
+  disc = -8 -> rats[1] -> [ 0, 1, 0 ] (CM)
+  disc = -28 -> rats[6] -> [ 1, 2, 1 ] (CM)
+OK    N = 179  6 points: the cusp, 5 proved CM points (discs [ -163, -28, -11, 
+-8, -7 ]), 0 exceptional  (0.7 s)
+found CM point at discriminant -19
+found CM point at discriminant -7
+found CM point at discriminant -43
+found CM point at discriminant -28
+  disc = -43 -> rats[4] -> [ 1, 0, 1 ] (CM)
+  disc = -7 -> rats[2] -> [ 0, 1, 1 ] (CM)
+  disc = -19 -> rats[5] -> [ 1, 1, 1 ] (CM)
+  disc = -28 -> rats[1] -> [ 0, 1, -1 ] (CM)
+OK    N = 239  5 points: the cusp, 4 proved CM points (discs [ -43, -28, -19, -7
+]), 0 exceptional  (0.6 s)
+found CM point at discriminant -4
+found CM point at discriminant -11
+found CM point at discriminant -16
+found CM point at discriminant -115
+found CM point at discriminant -40
+found CM point at discriminant -555
+  disc = -4 -> rats[4] -> [ 1, 2, 1 ] (CM)
+  disc = -11 -> rats[5] -> [ 2, 1, 1 ] (CM)
+  disc = -40 -> rats[1] -> [ 0, 1, 1 ] (CM)
+  disc = -16 -> rats[3] -> [ 1, 0, 1 ] (CM)
+  disc = -555 -> rats[6] -> [ 5, -2, 2 ] (CM)
+  disc = -115 -> rats[7] -> [ 5, 2, 2 ] (CM)
+OK    N = 185  7 points: the cusp, 6 proved CM points (discs [ -555, -115, -40, 
+-16, -11, -4 ]), 0 exceptional  (1.4 s)
+found CM point at discriminant -4
+found CM point at discriminant -8
+found CM point at discriminant -12
+found CM point at discriminant -16
+found CM point at discriminant -88
+found CM point at discriminant -100
+found CM point at discriminant -24
+found CM point at discriminant -72
+found CM point at discriminant -36
+  disc = -24 -> rats[2] -> [ 0, 1, 0 ] (CM)
+  disc = -4 -> rats[10] -> [ 7, -3, 5 ] (CM)
+  disc = -88 -> rats[1] -> [ 0, 0, 1 ] (CM)
+  disc = -36 -> rats[9] -> [ 2, 0, 1 ] (CM)
+  disc = -100 -> rats[5] -> [ 1, 1, 0 ] (CM)
+  disc = -12 -> rats[4] -> [ 1, 0, 1 ] (CM)
+  disc = -8 -> rats[8] -> [ 2, -1, 1 ] (CM)
+  disc = -72 -> rats[7] -> [ 1, 1, 2 ] (CM)
+  disc = -16 -> rats[6] -> [ 1, 1, 1 ] (CM)
+OK    N = 194  10 points: the cusp, 9 proved CM points (discs [ -100, -88, -72, 
+-36, -24, -16, -12, -8, -4 ]), 0 exceptional  (2.2 s)
+found CM point at discriminant -8
+found CM point at discriminant -20
+found CM point at discriminant -72
+found CM point at discriminant -36
+found CM point at discriminant -408
+found CM point at discriminant -84
+found CM point at discriminant -228
+found CM point at discriminant -168
+found CM point at discriminant -312
+found CM point at discriminant -132
+  disc = -132 -> rats[3] -> [ 0, 1, 0 ] (CM)
+  disc = -72 -> rats[4] -> [ 0, 1, 2 ] (CM)
+  disc = -408 -> rats[11] -> [ 2, 1, 1 ] (CM)
+  disc = -228 -> rats[5] -> [ 1, -1, -1 ] (CM)
+  disc = -168 -> rats[6] -> [ 1, -1, 1 ] (CM)
+  disc = -20 -> rats[1] -> [ 0, 0, 1 ] (CM)
+  disc = -36 -> rats[8] -> [ 1, 1, 1 ] (CM)
+  disc = -8 -> rats[2] -> [ 0, 1, -1 ] (CM)
+  disc = -84 -> rats[12] -> [ 2, 1, 2 ] (CM)
+  disc = -312 -> rats[10] -> [ 2, -2, -1 ] (CM)
+OK    N = 246  12 points: the cusp, 10 proved CM points (discs [ -408, -312, 
+-228, -168, -132, -84, -72, -36, -20, -8 ]), 1 exceptional [
+[ 1, 2, 4 ]
+]  (3.1 s)
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -20
+found CM point at discriminant -228
+found CM point at discriminant -372
+found CM point at discriminant -312
+found CM point at discriminant -120
+found CM point at discriminant -132
+  disc = -60 -> rats[8] -> [ 2, 1, 1 ] (CM)
+  disc = -120 -> rats[4] -> [ 1, 0, -1 ] (CM)
+  disc = -132 -> rats[7] -> [ 2, 0, 1 ] (CM)
+  disc = -372 -> rats[3] -> [ 1, -2, -1 ] (CM)
+  disc = -20 -> rats[6] -> [ 1, 0, 1 ] (CM)
+  disc = -15 -> rats[1] -> [ 0, 1, -1 ] (CM)
+  disc = -228 -> rats[9] -> [ 3, 2, 1 ] (CM)
+  disc = -312 -> rats[2] -> [ 0, 2, 1 ] (CM)
+OK    N = 282  9 points: the cusp, 8 proved CM points (discs [ -372, -312, -228,
+-132, -120, -60, -20, -15 ]), 0 exceptional  (2.5 s)
+found CM point at discriminant -8
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -20
+found CM point at discriminant -72
+found CM point at discriminant -168
+found CM point at discriminant -372
+found CM point at discriminant -708
+found CM point at discriminant -120
+found CM point at discriminant -132
+  disc = -132 -> rats[7] -> [ 1, 1, -1 ] (CM)
+  disc = -72 -> rats[3] -> [ 0, 1, 1 ] (CM)
+  disc = -12 -> rats[4] -> [ 1, -1, 0 ] (CM)
+  disc = -708 -> rats[11] -> [ 2, 1, 0 ] (CM)
+  disc = -120 -> rats[1] -> [ 0, 0, 1 ] (CM)
+  disc = -168 -> rats[8] -> [ 1, 1, 1 ] (CM)
+  disc = -48 -> rats[9] -> [ 1, 1, 2 ] (CM)
+  disc = -20 -> rats[5] -> [ 1, -1, 1 ] (CM)
+  disc = -8 -> rats[2] -> [ 0, 1, -2 ] (CM)
+  disc = -372 -> rats[10] -> [ 2, -1, 1 ] (CM)
+OK    N = 258  11 points: the cusp, 10 proved CM points (discs [ -708, -372, 
+-168, -132, -120, -72, -48, -20, -12, -8 ]), 0 exceptional  (3.9 s)
+found CM point at discriminant -8
+found CM point at discriminant -267
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+  disc = -267 -> rats[6] -> [ 2, 2, 1 ] (CM)
+  disc = -60 -> rats[4] -> [ 1, 1, -1 ] (CM)
+  disc = -24 -> rats[2] -> [ 0, 1, 0 ] (CM)
+  disc = -8 -> rats[1] -> [ 0, 0, 1 ] (CM)
+  disc = -15 -> rats[5] -> [ 1, 1, 1 ] (CM)
+OK    N = 249  6 points: the cusp, 5 proved CM points (discs [ -267, -60, -24, 
+-15, -8 ]), 0 exceptional  (1.2 s)
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -36
+found CM point at discriminant -760
+found CM point at discriminant -180
+found CM point at discriminant -120
+  disc = -24 -> rats[2] -> [ 0, 1, -1 ] (CM)
+  disc = -760 -> rats[10] -> [ 3, 1, 1 ] (CM)
+  disc = -180 -> rats[8] -> [ 2, 0, 1 ] (CM)
+  disc = -4 -> rats[11] -> [ 15, 2, 9 ] (CM)
+  disc = -36 -> rats[3] -> [ 0, 1, 0 ] (CM)
+  disc = -120 -> rats[1] -> [ 0, 0, 1 ] (CM)
+  disc = -100 -> rats[4] -> [ 0, 2, -1 ] (CM)
+  disc = -20 -> rats[7] -> [ 1, 3, -1 ] (CM)
+  disc = -16 -> rats[6] -> [ 1, 0, 1 ] (CM)
+OK    N = 290  11 points: the cusp, 9 proved CM points (discs [ -760, -180, 
+-120, -100, -36, -24, -20, -16, -4 ]), 1 exceptional [
+[ 2, 15, -9 ]
+]  (4.7 s)
+found CM point at discriminant -19
+found CM point at discriminant -91
+found CM point at discriminant -35
+  disc = -91 -> rats[4] -> [ 1, 1, 0 ] (CM)
+  disc = -35 -> rats[1] -> [ 0, 1, -1 ] (CM)
+  disc = -19 -> rats[2] -> [ 0, 1, 0 ] (CM)
+OK    N = 329  5 points: the cusp, 3 proved CM points (discs [ -91, -35, -19 ]),
+1 exceptional [
+[ 1, 2, -4 ]
+]  (0.8 s)
+found CM point at discriminant -11
+found CM point at discriminant -235
+found CM point at discriminant -115
+found CM point at discriminant -40
+  disc = -11 -> rats[5] -> [ 1, 1, 0 ] (CM)
+  disc = -40 -> rats[2] -> [ 0, 1, 0 ] (CM)
+  disc = -115 -> rats[1] -> [ 0, 0, 1 ] (CM)
+  disc = -235 -> rats[3] -> [ 1, -1, 2 ] (CM)
+OK    N = 295  5 points: the cusp, 4 proved CM points (discs [ -235, -115, -40, 
+-11 ]), 0 exceptional  (0.9 s)
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+found CM point at discriminant -340
+found CM point at discriminant -520
+found CM point at discriminant -120
+  disc = -60 -> rats[1] -> [ 0, 0, 1 ] (CM)
+  disc = -24 -> rats[2] -> [ 0, 1, 0 ] (CM)
+  disc = -120 -> rats[5] -> [ 2, 1, 2 ] (CM)
+  disc = -340 -> rats[4] -> [ 2, 1, 1 ] (CM)
+  disc = -15 -> rats[6] -> [ 2, 2, 1 ] (CM)
+  disc = -520 -> rats[7] -> [ 4, -1, 2 ] (CM)
+OK    N = 310  8 points: the cusp, 6 proved CM points (discs [ -520, -340, -120,
+-60, -24, -15 ]), 1 exceptional [
+[ 6, -2, 1 ]
+]  (2.2 s)
+found CM point at discriminant -91
+found CM point at discriminant -35
+found CM point at discriminant -40
+found CM point at discriminant -315
+found CM point at discriminant -595
+found CM point at discriminant -195
+  disc = -91 -> rats[3] -> [ 1, -1, 0 ] (CM)
+  disc = -35 -> rats[2] -> [ 0, 1, 0 ] (CM)
+  disc = -595 -> rats[6] -> [ 1, 0, 1 ] (CM)
+  disc = -195 -> rats[1] -> [ 0, 1, -1 ] (CM)
+  disc = -40 -> rats[4] -> [ 1, -1, 2 ] (CM)
+  disc = -315 -> rats[7] -> [ 3, 2, -3 ] (CM)
+OK    N = 455  8 points: the cusp, 6 proved CM points (discs [ -595, -315, -195,
+-91, -40, -35 ]), 1 exceptional [
+[ 3, 2, 4 ]
+]  (2.8 s)
+found CM point at discriminant -24
+found CM point at discriminant -84
+found CM point at discriminant -132
+found CM point at discriminant -420
+found CM point at discriminant -1848
+  disc = -24 -> rats[3] -> [ 1, 0, 1 ] (CM)
+  disc = -1848 -> rats[6] -> [ 51, 24, 11 ] (CM)
+  disc = -420 -> rats[1] -> [ 1, -1, 1 ] (CM)
+  disc = -132 -> rats[4] -> [ 2, -1, 0 ] (CM)
+  disc = -84 -> rats[5] -> [ 2, 1, 0 ] (CM)
+OK    N = 462  6 points: the cusp, 5 proved CM points (discs [ -1848, -420, 
+-132, -84, -24 ]), 0 exceptional  (5.6 s)
+found CM point at discriminant -267
+found CM point at discriminant -24
+found CM point at discriminant -123
+  disc = -267 -> rats[2] -> [ 1, -1, 1 ] (CM)
+  disc = -24 -> rats[1] -> [ 0, 0, 1 ] (CM)
+  disc = -123 -> rats[4] -> [ 1, 1, 1 ] (CM)
+OK    N = 303  4 points: the cusp, 3 proved CM points (discs [ -267, -123, -24 
+]), 0 exceptional  (0.6 s)
+found CM point at discriminant -20
+found CM point at discriminant -340
+found CM point at discriminant -280
+found CM point at discriminant -760
+found CM point at discriminant -180
+found CM point at discriminant -120
+  disc = -760 -> rats[5] -> [ 2, -1, 0 ] (CM)
+  disc = -180 -> rats[6] -> [ 2, -1, 2 ] (CM)
+  disc = -120 -> rats[2] -> [ 1, 0, 1 ] (CM)
+  disc = -340 -> rats[7] -> [ 3, 2, -1 ] (CM)
+  disc = -20 -> rats[4] -> [ 1, 1, 1 ] (CM)
+  disc = -280 -> rats[3] -> [ 1, 1, 0 ] (CM)
+OK    N = 430  8 points: the cusp, 6 proved CM points (discs [ -760, -340, -280,
+-180, -120, -20 ]), 1 exceptional [
+[ 3, 2, 4 ]
+]  (2.4 s)
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+found CM point at discriminant -36
+found CM point at discriminant -408
+found CM point at discriminant -228
+found CM point at discriminant -168
+found CM point at discriminant -372
+found CM point at discriminant -312
+  disc = -60 -> rats[6] -> [ 1, 0, 1 ] (CM)
+  disc = -24 -> rats[2] -> [ 0, 1, -1 ] (CM)
+  disc = -408 -> rats[8] -> [ 2, -8, 1 ] (CM)
+  disc = -36 -> rats[1] -> [ 0, 0, 1 ] (CM)
+  disc = -372 -> rats[10] -> [ 2, 1, 1 ] (CM)
+  disc = -15 -> rats[7] -> [ 1, 2, -1 ] (CM)
+  disc = -228 -> rats[4] -> [ 0, 2, -1 ] (CM)
+  disc = -312 -> rats[9] -> [ 2, 0, 1 ] (CM)
+  disc = -168 -> rats[3] -> [ 0, 1, 0 ] (CM)
+OK    N = 318  11 points: the cusp, 9 proved CM points (discs [ -408, -372, 
+-312, -228, -168, -60, -36, -24, -15 ]), 1 exceptional [
+[ 8, -2, 1 ]
+]  (3.2 s)
+found CM point at discriminant -51
+found CM point at discriminant -627
+found CM point at discriminant -195
+found CM point at discriminant -3003
+  disc = -3003 -> rats[2] -> [ 1, -1, 1 ] (CM)
+  disc = -627 -> rats[5] -> [ 4, 2, 1 ] (CM)
+  disc = -195 -> rats[4] -> [ 3, 1, 1 ] (CM)
+  disc = -51 -> rats[1] -> [ 0, 0, 1 ] (CM)
+OK    N = 429  5 points: the cusp, 4 proved CM points (discs [ -3003, -627, 
+-195, -51 ]), 0 exceptional  (1.1 s)
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -36
+found CM point at discriminant -84
+found CM point at discriminant -240
+found CM point at discriminant -120
+  disc = -60 -> rats[7] -> [ 2, 4, 3 ] (CM)
+  disc = -36 -> rats[1] -> [ 0, 1, 1 ] (CM)
+  disc = -120 -> rats[5] -> [ 1, 0, 1 ] (CM)
+  disc = -240 -> rats[3] -> [ 0, 2, 3 ] (CM)
+  disc = -15 -> rats[6] -> [ 2, 0, 1 ] (CM)
+  disc = -84 -> rats[2] -> [ 0, 1, 2 ] (CM)
+OK    N = 510  8 points: the cusp, 6 proved CM points (discs [ -240, -120, -84, 
+-60, -36, -15 ]), 1 exceptional [
+[ 4, 2, 1 ]
+]  (10.7 s)
+Loading "data/genus4_models.m"
+
+===== genus 4 (data/certificates/pointsearch_g4_B1e6.jsonl) =====
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -28
+found CM point at discriminant -88
+found CM point at discriminant -232
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -72
+  disc = -24 -> rats[6] -> [ 1, 1, 0, 1 ] (CM)
+  disc = -232 -> rats[8] -> [ 2, -2, 1, -1 ] (CM)
+  disc = -88 -> rats[3] -> [ 1, -1, 0, 1 ] (CM)
+  disc = -7 -> rats[7] -> [ 1, 1, 1, 1 ] (CM)
+  disc = -8 -> rats[1] -> [ 0, 0, 1, -1 ] (CM)
+  disc = -72 -> rats[9] -> [ 3, 3, 2, 1 ] (CM)
+  disc = -20 -> rats[2] -> [ 0, 1, 0, 0 ] (CM)
+  disc = -28 -> rats[4] -> [ 1, -1, 1, -1 ] (CM)
+OK    N = 214  9 points: the cusp, 8 proved CM points (discs [ -232, -88, -72, 
+-28, -24, -20, -8, -7 ]), 0 exceptional  (2.4 s)
+found CM point at discriminant -3
+found CM point at discriminant -8
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -267
+found CM point at discriminant -147
+found CM point at discriminant -24
+found CM point at discriminant -75
+found CM point at discriminant -123
+  disc = -267 -> rats[8] -> [ 2, 0, 0, 1 ] (CM)
+  disc = -147 -> rats[10] -> [ 6, 4, 4, 1 ] (CM)
+  disc = -12 -> rats[7] -> [ 1, 3, 0, 2 ] (CM)
+  disc = -27 -> rats[1] -> [ 0, 0, 1, 0 ] (CM)
+  disc = -75 -> rats[4] -> [ 1, 0, 1, 0 ] (CM)
+  disc = -123 -> rats[9] -> [ 3, 2, -1, 2 ] (CM)
+  disc = -48 -> rats[5] -> [ 1, 1, 0, 0 ] (CM)
+  disc = -3 -> rats[11] -> [ 33, 15, 8, 30 ] (CM)
+  disc = -8 -> rats[6] -> [ 1, 1, 0, 1 ] (CM)
+  disc = -24 -> rats[2] -> [ 0, 1, 1, 1 ] (CM)
+OK    N = 219  11 points: the cusp, 10 proved CM points; 1 at 10000 terms (discs
+[ -267, -147, -123, -75, -48, -27, -24, -12, -8, -3 ]), 0 exceptional  (30.5 s)
+found CM point at discriminant -3
+found CM point at discriminant -8
+found CM point at discriminant -27
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -51
+found CM point at discriminant -267
+found CM point at discriminant -147
+found CM point at discriminant -75
+  disc = -267 -> rats[10] -> [ 6, -2, 1, 1 ] (CM)
+  disc = -11 -> rats[7] -> [ 1, 1, 1, 0 ] (CM)
+  disc = -147 -> rats[4] -> [ 1, -1, 1, 0 ] (CM)
+  disc = -12 -> rats[8] -> [ 2, 1, 0, 1 ] (CM)
+  disc = -27 -> rats[1] -> [ 0, 0, 1, 0 ] (CM)
+  disc = -75 -> rats[9] -> [ 2, 2, 1, 1 ] (CM)
+  disc = -48 -> rats[2] -> [ 0, 1, -2, 1 ] (CM)
+  disc = -3 -> rats[11] -> [ 18, 3, 4, -21 ] (CM)
+  disc = -51 -> rats[3] -> [ 0, 1, 1, 1 ] (CM)
+  disc = -8 -> rats[6] -> [ 1, 1, 0, 1 ] (CM)
+OK    N = 201  11 points: the cusp, 10 proved CM points (discs [ -267, -147, 
+-75, -51, -48, -27, -12, -11, -8, -3 ]), 0 exceptional  (3.2 s)
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -91
+  disc = -91 -> rats[4] -> [ 3, -1, 0, 1 ] (CM)
+  disc = -3 -> rats[5] -> [ 4, 0, -3, 2 ] (CM)
+  disc = -12 -> rats[1] -> [ 0, 0, 1, 0 ] (CM)
+  disc = -27 -> rats[2] -> [ 1, 0, 0, -1 ] (CM)
+OK    N = 247  5 points: the cusp, 4 proved CM points (discs [ -91, -27, -12, -3
+]), 0 exceptional  (1.9 s)
+found CM point at discriminant -19
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -163
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -67
+  disc = -3 -> rats[3] -> [ 0, 4, -1, 1 ] (CM)
+  disc = -67 -> rats[8] -> [ 4, 3, 2, 1 ] (CM)
+  disc = -11 -> rats[1] -> [ 0, 0, 1, 0 ] (CM)
+  disc = -12 -> rats[7] -> [ 2, 2, 1, 1 ] (CM)
+  disc = -163 -> rats[6] -> [ 2, -3, 1, -1 ] (CM)
+  disc = -19 -> rats[5] -> [ 1, 1, 0, 1 ] (CM)
+  disc = -27 -> rats[2] -> [ 0, 1, -1, 1 ] (CM)
+OK    N = 199  8 points: the cusp, 7 proved CM points (discs [ -163, -67, -27, 
+-19, -12, -11, -3 ]), 0 exceptional  (1.2 s)
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -88
+found CM point at discriminant -52
+found CM point at discriminant -100
+found CM point at discriminant -232
+found CM point at discriminant -148
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -36
+  disc = -148 -> rats[5] -> [ 2, -1, 1, 0 ] (CM)
+  disc = -88 -> rats[3] -> [ 1, 1, 1, 1 ] (CM)
+  disc = -16 -> rats[9] -> [ 4, 1, 2, 1 ] (CM)
+  disc = -4 -> rats[4] -> [ 2, -3, 2, -1 ] (CM)
+  disc = -232 -> rats[11] -> [ 10, 4, 4, 1 ] (CM)
+  disc = -20 -> rats[8] -> [ 3, 1, 1, 1 ] (CM)
+  disc = -36 -> rats[2] -> [ 1, 0, 1, 1 ] (CM)
+  disc = -52 -> rats[7] -> [ 3, 0, 1, 1 ] (CM)
+  disc = -24 -> rats[6] -> [ 2, 1, 1, 0 ] (CM)
+  disc = -100 -> rats[10] -> [ 6, 1, 1, 2 ] (CM)
+OK    N = 202  11 points: the cusp, 10 proved CM points (discs [ -232, -148, 
+-100, -88, -52, -36, -24, -20, -16, -4 ]), 0 exceptional  (2.6 s)
+found CM point at discriminant -4
+found CM point at discriminant -43
+found CM point at discriminant -163
+found CM point at discriminant -16
+found CM point at discriminant -67
+  disc = -4 -> rats[2] -> [ 0, 3, -1, 1 ] (CM)
+  disc = -67 -> rats[5] -> [ 3, 4, 1, 1 ] (CM)
+  disc = -43 -> rats[1] -> [ 0, 0, 1, 0 ] (CM)
+  disc = -163 -> rats[6] -> [ 12, 12, 3, 2 ] (CM)
+  disc = -16 -> rats[4] -> [ 2, 3, 1, 1 ] (CM)
+OK    N = 173  6 points: the cusp, 5 proved CM points (discs [ -163, -67, -43, 
+-16, -4 ]), 0 exceptional  (0.8 s)
+found CM point at discriminant -19
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -163
+found CM point at discriminant -11
+  disc = -11 -> rats[1] -> [ 0, 0, 1, 0 ] (CM)
+  disc = -43 -> rats[4] -> [ 1, 1, 1, 0 ] (CM)
+  disc = -163 -> rats[6] -> [ 11, 8, 7, 1 ] (CM)
+  disc = -8 -> rats[5] -> [ 1, 1, 1, 1 ] (CM)
+  disc = -19 -> rats[3] -> [ 1, 0, 1, 1 ] (CM)
+OK    N = 251  6 points: the cusp, 5 proved CM points (discs [ -163, -43, -19, 
+-11, -8 ]), 0 exceptional  (0.9 s)
+found CM point at discriminant -19
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -11
+found CM point at discriminant -28
+found CM point at discriminant -16
+  disc = -4 -> rats[9] -> [ 3, 2, 2, 1 ] (CM)
+  disc = -11 -> rats[5] -> [ 1, 1, 0, 1 ] (CM)
+  disc = -7 -> rats[7] -> [ 2, 1, 1, 0 ] (CM)
+  disc = -8 -> rats[1] -> [ 0, 1, 0, 0 ] (CM)
+  disc = -19 -> rats[8] -> [ 3, 2, 1, 1 ] (CM)
+  disc = -16 -> rats[6] -> [ 1, 2, 0, 1 ] (CM)
+  disc = -28 -> rats[2] -> [ 0, 1, 1, 0 ] (CM)
+OK    N = 137  9 points: the cusp, 7 proved CM points (discs [ -28, -19, -16, 
+-11, -8, -7, -4 ]), 1 exceptional [
+[ 1, -6, 4, -8 ]
+]  (1.1 s)
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -232
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -40
+  disc = -24 -> rats[3] -> [ 0, 1, 0, 0 ] (CM)
+  disc = -232 -> rats[8] -> [ 6, 4, 3, 2 ] (CM)
+  disc = -12 -> rats[6] -> [ 1, 1, 1, 1 ] (CM)
+  disc = -7 -> rats[7] -> [ 2, 1, 2, 1 ] (CM)
+  disc = -40 -> rats[5] -> [ 1, 0, 1, 0 ] (CM)
+  disc = -20 -> rats[1] -> [ 0, 0, 1, 0 ] (CM)
+  disc = -28 -> rats[2] -> [ 0, 1, 0, -1 ] (CM)
+OK    N = 254  8 points: the cusp, 7 proved CM points (discs [ -232, -40, -28, 
+-24, -20, -12, -7 ]), 0 exceptional  (2.4 s)
+found CM point at discriminant -8
+found CM point at discriminant -88
+found CM point at discriminant -148
+found CM point at discriminant -24
+found CM point at discriminant -72
+found CM point at discriminant -40
+  disc = -148 -> rats[7] -> [ 5, 2, 2, 1 ] (CM)
+  disc = -24 -> rats[4] -> [ 3, 1, 1, 1 ] (CM)
+  disc = -88 -> rats[3] -> [ 1, 1, 1, 1 ] (CM)
+  disc = -8 -> rats[5] -> [ 3, 1, 2, 1 ] (CM)
+  disc = -40 -> rats[2] -> [ 1, 0, 1, 0 ] (CM)
+  disc = -72 -> rats[6] -> [ 3, 2, 1, 2 ] (CM)
+OK    N = 262  7 points: the cusp, 6 proved CM points (discs [ -148, -88, -72, 
+-40, -24, -8 ]), 0 exceptional  (1.8 s)
+found CM point at discriminant -3
+found CM point at discriminant -7
+found CM point at discriminant -27
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -112
+  disc = -112 -> rats[5] -> [ 4, 3, -1, 2 ] (CM)
+  disc = -3 -> rats[7] -> [ 10, 0, 8, 3 ] (CM)
+  disc = -12 -> rats[4] -> [ 2, 2, 0, 1 ] (CM)
+  disc = -7 -> rats[3] -> [ 2, 1, 1, 0 ] (CM)
+  disc = -27 -> rats[2] -> [ 2, 0, 1, 0 ] (CM)
+  disc = -28 -> rats[6] -> [ 6, 5, 5, 4 ] (CM)
+OK    N = 259  7 points: the cusp, 6 proved CM points (discs [ -112, -28, -27, 
+-12, -7, -3 ]), 0 exceptional  (3.0 s)
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -88
+found CM point at discriminant -187
+  disc = -88 -> rats[3] -> [ 1, 0, 0, 1 ] (CM)
+  disc = -187 -> rats[5] -> [ 2, 2, 1, 1 ] (CM)
+  disc = -7 -> rats[1] -> [ 0, 1, 0, 1 ] (CM)
+  disc = -28 -> rats[4] -> [ 2, -3, 2, -1 ] (CM)
+OK    N = 319  5 points: the cusp, 4 proved CM points (discs [ -187, -88, -28, 
+-7 ]), 0 exceptional  (1.6 s)
+found CM point at discriminant -19
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -235
+  disc = -60 -> rats[7] -> [ 2, 2, 1, 1 ] (CM)
+  disc = -4 -> rats[6] -> [ 2, -3, -2, 3 ] (CM)
+  disc = -19 -> rats[3] -> [ 0, 1, 0, 0 ] (CM)
+  disc = -15 -> rats[1] -> [ 0, 0, 1, -1 ] (CM)
+  disc = -16 -> rats[4] -> [ 0, 1, 0, 1 ] (CM)
+  disc = -235 -> rats[2] -> [ 0, 1, 0, -2 ] (CM)
+OK    N = 305  7 points: the cusp, 6 proved CM points (discs [ -235, -60, -19, 
+-16, -15, -4 ]), 0 exceptional  (2.7 s)
+found CM point at discriminant -8
+found CM point at discriminant -11
+found CM point at discriminant -267
+found CM point at discriminant -123
+  disc = -267 -> rats[5] -> [ 7, -19, 3, -14 ] (CM)
+  disc = -123 -> rats[2] -> [ 0, 1, 0, 1 ] (CM)
+  disc = -11 -> rats[1] -> [ 0, 0, 0, 1 ] (CM)
+  disc = -8 -> rats[4] -> [ 1, 1, 1, 0 ] (CM)
+OK    N = 267  5 points: the cusp, 4 proved CM points (discs [ -267, -123, -11, 
+-8 ]), 0 exceptional  (1.5 s)
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -147
+found CM point at discriminant -75
+found CM point at discriminant -35
+found CM point at discriminant -168
+found CM point at discriminant -195
+found CM point at discriminant -3003
+  disc = -3 -> rats[11] -> [ 91, 46, 10, 39 ] (CM)
+  disc = -35 -> rats[4] -> [ 1, -1, 2, -1 ] (CM)
+  disc = -3003 -> rats[10] -> [ 45, -31, 13, -10 ] (CM)
+  disc = -12 -> rats[8] -> [ 1, 2, 2, 1 ] (CM)
+  disc = -75 -> rats[6] -> [ 1, 1, 0, -1 ] (CM)
+  disc = -195 -> rats[9] -> [ 4, 1, 0, 2 ] (CM)
+  disc = -48 -> rats[3] -> [ 1, -2, 0, -1 ] (CM)
+  disc = -27 -> rats[7] -> [ 1, 1, 1, 0 ] (CM)
+  disc = -168 -> rats[1] -> [ 0, 1, -1, -2 ] (CM)
+  disc = -147 -> rats[2] -> [ 0, 1, -1, 1 ] (CM)
+OK    N = 273  11 points: the cusp, 10 proved CM points; 1 at 10000 terms (discs
+[ -3003, -195, -168, -147, -75, -48, -35, -27, -12, -3 ]), 0 exceptional  (64.4 
+s)
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -20
+found CM point at discriminant -112
+found CM point at discriminant -40
+found CM point at discriminant -84
+found CM point at discriminant -168
+  disc = -112 -> rats[7] -> [ 2, 1, 4, 1 ] (CM)
+  disc = -7 -> rats[1] -> [ 0, 1, 0, -1 ] (CM)
+  disc = -40 -> rats[5] -> [ 1, 0, 1, 0 ] (CM)
+  disc = -20 -> rats[6] -> [ 1, 1, 0, 1 ] (CM)
+  disc = -84 -> rats[3] -> [ 1, 0, -1, 2 ] (CM)
+  disc = -168 -> rats[2] -> [ 1, -3, 2, -3 ] (CM)
+  disc = -28 -> rats[8] -> [ 4, 1, 0, 3 ] (CM)
+OK    N = 322  8 points: the cusp, 7 proved CM points (discs [ -168, -112, -84, 
+-40, -28, -20, -7 ]), 0 exceptional  (6.1 s)
+found CM point at discriminant -19
+found CM point at discriminant -43
+found CM point at discriminant -11
+  disc = -11 -> rats[4] -> [ 1, 1, 0, 1 ] (CM)
+  disc = -43 -> rats[1] -> [ 0, 0, 0, 1 ] (CM)
+  disc = -19 -> rats[3] -> [ 1, 0, 1, 0 ] (CM)
+OK    N = 311  5 points: the cusp, 3 proved CM points (discs [ -43, -19, -11 ]),
+1 exceptional [
+[ 8, 4, 2, 1 ]
+]  (0.9 s)
+found CM point at discriminant -8
+found CM point at discriminant -51
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+  disc = -60 -> rats[3] -> [ 0, 1, 1, -1 ] (CM)
+  disc = -24 -> rats[1] -> [ 0, 0, 1, 0 ] (CM)
+  disc = -8 -> rats[6] -> [ 1, 1, 1, 0 ] (CM)
+  disc = -51 -> rats[2] -> [ 0, 0, 1, 1 ] (CM)
+  disc = -15 -> rats[4] -> [ 0, 1, 1, 1 ] (CM)
+OK    N = 321  6 points: the cusp, 5 proved CM points (discs [ -60, -51, -24, 
+-15, -8 ]), 0 exceptional  (2.5 s)
+found CM point at discriminant -52
+found CM point at discriminant -148
+found CM point at discriminant -20
+found CM point at discriminant -40
+  disc = -148 -> rats[3] -> [ 1, -1, -1, 1 ] (CM)
+  disc = -40 -> rats[5] -> [ 1, 1, 1, 1 ] (CM)
+  disc = -20 -> rats[1] -> [ 0, 0, 1, 0 ] (CM)
+  disc = -52 -> rats[2] -> [ 0, 1, 0, 1 ] (CM)
+OK    N = 334  5 points: the cusp, 4 proved CM points (discs [ -148, -52, -40, 
+-20 ]), 0 exceptional  (1.5 s)
+found CM point at discriminant -11
+found CM point at discriminant -235
+found CM point at discriminant -115
+found CM point at discriminant -35
+  disc = -35 -> rats[5] -> [ 1, 1, 0, 1 ] (CM)
+  disc = -11 -> rats[2] -> [ 0, 0, 1, 0 ] (CM)
+  disc = -115 -> rats[1] -> [ 0, 0, 0, 1 ] (CM)
+  disc = -235 -> rats[3] -> [ 1, 0, -1, -1 ] (CM)
+OK    N = 355  5 points: the cusp, 4 proved CM points (discs [ -235, -115, -35, 
+-11 ]), 0 exceptional  (1.6 s)
+found CM point at discriminant -11
+found CM point at discriminant -51
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -435
+found CM point at discriminant -240
+found CM point at discriminant -120
+found CM point at discriminant -195
+  disc = -60 -> rats[5] -> [ 0, 3, -1, -1 ] (CM)
+  disc = -120 -> rats[2] -> [ 0, 1, -1, 0 ] (CM)
+  disc = -11 -> rats[8] -> [ 1, 1, 0, 0 ] (CM)
+  disc = -240 -> rats[4] -> [ 0, 3, -3, 5 ] (CM)
+  disc = -195 -> rats[6] -> [ 1, -1, 0, -1 ] (CM)
+  disc = -51 -> rats[1] -> [ 0, 0, 0, 1 ] (CM)
+  disc = -15 -> rats[3] -> [ 0, 1, 1, 1 ] (CM)
+  disc = -435 -> rats[9] -> [ 3, -3, 0, 2 ] (CM)
+OK    N = 345  9 points: the cusp, 8 proved CM points (discs [ -435, -240, -195,
+-120, -60, -51, -15, -11 ]), 0 exceptional  (6.1 s)
+found CM point at discriminant -11
+found CM point at discriminant -235
+found CM point at discriminant -115
+  disc = -11 -> rats[1] -> [ 0, 1, 1, 0 ] (CM)
+  disc = -115 -> rats[3] -> [ 1, 1, 0, 2 ] (CM)
+  disc = -235 -> rats[4] -> [ 2, -3, 0, -1 ] (CM)
+OK    N = 335  4 points: the cusp, 3 proved CM points (discs [ -235, -115, -11 
+]), 0 exceptional  (1.2 s)
+found CM point at discriminant -43
+found CM point at discriminant -11
+found CM point at discriminant -88
+found CM point at discriminant -99
+found CM point at discriminant -403
+  disc = -88 -> rats[3] -> [ 0, 2, 1, 2 ] (CM)
+  disc = -99 -> rats[1] -> [ 0, 1, 1, 1 ] (CM)
+  disc = -11 -> rats[2] -> [ 0, 2, -1, -1 ] (CM)
+  disc = -43 -> rats[5] -> [ 1, 1, -1, 0 ] (CM)
+  disc = -403 -> rats[6] -> [ 2, 2, 1, 0 ] (CM)
+OK    N = 341  6 points: the cusp, 5 proved CM points (discs [ -403, -99, -88, 
+-43, -11 ]), 0 exceptional  (1.9 s)
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -20
+found CM point at discriminant -36
+found CM point at discriminant -408
+found CM point at discriminant -228
+found CM point at discriminant -168
+  disc = -60 -> rats[5] -> [ 1, -2, 1, -1 ] (CM)
+  disc = -408 -> rats[8] -> [ 2, -1, 1, 0 ] (CM)
+  disc = -36 -> rats[2] -> [ 0, 0, 1, 0 ] (CM)
+  disc = -12 -> rats[9] -> [ 2, 1, 2, 1 ] (CM)
+  disc = -20 -> rats[4] -> [ 0, 1, 1, 0 ] (CM)
+  disc = -15 -> rats[6] -> [ 1, 0, -1, 1 ] (CM)
+  disc = -228 -> rats[1] -> [ 0, 0, 0, 1 ] (CM)
+  disc = -48 -> rats[3] -> [ 0, 1, 0, 1 ] (CM)
+  disc = -168 -> rats[10] -> [ 2, 2, 2, 1 ] (CM)
+OK    N = 366  10 points: the cusp, 9 proved CM points (discs [ -408, -228, 
+-168, -60, -48, -36, -20, -15, -12 ]), 0 exceptional  (8.2 s)
+found CM point at discriminant -8
+found CM point at discriminant -24
+found CM point at discriminant -72
+found CM point at discriminant -408
+found CM point at discriminant -168
+found CM point at discriminant -372
+found CM point at discriminant -708
+found CM point at discriminant -120
+found CM point at discriminant -132
+  disc = -132 -> rats[3] -> [ 1, -1, 1, -1 ] (CM)
+  disc = -72 -> rats[7] -> [ 1, 1, 0, -1 ] (CM)
+  disc = -708 -> rats[10] -> [ 91, -74, 40, -39 ] (CM)
+  disc = -120 -> rats[8] -> [ 1, 1, 0, 1 ] (CM)
+  disc = -408 -> rats[4] -> [ 1, -1, 1, 2 ] (CM)
+  disc = -168 -> rats[2] -> [ 1, -1, -2, -1 ] (CM)
+  disc = -8 -> rats[1] -> [ 1, -2, 0, -1 ] (CM)
+  disc = -24 -> rats[9] -> [ 1, 1, 1, 0 ] (CM)
+  disc = -372 -> rats[6] -> [ 1, 0, 0, 1 ] (CM)
+OK    N = 354  10 points: the cusp, 9 proved CM points (discs [ -708, -408, 
+-372, -168, -132, -120, -72, -24, -8 ]), 0 exceptional  (5.4 s)
+found CM point at discriminant -8
+found CM point at discriminant -52
+found CM point at discriminant -72
+found CM point at discriminant -340
+found CM point at discriminant -1012
+found CM point at discriminant -132
+  disc = -1012 -> rats[7] -> [ 35, 19, 15, 7 ] (CM)
+  disc = -132 -> rats[5] -> [ 1, 1, 1, 1 ] (CM)
+  disc = -8 -> rats[1] -> [ 0, 1, -2, 0 ] (CM)
+  disc = -340 -> rats[6] -> [ 8, 4, 5, 2 ] (CM)
+  disc = -72 -> rats[2] -> [ 0, 2, -1, 0 ] (CM)
+  disc = -52 -> rats[4] -> [ 1, 0, 1, 0 ] (CM)
+OK    N = 374  7 points: the cusp, 6 proved CM points (discs [ -1012, -340, 
+-132, -72, -52, -8 ]), 0 exceptional  (4.1 s)
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -235
+found CM point at discriminant -35
+  disc = -60 -> rats[5] -> [ 2, 2, 1, 2 ] (CM)
+  disc = -35 -> rats[4] -> [ 1, 1, 1, 1 ] (CM)
+  disc = -15 -> rats[1] -> [ 0, 0, 1, 0 ] (CM)
+  disc = -235 -> rats[2] -> [ 1, -2, 1, -1 ] (CM)
+OK    N = 395  5 points: the cusp, 4 proved CM points (discs [ -235, -60, -35, 
+-15 ]), 0 exceptional  (1.7 s)
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -36
+found CM point at discriminant -40
+found CM point at discriminant -340
+found CM point at discriminant -280
+found CM point at discriminant -120
+  disc = -4 -> rats[9] -> [ 8, 10, 3, -15 ] (CM)
+  disc = -36 -> rats[8] -> [ 1, 2, 0, 3 ] (CM)
+  disc = -120 -> rats[1] -> [ 0, 0, 0, 1 ] (CM)
+  disc = -100 -> rats[7] -> [ 1, 0, 1, 0 ] (CM)
+  disc = -340 -> rats[4] -> [ 1, -2, 0, -1 ] (CM)
+  disc = -40 -> rats[3] -> [ 0, 1, -1, 2 ] (CM)
+  disc = -280 -> rats[5] -> [ 1, -1, 1, -1 ] (CM)
+  disc = -16 -> rats[2] -> [ 0, 0, 1, -1 ] (CM)
+OK    N = 370  10 points: the cusp, 8 proved CM points; 1 at 10000 terms (discs 
+[ -340, -280, -120, -100, -40, -36, -16, -4 ]), 1 exceptional [
+[ 25, 10, 3, 2 ]
+]  (70.4 s)
+found CM point at discriminant -483
+found CM point at discriminant -168
+  disc = -483 -> rats[3] -> [ 5, 0, 3, 2 ] (CM)
+  disc = -168 -> rats[2] -> [ 2, 1, 2, 1 ] (CM)
+OK    N = 483  3 points: the cusp, 2 proved CM points (discs [ -483, -168 ]), 0 
+exceptional  (0.8 s)
+found CM point at discriminant -408
+found CM point at discriminant -84
+found CM point at discriminant -168
+found CM point at discriminant -372
+found CM point at discriminant -708
+found CM point at discriminant -312
+found CM point at discriminant -132
+  disc = -708 -> rats[8] -> [ 6, -4, 4, -3 ] (CM)
+  disc = -408 -> rats[7] -> [ 3, 3, 2, 1 ] (CM)
+  disc = -132 -> rats[2] -> [ 0, 1, -1, 0 ] (CM)
+  disc = -372 -> rats[3] -> [ 1, -1, 0, 3 ] (CM)
+  disc = -312 -> rats[6] -> [ 3, 1, -1, 3 ] (CM)
+  disc = -84 -> rats[5] -> [ 1, 1, 0, 1 ] (CM)
+  disc = -168 -> rats[1] -> [ 0, 0, 0, 1 ] (CM)
+OK    N = 426  8 points: the cusp, 7 proved CM points (discs [ -708, -408, -372,
+-312, -168, -132, -84 ]), 0 exceptional  (2.3 s)
+found CM point at discriminant -12
+found CM point at discriminant -52
+found CM point at discriminant -24
+found CM point at discriminant -84
+found CM point at discriminant -168
+  disc = -24 -> rats[2] -> [ 0, 0, 1, -1 ] (CM)
+  disc = -12 -> rats[1] -> [ 0, 0, 0, 1 ] (CM)
+  disc = -52 -> rats[6] -> [ 1, 1, 1, -1 ] (CM)
+  disc = -84 -> rats[4] -> [ 0, 1, 1, 0 ] (CM)
+  disc = -168 -> rats[3] -> [ 0, 0, 1, 0 ] (CM)
+OK    N = 434  6 points: the cusp, 5 proved CM points (discs [ -168, -84, -52, 
+-24, -12 ]), 0 exceptional  (4.9 s)
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -147
+found CM point at discriminant -75
+found CM point at discriminant -483
+found CM point at discriminant -1995
+  disc = -147 -> rats[2] -> [ 0, 2, 1, 2 ] (CM)
+  disc = -27 -> rats[1] -> [ 0, 1, 1, 1 ] (CM)
+  disc = -12 -> rats[5] -> [ 1, 2, -1, 2 ] (CM)
+  disc = -483 -> rats[6] -> [ 2, -2, -1, 0 ] (CM)
+  disc = -75 -> rats[7] -> [ 2, 3, 2, 2 ] (CM)
+  disc = -1995 -> rats[8] -> [ 3, 1, 2, 1 ] (CM)
+  disc = -48 -> rats[3] -> [ 1, 0, -1, 0 ] (CM)
+  disc = -3 -> rats[10] -> [ 21, 334, -29, 166 ] (CM)
+OK    N = 399  10 points: the cusp, 8 proved CM points (discs [ -1995, -483, 
+-147, -75, -48, -27, -12, -3 ]), 1 exceptional [
+[ 10, -3, 2, 0 ]
+]  (12.3 s)
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -168
+found CM point at discriminant -420
+found CM point at discriminant -1092
+found CM point at discriminant -5460
+  disc = -5460 -> rats[7] -> [ 6, -5, 2, -4 ] (CM)
+  disc = -1092 -> rats[4] -> [ 2, -3, 1, -4 ] (CM)
+  disc = -420 -> rats[6] -> [ 2, 3, 3, 1 ] (CM)
+  disc = -12 -> rats[3] -> [ 1, 0, 2, 1 ] (CM)
+  disc = -48 -> rats[1] -> [ 1, 0, 0, -1 ] (CM)
+  disc = -168 -> rats[5] -> [ 2, 1, 1, 0 ] (CM)
+OK    N = 546  7 points: the cusp, 6 proved CM points (discs [ -5460, -1092, 
+-420, -168, -48, -12 ]), 0 exceptional  (9.9 s)
+found CM point at discriminant -19
+found CM point at discriminant -35
+found CM point at discriminant -40
+found CM point at discriminant -315
+found CM point at discriminant -1155
+  disc = -35 -> rats[1] -> [ 0, 0, 0, 1 ] (CM)
+  disc = -1155 -> rats[5] -> [ 3, -4, 1, -3 ] (CM)
+  disc = -40 -> rats[4] -> [ 1, 1, 2, 0 ] (CM)
+  disc = -19 -> rats[3] -> [ 1, 1, 0, 1 ] (CM)
+  disc = -315 -> rats[6] -> [ 9, 9, 3, 5 ] (CM)
+OK    N = 385  6 points: the cusp, 5 proved CM points (discs [ -1155, -315, -40,
+-35, -19 ]), 0 exceptional  (3.5 s)
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -84
+found CM point at discriminant -240
+found CM point at discriminant -420
+found CM point at discriminant -1380
+found CM point at discriminant -660
+  disc = -1380 -> rats[8] -> [ 3, 2, 1, 1 ] (CM)
+  disc = -60 -> rats[7] -> [ 3, -1, -2, -2 ] (CM)
+  disc = -420 -> rats[2] -> [ 1, -1, 2, -3 ] (CM)
+  disc = -240 -> rats[3] -> [ 1, -1, 2, 0 ] (CM)
+  disc = -660 -> rats[1] -> [ 1, -1, -1, 3 ] (CM)
+  disc = -15 -> rats[6] -> [ 1, 1, 2, -2 ] (CM)
+  disc = -84 -> rats[5] -> [ 1, 1, 1, -1 ] (CM)
+OK    N = 570  8 points: the cusp, 7 proved CM points (discs [ -1380, -660, 
+-420, -240, -84, -60, -15 ]), 0 exceptional  (12.2 s)
+Loading "data/genus5_models.m"
+
+===== genus 5 (data/certificates/pointsearch_g5_B1e6.jsonl) =====
+found CM point at discriminant -19
+found CM point at discriminant -3
+found CM point at discriminant -4
+found CM point at discriminant -27
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -16
+found CM point at discriminant -67
+  disc = -3 -> rats[9] -> [ 20, 13, 8, 5, 2 ] (CM)
+  disc = -4 -> rats[3] -> [ 1, 0, 1, -1, 0 ] (CM)
+  disc = -67 -> rats[5] -> [ 2, 2, 1, 0, 1 ] (CM)
+  disc = -11 -> rats[8] -> [ 5, 3, 2, 1, 1 ] (CM)
+  disc = -12 -> rats[1] -> [ 0, 1, 0, 1, 0 ] (CM)
+  disc = -19 -> rats[4] -> [ 1, 0, 1, 0, 0 ] (CM)
+  disc = -16 -> rats[6] -> [ 3, 2, 1, 1, 0 ] (CM)
+  disc = -27 -> rats[7] -> [ 4, 2, 1, 1, 1 ] (CM)
+OK    N = 157  9 points: the cusp, 8 proved CM points (discs [ -67, -27, -19, 
+-16, -12, -11, -4, -3 ]), 0 exceptional  (1.9 s)
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -16
+found CM point at discriminant -88
+found CM point at discriminant -100
+found CM point at discriminant -20
+found CM point at discriminant -36
+  disc = -88 -> rats[9] -> [ 6, 4, 3, 2, 1 ] (CM)
+  disc = -12 -> rats[4] -> [ 1, 0, 1, 0, 0 ] (CM)
+  disc = -28 -> rats[2] -> [ 1, 0, 0, -1, 1 ] (CM)
+  disc = -16 -> rats[7] -> [ 2, 1, 1, 1, 0 ] (CM)
+  disc = -4 -> rats[10] -> [ 12, 5, 9, 5, 6 ] (CM)
+  disc = -20 -> rats[6] -> [ 2, 0, 1, 0, 1 ] (CM)
+  disc = -36 -> rats[1] -> [ 0, 1, 0, 1, 0 ] (CM)
+  disc = -7 -> rats[8] -> [ 3, 2, 2, 1, 1 ] (CM)
+  disc = -100 -> rats[5] -> [ 2, 0, -1, 0, 1 ] (CM)
+OK    N = 218  10 points: the cusp, 9 proved CM points (discs [ -100, -88, -36, 
+-28, -20, -16, -12, -7, -4 ]), 0 exceptional  (4.2 s)
+found CM point at discriminant -3
+found CM point at discriminant -4
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -16
+found CM point at discriminant -67
+  disc = -3 -> rats[8] -> [ 6, 5, 0, 1, 2 ] (CM)
+  disc = -4 -> rats[9] -> [ 7, 5, 4, 2, 1 ] (CM)
+  disc = -67 -> rats[4] -> [ 2, 2, 1, 0, 1 ] (CM)
+  disc = -11 -> rats[3] -> [ 1, 1, 0, 1, 0 ] (CM)
+  disc = -43 -> rats[5] -> [ 4, 2, 1, 1, 1 ] (CM)
+  disc = -12 -> rats[1] -> [ 0, 1, 0, 1, 0 ] (CM)
+  disc = -16 -> rats[6] -> [ 5, 3, 2, 2, 1 ] (CM)
+  disc = -27 -> rats[7] -> [ 6, 4, 3, 2, 1 ] (CM)
+OK    N = 181  9 points: the cusp, 8 proved CM points (discs [ -67, -43, -27, 
+-16, -12, -11, -4, -3 ]), 0 exceptional  (2.1 s)
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -28
+found CM point at discriminant -16
+found CM point at discriminant -88
+found CM point at discriminant -52
+found CM point at discriminant -100
+found CM point at discriminant -72
+found CM point at discriminant -36
+  disc = -72 -> rats[3] -> [ 1, 0, 2, -2, 1 ] (CM)
+  disc = -88 -> rats[7] -> [ 3, 1, 1, 1, 1 ] (CM)
+  disc = -28 -> rats[1] -> [ 1, -1, 1, -1, 0 ] (CM)
+  disc = -16 -> rats[8] -> [ 3, 2, 2, 1, 1 ] (CM)
+  disc = -4 -> rats[11] -> [ 9, 4, 4, 1, -1 ] (CM)
+  disc = -36 -> rats[9] -> [ 3, 2, 2, 2, 1 ] (CM)
+  disc = -52 -> rats[6] -> [ 3, 0, 2, 0, 1 ] (CM)
+  disc = -7 -> rats[5] -> [ 1, 1, 1, 1, 0 ] (CM)
+  disc = -8 -> rats[10] -> [ 4, 3, 2, 1, 1 ] (CM)
+  disc = -100 -> rats[4] -> [ 1, 1, 1, -1, 1 ] (CM)
+OK    N = 226  11 points: the cusp, 10 proved CM points (discs [ -100, -88, -72,
+-52, -36, -28, -16, -8, -7, -4 ]), 0 exceptional  (4.7 s)
+found CM point at discriminant -19
+found CM point at discriminant -11
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -235
+found CM point at discriminant -35
+found CM point at discriminant -40
+  disc = -60 -> rats[2] -> [ 1, -3, 0, 0, 1 ] (CM)
+  disc = -35 -> rats[6] -> [ 4, 3, 2, 2, 1 ] (CM)
+  disc = -11 -> rats[4] -> [ 1, 2, 1, 1, 0 ] (CM)
+  disc = -40 -> rats[7] -> [ 6, 4, 4, 2, 1 ] (CM)
+  disc = -19 -> rats[1] -> [ 0, 1, 0, 1, 0 ] (CM)
+  disc = -15 -> rats[5] -> [ 3, 1, 2, 0, 1 ] (CM)
+  disc = -235 -> rats[8] -> [ 10, 0, 6, 0, 1 ] (CM)
+OK    N = 235  8 points: the cusp, 7 proved CM points (discs [ -235, -60, -40, 
+-35, -19, -15, -11 ]), 0 exceptional  (2.4 s)
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -267
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -147
+found CM point at discriminant -24
+found CM point at discriminant -75
+  disc = -267 -> rats[1] -> [ 1, -3, -3, 1, -2 ] (CM)
+  disc = -147 -> rats[5] -> [ 1, 1, 2, 0, 1 ] (CM)
+  disc = -27 -> rats[4] -> [ 1, 1, 1, 1, 0 ] (CM)
+  disc = -12 -> rats[7] -> [ 3, 0, 2, 0, 1 ] (CM)
+  disc = -60 -> rats[9] -> [ 4, 2, 4, 1, 2 ] (CM)
+  disc = -75 -> rats[3] -> [ 1, 0, 0, 1, 1 ] (CM)
+  disc = -15 -> rats[6] -> [ 2, 2, 2, 1, 0 ] (CM)
+  disc = -48 -> rats[10] -> [ 5, 4, 2, 2, 1 ] (CM)
+  disc = -3 -> rats[11] -> [ 103, 40, 10, 28, 33 ] (CM)
+  disc = -24 -> rats[8] -> [ 3, 1, 1, 1, 1 ] (CM)
+OK    N = 237  11 points: the cusp, 10 proved CM points; 1 at 10000 terms (discs
+[ -267, -147, -75, -60, -48, -27, -24, -15, -12, -3 ]), 0 exceptional  (33.8 s)
+found CM point at discriminant -8
+found CM point at discriminant -163
+found CM point at discriminant -67
+  disc = -67 -> rats[4] -> [ 6, 4, 3, 3, 1 ] (CM)
+  disc = -163 -> rats[3] -> [ 6, -2, 3, 0, 1 ] (CM)
+  disc = -8 -> rats[2] -> [ 4, 2, 2, 2, 1 ] (CM)
+OK    N = 227  4 points: the cusp, 3 proved CM points (discs [ -163, -67, -8 ]),
+0 exceptional  (0.7 s)
+found CM point at discriminant -19
+found CM point at discriminant -7
+found CM point at discriminant -163
+found CM point at discriminant -28
+found CM point at discriminant -67
+  disc = -67 -> rats[4] -> [ 2, 3, 1, 2, 1 ] (CM)
+  disc = -7 -> rats[3] -> [ 2, 2, 1, 1, 1 ] (CM)
+  disc = -163 -> rats[5] -> [ 2, 8, 1, 5, 2 ] (CM)
+  disc = -19 -> rats[2] -> [ 1, 0, 1, 0, 0 ] (CM)
+  disc = -28 -> rats[6] -> [ 4, 4, 3, 1, 1 ] (CM)
+OK    N = 263  6 points: the cusp, 5 proved CM points (discs [ -163, -67, -28, 
+-19, -7 ]), 0 exceptional  (1.1 s)
+found CM point at discriminant -19
+found CM point at discriminant -7
+found CM point at discriminant -43
+found CM point at discriminant -11
+found CM point at discriminant -28
+found CM point at discriminant -88
+found CM point at discriminant -99
+  disc = -88 -> rats[8] -> [ 8, 6, 5, 3, 2 ] (CM)
+  disc = -99 -> rats[6] -> [ 2, 5, -1, -1, 2 ] (CM)
+  disc = -11 -> rats[5] -> [ 1, 1, 1, 1, 1 ] (CM)
+  disc = -43 -> rats[3] -> [ 1, 1, 0, 0, 1 ] (CM)
+  disc = -7 -> rats[4] -> [ 1, 1, 0, 1, 1 ] (CM)
+  disc = -19 -> rats[2] -> [ 1, 1, 0, 0, 0 ] (CM)
+  disc = -28 -> rats[7] -> [ 3, 1, 2, 1, 1 ] (CM)
+OK    N = 253  8 points: the cusp, 7 proved CM points (discs [ -99, -88, -43, 
+-28, -19, -11, -7 ]), 0 exceptional  (3.1 s)
+found CM point at discriminant -8
+found CM point at discriminant -12
+found CM point at discriminant -88
+found CM point at discriminant -232
+found CM point at discriminant -72
+found CM point at discriminant -40
+  disc = -232 -> rats[6] -> [ 2, -8, 1, -3, -2 ] (CM)
+  disc = -88 -> rats[7] -> [ 2, 2, 1, 1, 0 ] (CM)
+  disc = -12 -> rats[2] -> [ 0, 0, 1, 0, 0 ] (CM)
+  disc = -8 -> rats[1] -> [ 0, 0, 0, 1, 1 ] (CM)
+  disc = -40 -> rats[3] -> [ 0, 0, 1, 1, 0 ] (CM)
+  disc = -72 -> rats[4] -> [ 0, 3, 0, 1, 1 ] (CM)
+OK    N = 278  7 points: the cusp, 6 proved CM points (discs [ -232, -88, -72, 
+-40, -12, -8 ]), 0 exceptional  (2.7 s)
+found CM point at discriminant -19
+found CM point at discriminant -8
+found CM point at discriminant -67
+found CM point at discriminant -51
+  disc = -67 -> rats[5] -> [ 4, 2, 2, 1, 1 ] (CM)
+  disc = -8 -> rats[4] -> [ 1, 1, 1, 1, 0 ] (CM)
+  disc = -19 -> rats[1] -> [ 0, 0, 1, 1, 0 ] (CM)
+  disc = -51 -> rats[2] -> [ 0, 1, 0, 0, 0 ] (CM)
+OK    N = 323  5 points: the cusp, 4 proved CM points (discs [ -67, -51, -19, -8
+]), 0 exceptional  (2.5 s)
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -52
+found CM point at discriminant -24
+  disc = -24 -> rats[3] -> [ 1, 1, 1, 1, 0 ] (CM)
+  disc = -12 -> rats[1] -> [ 0, 1, 1, 1, 0 ] (CM)
+  disc = -7 -> rats[6] -> [ 2, 1, 1, 1, 1 ] (CM)
+  disc = -52 -> rats[5] -> [ 2, 1, 1, 0, 1 ] (CM)
+  disc = -28 -> rats[4] -> [ 2, -1, 1, -1, 1 ] (CM)
+OK    N = 302  6 points: the cusp, 5 proved CM points (discs [ -52, -28, -24, 
+-12, -7 ]), 0 exceptional  (3.1 s)
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -91
+found CM point at discriminant -112
+  disc = -112 -> rats[1] -> [ 0, 0, 1, -1, 0 ] (CM)
+  disc = -91 -> rats[5] -> [ 2, 0, 2, -1, 1 ] (CM)
+  disc = -7 -> rats[2] -> [ 0, 2, 1, -1, 2 ] (CM)
+  disc = -28 -> rats[3] -> [ 0, 2, 3, 5, 2 ] (CM)
+OK    N = 371  5 points: the cusp, 4 proved CM points (discs [ -112, -91, -28, 
+-7 ]), 0 exceptional  (2.6 s)
+found CM point at discriminant -8
+found CM point at discriminant -11
+found CM point at discriminant -51
+found CM point at discriminant -267
+found CM point at discriminant -15
+found CM point at discriminant -60
+  disc = -267 -> rats[7] -> [ 6, 5, 3, 3, 1 ] (CM)
+  disc = -60 -> rats[6] -> [ 2, 2, 1, 2, 0 ] (CM)
+  disc = -11 -> rats[3] -> [ 0, 1, 1, -1, 1 ] (CM)
+  disc = -8 -> rats[5] -> [ 1, 2, 1, 1, 1 ] (CM)
+  disc = -51 -> rats[2] -> [ 0, 1, 0, 1, 0 ] (CM)
+  disc = -15 -> rats[1] -> [ 0, 0, 1, 0, 0 ] (CM)
+OK    N = 339  7 points: the cusp, 6 proved CM points (discs [ -267, -60, -51, 
+-15, -11, -8 ]), 0 exceptional  (3.7 s)
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -88
+found CM point at discriminant -232
+found CM point at discriminant -148
+  disc = -148 -> rats[1] -> [ 0, 1, 0, -1, 1 ] (CM)
+  disc = -232 -> rats[6] -> [ 8, 5, 4, 3, 3 ] (CM)
+  disc = -88 -> rats[2] -> [ 1, -1, 1, -1, 0 ] (CM)
+  disc = -7 -> rats[4] -> [ 2, 0, 1, 0, 1 ] (CM)
+  disc = -28 -> rats[5] -> [ 2, 2, 1, 2, 1 ] (CM)
+OK    N = 382  6 points: the cusp, 5 proved CM points (discs [ -232, -148, -88, 
+-28, -7 ]), 0 exceptional  (2.5 s)
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -91
+  disc = -91 -> rats[1] -> [ 0, 1, 1, 1, 0 ] (CM)
+  disc = -4 -> rats[4] -> [ 1, 1, 3, 2, -1 ] (CM)
+  disc = -16 -> rats[3] -> [ 1, 1, 1, 0, 1 ] (CM)
+OK    N = 377  4 points: the cusp, 3 proved CM points (discs [ -91, -16, -4 ]), 
+0 exceptional  (2.4 s)
+found CM point at discriminant -19
+found CM point at discriminant -43
+found CM point at discriminant -67
+found CM point at discriminant -51
+found CM point at discriminant -115
+  disc = -67 -> rats[3] -> [ 1, 0, 1, -1, 1 ] (CM)
+  disc = -43 -> rats[5] -> [ 2, 1, 1, 0, 0 ] (CM)
+  disc = -19 -> rats[1] -> [ 0, 0, 0, 1, 0 ] (CM)
+  disc = -51 -> rats[6] -> [ 3, 2, 3, 3, 1 ] (CM)
+  disc = -115 -> rats[4] -> [ 1, 1, 0, 0, 1 ] (CM)
+OK    N = 391  6 points: the cusp, 5 proved CM points (discs [ -115, -67, -51, 
+-43, -19 ]), 0 exceptional  (2.3 s)
+found CM point at discriminant -8
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -20
+found CM point at discriminant -72
+found CM point at discriminant -228
+found CM point at discriminant -168
+found CM point at discriminant -708
+found CM point at discriminant -312
+found CM point at discriminant -120
+  disc = -708 -> rats[11] -> [ 20, 16, 8, 7, 5 ] (CM)
+  disc = -120 -> rats[5] -> [ 0, 1, 1, 0, 1 ] (CM)
+  disc = -12 -> rats[4] -> [ 0, 1, 0, 1, 2 ] (CM)
+  disc = -8 -> rats[10] -> [ 3, 3, 2, 2, 3 ] (CM)
+  disc = -72 -> rats[3] -> [ 0, 0, 1, 1, 0 ] (CM)
+  disc = -20 -> rats[1] -> [ 0, 0, 0, 1, -1 ] (CM)
+  disc = -228 -> rats[6] -> [ 1, -1, 1, -1, 1 ] (CM)
+  disc = -312 -> rats[9] -> [ 2, 2, 1, 1, 1 ] (CM)
+  disc = -48 -> rats[8] -> [ 2, 1, 2, 1, 2 ] (CM)
+  disc = -168 -> rats[2] -> [ 0, 0, 0, 1, 1 ] (CM)
+OK    N = 402  11 points: the cusp, 10 proved CM points (discs [ -708, -312, 
+-228, -168, -120, -72, -48, -20, -12, -8 ]), 0 exceptional  (12.2 s)
+found CM point at discriminant -8
+found CM point at discriminant -51
+found CM point at discriminant -24
+  disc = -24 -> rats[2] -> [ 1, 0, 1, 1, 0 ] (CM)
+  disc = -8 -> rats[4] -> [ 2, 1, 2, 1, 1 ] (CM)
+  disc = -51 -> rats[3] -> [ 1, 1, 1, 1, 0 ] (CM)
+OK    N = 393  4 points: the cusp, 3 proved CM points (discs [ -51, -24, -8 ]), 
+0 exceptional  (2.2 s)
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -52
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -112
+found CM point at discriminant -168
+  disc = -112 -> rats[6] -> [ 2, 1, 2, 1, 0 ] (CM)
+  disc = -24 -> rats[4] -> [ 1, 1, 1, 1, 0 ] (CM)
+  disc = -7 -> rats[5] -> [ 2, 1, 0, 1, 2 ] (CM)
+  disc = -20 -> rats[3] -> [ 1, 1, 0, 0, 1 ] (CM)
+  disc = -52 -> rats[1] -> [ 0, 0, 0, 1, 0 ] (CM)
+  disc = -168 -> rats[7] -> [ 3, 1, -1, 1, 2 ] (CM)
+  disc = -28 -> rats[8] -> [ 6, -1, 4, -1, 2 ] (CM)
+OK    N = 406  8 points: the cusp, 7 proved CM points (discs [ -168, -112, -52, 
+-28, -24, -20, -7 ]), 0 exceptional  (9.4 s)
+found CM point at discriminant -7
+found CM point at discriminant -11
+found CM point at discriminant -28
+found CM point at discriminant -99
+  disc = -99 -> rats[1] -> [ 0, 1, 0, 1, -2 ] (CM)
+  disc = -11 -> rats[2] -> [ 0, 1, 0, 1, 1 ] (CM)
+  disc = -7 -> rats[4] -> [ 1, 0, 1, 0, 1 ] (CM)
+  disc = -28 -> rats[5] -> [ 1, 2, 1, 2, 1 ] (CM)
+OK    N = 407  5 points: the cusp, 4 proved CM points (discs [ -99, -28, -11, -7
+]), 0 exceptional  (3.2 s)
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -20
+found CM point at discriminant -36
+found CM point at discriminant -40
+found CM point at discriminant -180
+  disc = -180 -> rats[4] -> [ 1, 1, -1, 1, 1 ] (CM)
+  D=-4: half-length series disagrees with full-length series, not converged at 
+this eval_prec
+OK    N = 410  8 points: the cusp, 7 proved CM points; 1 at 10000 terms (discs [
+-180, -100, -40, -36, -20, -16, -4 ]), 0 exceptional  (79.4 s)
+found CM point at discriminant -91
+found CM point at discriminant -427
+  disc = -91 -> rats[1] -> [ 0, 0, 1, 0, 0 ] (CM)
+  disc = -427 -> rats[3] -> [ 4, 2, 2, 1, 0 ] (CM)
+OK    N = 413  3 points: the cusp, 2 proved CM points (discs [ -427, -91 ]), 0 
+exceptional  (0.5 s)
+found CM point at discriminant -8
+found CM point at discriminant -88
+found CM point at discriminant -52
+found CM point at discriminant -72
+found CM point at discriminant -40
+found CM point at discriminant -228
+found CM point at discriminant -132
+  disc = -88 -> rats[6] -> [ 3, 1, 0, 1, 1 ] (CM)
+  disc = -132 -> rats[5] -> [ 1, 1, 3, -1, 2 ] (CM)
+  disc = -8 -> rats[1] -> [ 0, 0, 2, 0, 1 ] (CM)
+  disc = -40 -> rats[4] -> [ 1, 1, 1, 1, 0 ] (CM)
+  disc = -72 -> rats[7] -> [ 3, 3, 1, 0, 2 ] (CM)
+  disc = -228 -> rats[8] -> [ 9, 7, 3, 1, 4 ] (CM)
+  disc = -52 -> rats[2] -> [ 1, -1, 1, 0, 0 ] (CM)
+OK    N = 418  8 points: the cusp, 7 proved CM points (discs [ -228, -132, -88, 
+-72, -52, -40, -8 ]), 0 exceptional  (7.4 s)
+found CM point at discriminant -51
+found CM point at discriminant -24
+found CM point at discriminant -35
+found CM point at discriminant -555
+found CM point at discriminant -435
+found CM point at discriminant -120
+  disc = -24 -> rats[2] -> [ 0, 2, 1, 2, 1 ] (CM)
+  disc = -35 -> rats[6] -> [ 3, 3, 3, 2, 1 ] (CM)
+  disc = -120 -> rats[3] -> [ 0, 3, 1, 4, 1 ] (CM)
+  disc = -51 -> rats[1] -> [ 0, 0, 1, 1, 1 ] (CM)
+  disc = -435 -> rats[7] -> [ 4, 0, 3, 0, 1 ] (CM)
+  disc = -555 -> rats[5] -> [ 3, -1, 1, 2, 1 ] (CM)
+OK    N = 435  7 points: the cusp, 6 proved CM points (discs [ -555, -435, -120,
+-51, -35, -24 ]), 0 exceptional  (5.5 s)
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -52
+found CM point at discriminant -100
+found CM point at discriminant -36
+  D=-4: half-length series disagrees with full-length series, not converged at 
+this eval_prec
+OK    N = 442  6 points: the cusp, 5 proved CM points; 1 at 10000 terms (discs [
+-100, -52, -36, -16, -4 ]), 0 exceptional  (73.3 s)
+found CM point at discriminant -8
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -24
+found CM point at discriminant -72
+found CM point at discriminant -36
+found CM point at discriminant -228
+  disc = -24 -> rats[1] -> [ 0, 1, -1, 1, 0 ] (CM)
+  disc = -36 -> rats[4] -> [ 1, 0, 0, 0, 1 ] (CM)
+  disc = -12 -> rats[2] -> [ 0, 1, 0, -1, 1 ] (CM)
+  disc = -8 -> rats[6] -> [ 1, 1, 2, -1, 2 ] (CM)
+  disc = -72 -> rats[8] -> [ 2, 2, 1, 1, 1 ] (CM)
+  disc = -228 -> rats[5] -> [ 1, 0, 1, 1, 1 ] (CM)
+  disc = -48 -> rats[7] -> [ 2, 1, 0, 1, 1 ] (CM)
+OK    N = 438  8 points: the cusp, 7 proved CM points (discs [ -228, -72, -48, 
+-36, -24, -12, -8 ]), 0 exceptional  (13.0 s)
+found CM point at discriminant -12
+found CM point at discriminant -88
+found CM point at discriminant -52
+found CM point at discriminant -40
+found CM point at discriminant -312
+found CM point at discriminant -532
+  disc = -532 -> rats[7] -> [ 10, 9, 3, 5, 3 ] (CM)
+  disc = -88 -> rats[3] -> [ 1, 0, 0, -1, 0 ] (CM)
+  disc = -12 -> rats[1] -> [ 0, 0, 1, 0, 0 ] (CM)
+  disc = -40 -> rats[5] -> [ 1, 2, 0, 1, 1 ] (CM)
+  disc = -52 -> rats[6] -> [ 2, 1, 1, 1, 1 ] (CM)
+  disc = -312 -> rats[2] -> [ 1, -1, 0, -1, 0 ] (CM)
+OK    N = 494  7 points: the cusp, 6 proved CM points (discs [ -532, -312, -88, 
+-52, -40, -12 ]), 0 exceptional  (6.8 s)
+found CM point at discriminant -11
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+found CM point at discriminant -75
+found CM point at discriminant -240
+found CM point at discriminant -120
+  disc = -60 -> rats[8] -> [ 5, 3, -3, 1, 4 ] (CM)
+  disc = -24 -> rats[1] -> [ 0, 0, 0, 0, 1 ] (CM)
+  disc = -120 -> rats[7] -> [ 2, 1, 2, 1, 1 ] (CM)
+  disc = -11 -> rats[5] -> [ 1, 0, 1, 1, 0 ] (CM)
+  disc = -240 -> rats[2] -> [ 1, -1, 1, -1, 2 ] (CM)
+  disc = -75 -> rats[6] -> [ 1, 1, 0, 0, 1 ] (CM)
+  disc = -15 -> rats[3] -> [ 1, -1, 1, 1, 0 ] (CM)
+OK    N = 465  8 points: the cusp, 7 proved CM points (discs [ -240, -120, -75, 
+-60, -24, -15, -11 ]), 0 exceptional  (9.8 s)
+found CM point at discriminant -67
+  disc = -67 -> rats[1] -> [ 0, 1, -1, 0, 0 ] (CM)
+OK    N = 551  2 points: the cusp, 1 proved CM points (discs [ -67 ]), 0 
+exceptional  (0.6 s)
+found CM point at discriminant -20
+found CM point at discriminant -40
+found CM point at discriminant -84
+found CM point at discriminant -168
+found CM point at discriminant -532
+  disc = -532 -> rats[6] -> [ 4, 2, 2, 1, 1 ] (CM)
+  disc = -40 -> rats[2] -> [ 0, 1, 0, 1, -1 ] (CM)
+  disc = -20 -> rats[1] -> [ 0, 1, -1, 0, -1 ] (CM)
+  disc = -84 -> rats[3] -> [ 0, 2, 0, 1, -1 ] (CM)
+  disc = -168 -> rats[5] -> [ 1, 1, -1, 1, -1 ] (CM)
+OK    N = 574  6 points: the cusp, 5 proved CM points (discs [ -532, -168, -84, 
+-40, -20 ]), 0 exceptional  (6.2 s)
+found CM point at discriminant -19
+found CM point at discriminant -115
+found CM point at discriminant -35
+found CM point at discriminant -280
+found CM point at discriminant -315
+found CM point at discriminant -595
+  disc = -35 -> rats[4] -> [ 1, 1, 0, 0, 1 ] (CM)
+  disc = -595 -> rats[6] -> [ 4, -1, 3, -2, 2 ] (CM)
+  disc = -19 -> rats[1] -> [ 0, 0, 1, 0, 1 ] (CM)
+  disc = -315 -> rats[7] -> [ 4, 4, 3, 0, 1 ] (CM)
+  disc = -280 -> rats[5] -> [ 2, -3, -1, 0, -2 ] (CM)
+  disc = -115 -> rats[2] -> [ 1, -1, -1, 0, -1 ] (CM)
+OK    N = 595  7 points: the cusp, 6 proved CM points (discs [ -595, -315, -280,
+-115, -35, -19 ]), 0 exceptional  (7.1 s)
+found CM point at discriminant -11
+found CM point at discriminant -75
+found CM point at discriminant -555
+found CM point at discriminant -435
+found CM point at discriminant -120
+found CM point at discriminant -195
+  disc = -120 -> rats[2] -> [ 0, 0, 0, 1, 0 ] (CM)
+  disc = -11 -> rats[3] -> [ 1, 0, -1, 1, 0 ] (CM)
+  disc = -75 -> rats[1] -> [ 0, 0, 0, 1, -1 ] (CM)
+  disc = -195 -> rats[6] -> [ 1, 1, 0, 0, 1 ] (CM)
+  disc = -435 -> rats[5] -> [ 1, 1, 0, -2, 1 ] (CM)
+  disc = -555 -> rats[7] -> [ 6, -8, 2, 1, -2 ] (CM)
+OK    N = 555  7 points: the cusp, 6 proved CM points (discs [ -555, -435, -195,
+-120, -75, -11 ]), 0 exceptional  (5.7 s)
+found CM point at discriminant -51
+found CM point at discriminant -75
+found CM point at discriminant -555
+found CM point at discriminant -435
+found CM point at discriminant -120
+  disc = -120 -> rats[5] -> [ 1, 0, 0, 1, 0 ] (CM)
+  disc = -75 -> rats[1] -> [ 0, 0, 1, 0, 1 ] (CM)
+  disc = -51 -> rats[2] -> [ 0, 0, 1, 1, 1 ] (CM)
+  disc = -435 -> rats[3] -> [ 0, 2, 0, 1, 1 ] (CM)
+  disc = -555 -> rats[6] -> [ 2, 2, 2, 1, 1 ] (CM)
+OK    N = 645  6 points: the cusp, 5 proved CM points (discs [ -555, -435, -120,
+-75, -51 ]), 0 exceptional  (4.9 s)
+found CM point at discriminant -51
+found CM point at discriminant -195
+found CM point at discriminant -3315
+  disc = -195 -> rats[1] -> [ 0, 1, 0, 0, 1 ] (CM)
+  disc = -51 -> rats[4] -> [ 2, 2, 2, 1, 2 ] (CM)
+  disc = -3315 -> rats[3] -> [ 2, -1, 1, -1, 1 ] (CM)
+OK    N = 663  4 points: the cusp, 3 proved CM points (discs [ -3315, -195, -51 
+]), 0 exceptional  (3.1 s)
+found CM point at discriminant -24
+found CM point at discriminant -40
+found CM point at discriminant -84
+found CM point at discriminant -1540
+found CM point at discriminant -420
+  disc = -24 -> rats[3] -> [ 1, 0, 1, 1, 0 ] (CM)
+  disc = -420 -> rats[4] -> [ 2, -2, 1, 0, -1 ] (CM)
+  disc = -1540 -> rats[6] -> [ 10, -6, 7, -5, 9 ] (CM)
+  disc = -40 -> rats[5] -> [ 2, -2, 1, 1, -1 ] (CM)
+  disc = -84 -> rats[1] -> [ 0, 0, 0, 0, 1 ] (CM)
+OK    N = 770  6 points: the cusp, 5 proved CM points (discs [ -1540, -420, -84,
+-40, -24 ]), 0 exceptional  (16.7 s)
+found CM point at discriminant -84
+found CM point at discriminant -168
+found CM point at discriminant -132
+found CM point at discriminant -1428
+found CM point at discriminant -1092
+  disc = -1092 -> rats[5] -> [ 5, 3, 1, 3, 1 ] (CM)
+  disc = -132 -> rats[4] -> [ 2, 0, 1, 0, 1 ] (CM)
+  disc = -1428 -> rats[6] -> [ 43, -22, 23, -11, 8 ] (CM)
+  disc = -84 -> rats[1] -> [ 1, -2, 1, -1, 0 ] (CM)
+  disc = -168 -> rats[2] -> [ 1, -1, -1, 1, -1 ] (CM)
+OK    N = 714  6 points: the cusp, 5 proved CM points (discs [ -1428, -1092, 
+-168, -132, -84 ]), 0 exceptional  (10.4 s)
+found CM point at discriminant -40
+found CM point at discriminant -420
+found CM point at discriminant -5460
+  disc = -5460 -> rats[4] -> [ 2, -2, 2, -2, -1 ] (CM)
+  disc = -420 -> rats[2] -> [ 1, 0, 1, -1, 1 ] (CM)
+  disc = -40 -> rats[3] -> [ 1, 2, 1, 2, 1 ] (CM)
+OK    N = 910  4 points: the cusp, 3 proved CM points (discs [ -5460, -420, -40 
+]), 0 exceptional  (7.6 s)
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -84
+found CM point at discriminant -132
+found CM point at discriminant -1428
+found CM point at discriminant -420
+  disc = -420 -> rats[2] -> [ 0, 0, 2, 1, -1 ] (CM)
+  disc = -12 -> rats[4] -> [ 1, -1, 4, 4, -3 ] (CM)
+  disc = -132 -> rats[1] -> [ 0, 0, 1, 2, -1 ] (CM)
+  disc = -1428 -> rats[7] -> [ 6, 3, 4, 2, 1 ] (CM)
+  disc = -84 -> rats[6] -> [ 1, 0, 2, 1, 0 ] (CM)
+  disc = -48 -> rats[3] -> [ 1, -1, 2, 2, -1 ] (CM)
+OK    N = 798  7 points: the cusp, 6 proved CM points (discs [ -1428, -420, 
+-132, -84, -48, -12 ]), 0 exceptional  (20.3 s)
+Loading "data/genus6_models.m"
+
+===== genus 6 (data/certificates/pointsearch_g6_B1e6.jsonl) =====
+found CM point at discriminant -3
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -27
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -67
+  disc = -3 -> rats[8] -> [ 17, 14, 7, 6, 3, 1 ] (CM)
+  disc = -67 -> rats[4] -> [ 2, 4, 1, 2, 0, 1 ] (CM)
+  disc = -12 -> rats[6] -> [ 5, 4, 3, 2, 1, 1 ] (CM)
+  disc = -7 -> rats[5] -> [ 4, 2, 2, 1, 1, 0 ] (CM)
+  disc = -8 -> rats[3] -> [ 2, 2, 1, 1, 0, 1 ] (CM)
+  disc = -27 -> rats[2] -> [ 2, 2, 1, 0, 0, 1 ] (CM)
+  disc = -28 -> rats[7] -> [ 6, 4, 2, 1, 1, 2 ] (CM)
+OK    N = 211  8 points: the cusp, 7 proved CM points (discs [ -67, -28, -27, 
+-12, -8, -7, -3 ]), 0 exceptional  (2.1 s)
+found CM point at discriminant -19
+found CM point at discriminant -3
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -12
+  disc = -3 -> rats[4] -> [ 2, 5, 0, 3, -1, -3 ] (CM)
+  disc = -43 -> rats[5] -> [ 4, 3, 1, 1, 1, 1 ] (CM)
+  disc = -12 -> rats[6] -> [ 4, 3, 2, 1, 1, 1 ] (CM)
+  disc = -19 -> rats[3] -> [ 2, 1, 1, 1, 1, 0 ] (CM)
+  disc = -27 -> rats[2] -> [ 1, 1, 0, 0, 1, 0 ] (CM)
+OK    N = 271  6 points: the cusp, 5 proved CM points (discs [ -43, -27, -19, 
+-12, -3 ]), 0 exceptional  (1.8 s)
+found CM point at discriminant -19
+found CM point at discriminant -3
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -27
+found CM point at discriminant -163
+found CM point at discriminant -11
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -67
+  disc = -3 -> rats[10] -> [ 17, 11, 8, 3, 4, 1 ] (CM)
+  disc = -67 -> rats[4] -> [ 2, 2, 1, 0, 1, 0 ] (CM)
+  disc = -11 -> rats[7] -> [ 7, 5, 3, 2, 1, 1 ] (CM)
+  disc = -12 -> rats[5] -> [ 3, 3, 2, 1, 0, 1 ] (CM)
+  disc = -7 -> rats[8] -> [ 9, 7, 4, 3, 1, 1 ] (CM)
+  disc = -163 -> rats[11] -> [ 39, -87, 22, -31, 3, -10 ] (CM)
+  disc = -8 -> rats[6] -> [ 5, 3, 2, 1, 1, 0 ] (CM)
+  disc = -19 -> rats[2] -> [ 1, 0, 1, 0, 0, 0 ] (CM)
+  disc = -27 -> rats[9] -> [ 11, 8, 5, 3, 1, 1 ] (CM)
+  disc = -28 -> rats[3] -> [ 1, 1, 2, 1, -1, 1 ] (CM)
+OK    N = 163  11 points: the cusp, 10 proved CM points (discs [ -163, -67, -28,
+-27, -19, -12, -11, -8, -7, -3 ]), 0 exceptional  (2.2 s)
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -163
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -67
+  disc = -3 -> rats[6] -> [ 14, 7, 7, 5, 5, 3 ] (CM)
+  disc = -67 -> rats[1] -> [ 0, 0, 0, 1, -1, 0 ] (CM)
+  disc = -11 -> rats[2] -> [ 0, 0, 1, 0, 0, 0 ] (CM)
+  disc = -12 -> rats[5] -> [ 4, 3, 3, 1, 1, 1 ] (CM)
+  disc = -163 -> rats[7] -> [ 28, 20, 13, 8, 4, 2 ] (CM)
+  disc = -27 -> rats[4] -> [ 4, 2, 2, 1, 1, 0 ] (CM)
+OK    N = 223  7 points: the cusp, 6 proved CM points (discs [ -163, -67, -27, 
+-12, -11, -3 ]), 0 exceptional  (1.7 s)
+found CM point at discriminant -4
+found CM point at discriminant -43
+found CM point at discriminant -11
+found CM point at discriminant -16
+found CM point at discriminant -67
+  disc = -4 -> rats[6] -> [ 7, 3, 3, 3, 1, 1 ] (CM)
+  disc = -67 -> rats[4] -> [ 3, 2, 3, 1, 1, 1 ] (CM)
+  disc = -11 -> rats[5] -> [ 5, 3, 3, 1, 2, 1 ] (CM)
+  disc = -43 -> rats[3] -> [ 3, 2, 1, 1, 1, 1 ] (CM)
+  disc = -16 -> rats[2] -> [ 3, 1, 1, 1, 1, 1 ] (CM)
+OK    N = 269  6 points: the cusp, 5 proved CM points (discs [ -67, -43, -16, 
+-11, -4 ]), 0 exceptional  (1.7 s)
+found CM point at discriminant -4
+found CM point at discriminant -11
+found CM point at discriminant -16
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -115
+found CM point at discriminant -40
+found CM point at discriminant -795
+  disc = -795 -> rats[9] -> [ 20, -26, 10, -9, 4, -5 ] (CM)
+  disc = -60 -> rats[7] -> [ 5, 3, 0, 2, 3, 0 ] (CM)
+  disc = -4 -> rats[8] -> [ 5, 4, 4, 3, 1, 1 ] (CM)
+  disc = -11 -> rats[3] -> [ 1, 0, 1, 0, 1, 0 ] (CM)
+  disc = -40 -> rats[5] -> [ 1, 3, 0, 1, 0, 1 ] (CM)
+  disc = -15 -> rats[4] -> [ 1, 1, 0, 0, -1, 0 ] (CM)
+  disc = -16 -> rats[6] -> [ 3, 2, 2, 1, 1, 1 ] (CM)
+  disc = -115 -> rats[1] -> [ 0, 1, 0, -1, 1, 0 ] (CM)
+OK    N = 265  9 points: the cusp, 8 proved CM points (discs [ -795, -115, -60, 
+-40, -16, -15, -11, -4 ]), 0 exceptional  (4.3 s)
+found CM point at discriminant -3
+found CM point at discriminant -8
+found CM point at discriminant -27
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -267
+found CM point at discriminant -147
+found CM point at discriminant -24
+found CM point at discriminant -75
+  disc = -267 -> rats[2] -> [ 1, -3, 2, 2, -2, 1 ] (CM)
+  disc = -11 -> rats[6] -> [ 1, 0, 1, 0, 0, 1 ] (CM)
+  disc = -147 -> rats[1] -> [ 1, -3, -1, -1, 1, -2 ] (CM)
+  disc = -12 -> rats[3] -> [ 1, -1, 2, -1, 0, 1 ] (CM)
+  disc = -27 -> rats[7] -> [ 1, 1, 2, 0, 0, 1 ] (CM)
+  disc = -75 -> rats[9] -> [ 3, 2, 1, 1, 1, 0 ] (CM)
+  disc = -48 -> rats[8] -> [ 1, 1, 2, 1, 0, 1 ] (CM)
+  disc = -3 -> rats[11] -> [ 157, 103, 74, 39, 24, 85 ] (CM)
+  disc = -8 -> rats[4] -> [ 1, 0, -1, 0, 1, -1 ] (CM)
+  disc = -24 -> rats[10] -> [ 4, 3, 2, 2, 1, 1 ] (CM)
+OK    N = 291  11 points: the cusp, 10 proved CM points; 1 at 10000 terms (discs
+[ -267, -147, -75, -48, -27, -24, -12, -11, -8, -3 ]), 0 exceptional  (36.5 s)
+found CM point at discriminant -19
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -43
+found CM point at discriminant -163
+found CM point at discriminant -28
+found CM point at discriminant -16
+  disc = -4 -> rats[7] -> [ 11, 5, 5, 2, 2, 1 ] (CM)
+  disc = -43 -> rats[3] -> [ 6, 3, 3, 2, 1, 1 ] (CM)
+  disc = -7 -> rats[6] -> [ 9, 5, 4, 3, 2, 1 ] (CM)
+  disc = -163 -> rats[8] -> [ 25, 14, 10, 5, 3, 1 ] (CM)
+  disc = -19 -> rats[2] -> [ 5, 2, 2, 1, 1, 1 ] (CM)
+  disc = -16 -> rats[4] -> [ 7, 3, 3, 2, 2, 1 ] (CM)
+  disc = -28 -> rats[5] -> [ 9, 3, 4, 1, 2, 1 ] (CM)
+OK    N = 197  8 points: the cusp, 7 proved CM points (discs [ -163, -43, -28, 
+-19, -16, -7, -4 ]), 0 exceptional  (1.7 s)
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -28
+found CM point at discriminant -16
+found CM point at discriminant -88
+found CM point at discriminant -100
+found CM point at discriminant -148
+found CM point at discriminant -72
+found CM point at discriminant -36
+  disc = -148 -> rats[9] -> [ 7, -1, 3, -1, 2, 1 ] (CM)
+  disc = -4 -> rats[10] -> [ 10, -3, 6, 2, 7, 2 ] (CM)
+  disc = -88 -> rats[3] -> [ 2, 1, 1, 0, 1, 0 ] (CM)
+  disc = -36 -> rats[8] -> [ 5, 3, 3, 1, 2, 1 ] (CM)
+  disc = -100 -> rats[7] -> [ 5, 1, 3, 1, 1, 1 ] (CM)
+  disc = -7 -> rats[5] -> [ 3, 2, 3, 1, 1, 0 ] (CM)
+  disc = -8 -> rats[6] -> [ 4, 1, 3, 0, 1, 1 ] (CM)
+  disc = -72 -> rats[11] -> [ 13, 7, 9, 3, 4, 1 ] (CM)
+  disc = -16 -> rats[4] -> [ 2, 1, 2, 0, 1, 0 ] (CM)
+  disc = -28 -> rats[2] -> [ 1, 0, 1, 1, 1, 0 ] (CM)
+OK    N = 274  11 points: the cusp, 10 proved CM points (discs [ -148, -100, 
+-88, -72, -36, -28, -16, -8, -7, -4 ]), 0 exceptional  (6.2 s)
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -267
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -147
+found CM point at discriminant -75
+  disc = -267 -> rats[4] -> [ 1, -2, -3, 2, -3, -1 ] (CM)
+  disc = -147 -> rats[2] -> [ 0, 0, 2, 1, -1, 1 ] (CM)
+  disc = -12 -> rats[9] -> [ 6, 4, 3, 2, 2, 1 ] (CM)
+  disc = -27 -> rats[3] -> [ 0, 1, 0, 1, 0, 0 ] (CM)
+  disc = -60 -> rats[7] -> [ 2, 2, 1, 3, 2, -1 ] (CM)
+  disc = -15 -> rats[8] -> [ 2, 2, 3, 1, 0, 1 ] (CM)
+  disc = -75 -> rats[6] -> [ 1, 1, 2, 0, 1, 1 ] (CM)
+  disc = -48 -> rats[1] -> [ 0, 0, 1, 0, 0, 1 ] (CM)
+  D=-3: half-length series disagrees with full-length series, not converged at 
+this eval_prec
+OK    N = 327  10 points: the cusp, 9 proved CM points; 1 at 10000 terms (discs 
+[ -267, -147, -75, -60, -48, -27, -15, -12, -3 ]), 0 exceptional  (30.9 s)
+found CM point at discriminant -4
+found CM point at discriminant -12
+found CM point at discriminant -16
+found CM point at discriminant -52
+found CM point at discriminant -100
+found CM point at discriminant -232
+found CM point at discriminant -148
+found CM point at discriminant -36
+found CM point at discriminant -40
+  disc = -148 -> rats[1] -> [ 1, -2, -2, 0, 1, -1 ] (CM)
+  disc = -12 -> rats[7] -> [ 3, 3, 2, 1, 1, 1 ] (CM)
+  disc = -16 -> rats[5] -> [ 2, 2, 1, 1, 1, 1 ] (CM)
+  disc = -4 -> rats[9] -> [ 8, 28, -1, 9, 3, 11 ] (CM)
+  disc = -232 -> rats[10] -> [ 12, 11, 6, 5, 2, 3 ] (CM)
+  disc = -36 -> rats[4] -> [ 1, 2, 1, 0, 0, 1 ] (CM)
+  disc = -52 -> rats[6] -> [ 3, 2, 2, 0, 1, 1 ] (CM)
+  disc = -100 -> rats[8] -> [ 6, 6, 3, 3, 1, 2 ] (CM)
+  disc = -40 -> rats[3] -> [ 1, 2, 0, 1, 0, 1 ] (CM)
+OK    N = 314  10 points: the cusp, 9 proved CM points (discs [ -232, -148, 
+-100, -52, -40, -36, -16, -12, -4 ]), 0 exceptional  (5.0 s)
+found CM point at discriminant -19
+found CM point at discriminant -7
+found CM point at discriminant -43
+found CM point at discriminant -163
+found CM point at discriminant -28
+found CM point at discriminant -67
+  disc = -67 -> rats[5] -> [ 3, 2, 2, 1, 1, 0 ] (CM)
+  disc = -43 -> rats[3] -> [ 1, 2, 0, 1, 1, 0 ] (CM)
+  disc = -7 -> rats[4] -> [ 2, 3, 1, 1, 1, 1 ] (CM)
+  disc = -163 -> rats[7] -> [ 7, -3, 4, -3, 4, -2 ] (CM)
+  disc = -19 -> rats[2] -> [ 1, 1, 0, 1, 0, 0 ] (CM)
+  disc = -28 -> rats[6] -> [ 4, 3, 1, 3, 1, 1 ] (CM)
+OK    N = 359  7 points: the cusp, 6 proved CM points (discs [ -163, -67, -43, 
+-28, -19, -7 ]), 0 exceptional  (1.8 s)
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -187
+found CM point at discriminant -123
+  disc = -123 -> rats[5] -> [ 17, 14, 12, 3, 4, 6 ] (CM)
+  disc = -187 -> rats[4] -> [ 1, 2, 1, 0, 1, 1 ] (CM)
+  disc = -43 -> rats[1] -> [ 1, 0, 0, -1, 0, 0 ] (CM)
+  disc = -8 -> rats[3] -> [ 1, 1, 1, 0, 0, 1 ] (CM)
+OK    N = 451  5 points: the cusp, 4 proved CM points (discs [ -187, -123, -43, 
+-8 ]), 0 exceptional  (2.6 s)
+found CM point at discriminant -19
+found CM point at discriminant -3
+found CM point at discriminant -7
+found CM point at discriminant -27
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -91
+found CM point at discriminant -112
+  disc = -12 -> rats[6] -> [ 2, 0, 1, 0, 1, 0 ] (CM)
+  disc = -27 -> rats[3] -> [ 1, 2, 1, 0, 0, 1 ] (CM)
+  disc = -28 -> rats[9] -> [ 9, 3, 1, 2, 4, 5 ] (CM)
+  disc = -91 -> rats[7] -> [ 3, 2, 3, 2, 2, 1 ] (CM)
+  disc = -3 -> rats[5] -> [ 2, -8, -1, -6, 3, -4 ] (CM)
+  disc = -19 -> rats[2] -> [ 1, 1, 0, 0, 0, 1 ] (CM)
+  disc = -112 -> rats[8] -> [ 3, 9, 3, 2, 2, 1 ] (CM)
+  disc = -7 -> rats[4] -> [ 1, 3, 1, 2, 0, 1 ] (CM)
+OK    N = 301  9 points: the cusp, 8 proved CM points (discs [ -112, -91, -28, 
+-27, -19, -12, -7, -3 ]), 0 exceptional  (5.8 s)
+found CM point at discriminant -12
+found CM point at discriminant -88
+found CM point at discriminant -148
+found CM point at discriminant -24
+  disc = -148 -> rats[5] -> [ 3, 2, 2, 1, 1, 0 ] (CM)
+  disc = -24 -> rats[3] -> [ 1, 1, 1, 0, 1, 0 ] (CM)
+  disc = -88 -> rats[4] -> [ 1, 1, 1, 1, 1, 1 ] (CM)
+  disc = -12 -> rats[2] -> [ 1, 0, 0, 0, 1, 0 ] (CM)
+OK    N = 398  5 points: the cusp, 4 proved CM points (discs [ -148, -88, -24, 
+-12 ]), 0 exceptional  (2.7 s)
+found CM point at discriminant -8
+found CM point at discriminant -51
+found CM point at discriminant -123
+found CM point at discriminant -627
+  disc = -123 -> rats[4] -> [ 2, 0, -1, 2, 1, 0 ] (CM)
+  disc = -627 -> rats[2] -> [ 1, -1, 0, 1, -1, 0 ] (CM)
+  disc = -8 -> rats[5] -> [ 2, 0, 2, 0, 2, 1 ] (CM)
+  disc = -51 -> rats[1] -> [ 0, 1, 1, 0, 0, 1 ] (CM)
+OK    N = 561  5 points: the cusp, 4 proved CM points (discs [ -627, -123, -51, 
+-8 ]), 0 exceptional  (6.6 s)
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -20
+found CM point at discriminant -40
+found CM point at discriminant -340
+found CM point at discriminant -280
+found CM point at discriminant -180
+found CM point at discriminant -120
+  disc = -60 -> rats[3] -> [ 1, 1, 4, 4, -1, 2 ] (CM)
+  disc = -180 -> rats[6] -> [ 2, 4, 5, 1, 3, 1 ] (CM)
+  disc = -120 -> rats[7] -> [ 3, 1, 2, 1, 1, 1 ] (CM)
+  disc = -340 -> rats[8] -> [ 3, 3, 2, 2, 2, 1 ] (CM)
+  disc = -40 -> rats[4] -> [ 2, 0, 2, 0, 1, 0 ] (CM)
+  disc = -20 -> rats[5] -> [ 2, 1, 2, 1, 0, 1 ] (CM)
+  disc = -15 -> rats[2] -> [ 1, 1, 2, 0, 1, 0 ] (CM)
+  disc = -280 -> rats[9] -> [ 3, 3, 4, 2, 0, 1 ] (CM)
+OK    N = 470  9 points: the cusp, 8 proved CM points (discs [ -340, -280, -180,
+-120, -60, -40, -20, -15 ]), 0 exceptional  (11.5 s)
+found CM point at discriminant -267
+found CM point at discriminant -24
+found CM point at discriminant -123
+  disc = -267 -> rats[4] -> [ 7, 5, 4, 3, 2, 1 ] (CM)
+  disc = -24 -> rats[3] -> [ 1, 1, 1, 0, 1, 0 ] (CM)
+  disc = -123 -> rats[2] -> [ 1, 0, 1, -1, 1, 0 ] (CM)
+OK    N = 447  4 points: the cusp, 3 proved CM points (discs [ -267, -123, -24 
+]), 0 exceptional  (1.6 s)
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -88
+found CM point at discriminant -40
+found CM point at discriminant -1012
+found CM point at discriminant -132
+  disc = -88 -> rats[6] -> [ 4, 4, 2, 2, 0, 1 ] (CM)
+  disc = -7 -> rats[3] -> [ 1, -1, 1, 0, 1, -1 ] (CM)
+  disc = -1012 -> rats[7] -> [ 120, -132, 50, -70, 20, -27 ] (CM)
+  disc = -132 -> rats[2] -> [ 1, -1, -1, 1, 2, -1 ] (CM)
+  disc = -40 -> rats[1] -> [ 0, 1, 0, 0, 0, 1 ] (CM)
+  disc = -28 -> rats[5] -> [ 1, 1, 1, 0, -1, 1 ] (CM)
+OK    N = 506  7 points: the cusp, 6 proved CM points (discs [ -1012, -132, -88,
+-40, -28, -7 ]), 0 exceptional  (9.3 s)
+found CM point at discriminant -24
+found CM point at discriminant -40
+found CM point at discriminant -280
+found CM point at discriminant -760
+found CM point at discriminant -120
+  disc = -24 -> rats[4] -> [ 1, 0, 1, 0, 1, 0 ] (CM)
+  disc = -760 -> rats[6] -> [ 10, 8, 5, 3, 4, 1 ] (CM)
+  disc = -120 -> rats[1] -> [ 0, 0, 1, 1, 0, 1 ] (CM)
+  disc = -40 -> rats[2] -> [ 0, 2, 0, 0, 1, 1 ] (CM)
+  disc = -280 -> rats[5] -> [ 4, -2, 3, -1, 2, -1 ] (CM)
+OK    N = 590  6 points: the cusp, 5 proved CM points (discs [ -760, -280, -120,
+-40, -24 ]), 0 exceptional  (7.7 s)
+found CM point at discriminant -88
+found CM point at discriminant -40
+found CM point at discriminant -520
+  disc = -88 -> rats[3] -> [ 3, 1, 1, 1, 1, 1 ] (CM)
+  disc = -40 -> rats[2] -> [ 1, 0, 1, 0, 1, 0 ] (CM)
+  disc = -520 -> rats[4] -> [ 13, -7, 11, -3, 5, 1 ] (CM)
+OK    N = 598  4 points: the cusp, 3 proved CM points (discs [ -520, -88, -40 
+]), 0 exceptional  (4.0 s)
+found CM point at discriminant -51
+found CM point at discriminant -435
+found CM point at discriminant -795
+found CM point at discriminant -195
+  disc = -795 -> rats[4] -> [ 2, -1, 1, 2, -1, 0 ] (CM)
+  disc = -195 -> rats[2] -> [ 1, 0, 0, 1, 0, -1 ] (CM)
+  disc = -51 -> rats[3] -> [ 1, 1, -1, 1, 1, 0 ] (CM)
+  disc = -435 -> rats[5] -> [ 4, 2, 3, 2, 1, -1 ] (CM)
+OK    N = 615  5 points: the cusp, 4 proved CM points (discs [ -795, -435, -195,
+-51 ]), 0 exceptional  (3.7 s)
+found CM point at discriminant -24
+found CM point at discriminant -35
+found CM point at discriminant -168
+  disc = -24 -> rats[1] -> [ 0, 0, 0, 0, 1, 0 ] (CM)
+  disc = -35 -> rats[3] -> [ 1, 0, 1, 0, 1, 0 ] (CM)
+  disc = -168 -> rats[4] -> [ 2, -2, 0, 0, -1, 1 ] (CM)
+OK    N = 609  4 points: the cusp, 3 proved CM points (discs [ -168, -35, -24 
+]), 0 exceptional  (6.2 s)
+found CM point at discriminant -20
+found CM point at discriminant -340
+found CM point at discriminant -280
+found CM point at discriminant -180
+found CM point at discriminant -520
+found CM point at discriminant -120
+  disc = -180 -> rats[4] -> [ 2, 2, 1, 1, 0, 1 ] (CM)
+  disc = -120 -> rats[1] -> [ 0, 0, 1, 0, 1, 0 ] (CM)
+  disc = -340 -> rats[7] -> [ 5, 3, 3, 2, 2, 4 ] (CM)
+  disc = -20 -> rats[5] -> [ 2, 2, 1, 1, 3, 1 ] (CM)
+  disc = -280 -> rats[3] -> [ 1, 1, 1, 0, 1, 1 ] (CM)
+  disc = -520 -> rats[6] -> [ 4, 2, 3, 1, 2, 3 ] (CM)
+OK    N = 670  7 points: the cusp, 6 proved CM points (discs [ -520, -340, -280,
+-180, -120, -20 ]), 0 exceptional  (7.2 s)
+found CM point at discriminant -120
+found CM point at discriminant -660
+  disc = -120 -> rats[3] -> [ 1, 1, 0, 0, 1, -2 ] (CM)
+  disc = -660 -> rats[1] -> [ 1, -3, 0, 2, -3, 0 ] (CM)
+OK    N = 858  3 points: the cusp, 2 proved CM points (discs [ -660, -120 ]), 0 
+exceptional  (5.4 s)
+found CM point at discriminant -8
+found CM point at discriminant -51
+found CM point at discriminant -627
+  disc = -627 -> rats[3] -> [ 0, 6, -2, 9, 5, 1 ] (CM)
+  disc = -8 -> rats[2] -> [ 0, 2, 2, -1, 1, 1 ] (CM)
+  disc = -51 -> rats[1] -> [ 0, 0, 1, -1, 0, 0 ] (CM)
+OK    N = 627  4 points: the cusp, 3 proved CM points (discs [ -627, -51, -8 ]),
+0 exceptional  (5.4 s)
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -20
+found CM point at discriminant -84
+found CM point at discriminant -240
+found CM point at discriminant -180
+found CM point at discriminant -120
+found CM point at discriminant -1380
+  disc = -1380 -> rats[9] -> [ 34, -35, 17, -21, 13, -9 ] (CM)
+  disc = -60 -> rats[2] -> [ 1, 0, -2, -4, 2, -1 ] (CM)
+  disc = -180 -> rats[7] -> [ 2, 2, 2, 1, 2, 0 ] (CM)
+  disc = -120 -> rats[5] -> [ 1, 1, -1, 0, 1, 0 ] (CM)
+  disc = -240 -> rats[8] -> [ 3, -4, 0, 2, -2, -3 ] (CM)
+  disc = -20 -> rats[6] -> [ 2, -1, -1, 1, -1, -3 ] (CM)
+  disc = -15 -> rats[4] -> [ 1, 0, 2, 0, 2, -1 ] (CM)
+  disc = -84 -> rats[1] -> [ 0, 1, 0, 1, -1, 0 ] (CM)
+OK    N = 690  9 points: the cusp, 8 proved CM points (discs [ -1380, -240, 
+-180, -120, -84, -60, -20, -15 ]), 0 exceptional  (33.1 s)
+Loading "data/genus7_models.m"
+
+===== genus 7 (data/certificates/pointsearch_g7_B1e6.jsonl) =====
+found CM point at discriminant -19
+found CM point at discriminant -3
+found CM point at discriminant -4
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -16
+  disc = -3 -> rats[9] -> [ 27, 19, 13, 10, 4, 6, 3 ] (CM)
+  disc = -4 -> rats[3] -> [ 2, -1, 1, 0, 1, -1, 0 ] (CM)
+  disc = -11 -> rats[4] -> [ 2, 2, 1, 1, 0, 1, 0 ] (CM)
+  disc = -43 -> rats[7] -> [ 4, 4, 1, 2, 1, 0, 1 ] (CM)
+  disc = -12 -> rats[6] -> [ 3, 3, 1, 2, 0, 0, 1 ] (CM)
+  disc = -19 -> rats[2] -> [ 1, 1, 0, 1, 0, 0, 0 ] (CM)
+  disc = -16 -> rats[8] -> [ 6, 5, 3, 2, 1, 1, 0 ] (CM)
+  disc = -27 -> rats[5] -> [ 3, 1, 1, 1, 1, 0, 0 ] (CM)
+OK    N = 229  9 points: the cusp, 8 proved CM points (discs [ -43, -27, -19, 
+-16, -12, -11, -4, -3 ]), 0 exceptional  (3.2 s)
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -51
+found CM point at discriminant -147
+found CM point at discriminant -24
+found CM point at discriminant -75
+found CM point at discriminant -123
+  disc = -24 -> rats[3] -> [ 2, 2, 2, 1, 0, 2, 0 ] (CM)
+  disc = -3 -> rats[11] -> [ 229, 176, 88, 28, 33, 88, 30 ] (CM)
+  disc = -123 -> rats[6] -> [ 5, 3, 4, 2, 1, 2, 1 ] (CM)
+  disc = -11 -> rats[7] -> [ 7, 6, 4, 3, 2, 2, 1 ] (CM)
+  disc = -12 -> rats[9] -> [ 11, 8, 8, 4, 3, 4, 2 ] (CM)
+  disc = -75 -> rats[4] -> [ 3, 2, 1, 1, 1, 1, 0 ] (CM)
+  disc = -51 -> rats[5] -> [ 3, 3, 3, 1, 1, 2, 0 ] (CM)
+  disc = -48 -> rats[8] -> [ 9, 8, 4, 4, 3, 2, 2 ] (CM)
+  disc = -27 -> rats[2] -> [ 1, 2, 1, 1, 0, 1, 0 ] (CM)
+  disc = -147 -> rats[10] -> [ 19, 15, 11, 7, 5, 4, 2 ] (CM)
+OK    N = 309  11 points: the cusp, 10 proved CM points; 1 at 10000 terms (discs
+[ -147, -123, -75, -51, -48, -27, -24, -12, -11, -3 ]), 0 exceptional  (32.7 s)
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -16
+found CM point at discriminant -88
+found CM point at discriminant -100
+found CM point at discriminant -148
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -36
+  disc = -148 -> rats[10] -> [ 6, 1, 2, 0, 2, 0, 1 ] (CM)
+  disc = -88 -> rats[2] -> [ 1, -2, 2, -1, -1, 0, 1 ] (CM)
+  disc = -28 -> rats[3] -> [ 1, -1, 0, 0, 1, -1, 0 ] (CM)
+  disc = -16 -> rats[5] -> [ 2, 0, 2, -1, 0, 0, 1 ] (CM)
+  disc = -4 -> rats[11] -> [ 10, 16, 8, 5, 8, 6, -1 ] (CM)
+  disc = -20 -> rats[6] -> [ 2, 1, 2, 0, 0, 0, 1 ] (CM)
+  disc = -36 -> rats[9] -> [ 5, 2, 4, 1, 1, 0, 1 ] (CM)
+  disc = -7 -> rats[7] -> [ 3, 3, 2, 2, 1, 1, 0 ] (CM)
+  disc = -24 -> rats[1] -> [ 1, -3, 2, -2, 0, -1, 1 ] (CM)
+  disc = -100 -> rats[8] -> [ 5, -1, 2, 0, 2, -1, 1 ] (CM)
+OK    N = 298  11 points: the cusp, 10 proved CM points (discs [ -148, -100, 
+-88, -36, -28, -24, -20, -16, -7, -4 ]), 0 exceptional  (7.4 s)
+found CM point at discriminant -3
+found CM point at discriminant -4
+found CM point at discriminant -8
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -16
+found CM point at discriminant -67
+  disc = -3 -> rats[8] -> [ 38, 24, 18, 10, 10, 4, 1 ] (CM)
+  disc = -4 -> rats[3] -> [ 5, 2, 3, 0, 2, 0, 1 ] (CM)
+  disc = -67 -> rats[5] -> [ 6, 3, 2, 2, 1, 1, 0 ] (CM)
+  disc = -12 -> rats[6] -> [ 12, 6, 6, 2, 4, 2, 1 ] (CM)
+  disc = -8 -> rats[2] -> [ 3, 2, 2, 1, 1, 0, 0 ] (CM)
+  disc = -16 -> rats[7] -> [ 13, 6, 7, 2, 4, 2, 1 ] (CM)
+  disc = -27 -> rats[4] -> [ 5, 3, 3, 1, 1, 1, 1 ] (CM)
+OK    N = 241  8 points: the cusp, 7 proved CM points (discs [ -67, -27, -16, 
+-12, -8, -4, -3 ]), 0 exceptional  (3.1 s)
+found CM point at discriminant -3
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -16
+found CM point at discriminant -67
+  disc = -3 -> rats[11] -> [ 20, 6, 11, 1, 5, 2, 1 ] (CM)
+  disc = -4 -> rats[10] -> [ 16, 7, 8, 2, 4, 2, 1 ] (CM)
+  disc = -67 -> rats[4] -> [ 7, 3, 2, 2, 1, 1, 0 ] (CM)
+  disc = -43 -> rats[6] -> [ 10, 5, 4, 2, 2, 1, 0 ] (CM)
+  disc = -12 -> rats[8] -> [ 12, 4, 5, 1, 3, 2, 1 ] (CM)
+  disc = -7 -> rats[2] -> [ 6, 1, 3, 0, 1, 1, 1 ] (CM)
+  disc = -8 -> rats[3] -> [ 6, 2, 3, 0, 1, 1, 1 ] (CM)
+  disc = -16 -> rats[5] -> [ 10, 3, 4, 0, 2, 2, 1 ] (CM)
+  disc = -27 -> rats[7] -> [ 11, 3, 5, 1, 2, 2, 1 ] (CM)
+  disc = -28 -> rats[9] -> [ 12, 5, 5, 2, 3, 1, 1 ] (CM)
+OK    N = 193  11 points: the cusp, 10 proved CM points (discs [ -67, -43, -28, 
+-27, -16, -12, -8, -7, -4, -3 ]), 0 exceptional  (3.3 s)
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -163
+found CM point at discriminant -28
+found CM point at discriminant -16
+  disc = -4 -> rats[7] -> [ 5, 4, 1, 2, 1, 3, 1 ] (CM)
+  disc = -43 -> rats[3] -> [ 1, 1, 0, 0, 0, 1, 0 ] (CM)
+  disc = -7 -> rats[5] -> [ 3, 3, 2, 2, 1, 1, 0 ] (CM)
+  disc = -163 -> rats[8] -> [ 35, 29, 18, 14, 8, 7, 2 ] (CM)
+  disc = -8 -> rats[4] -> [ 2, 2, 0, 1, 0, 1, 1 ] (CM)
+  disc = -16 -> rats[6] -> [ 3, 4, 1, 2, 1, 1, 1 ] (CM)
+  disc = -28 -> rats[1] -> [ 1, -1, 0, 0, 1, -1, 0 ] (CM)
+OK    N = 281  8 points: the cusp, 7 proved CM points (discs [ -163, -43, -28, 
+-16, -8, -7, -4 ]), 0 exceptional  (2.9 s)
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -52
+found CM point at discriminant -148
+found CM point at discriminant -20
+found CM point at discriminant -72
+  disc = -148 -> rats[9] -> [ 7, 4, 4, 2, 2, 0, 1 ] (CM)
+  disc = -12 -> rats[3] -> [ 1, 1, 0, 1, 0, 1, 0 ] (CM)
+  disc = -7 -> rats[8] -> [ 5, 2, 3, 1, 2, 0, 1 ] (CM)
+  disc = -8 -> rats[7] -> [ 5, 2, 3, 1, 2, -1, 1 ] (CM)
+  disc = -72 -> rats[4] -> [ 1, 1, 0, 2, 1, 1, -1 ] (CM)
+  disc = -20 -> rats[5] -> [ 2, 0, 1, 0, 1, 0, 0 ] (CM)
+  disc = -52 -> rats[6] -> [ 3, 2, 1, 1, 1, 1, 0 ] (CM)
+  disc = -28 -> rats[2] -> [ 1, 0, 1, -1, 0, 0, 1 ] (CM)
+OK    N = 326  9 points: the cusp, 8 proved CM points (discs [ -148, -72, -52, 
+-28, -20, -12, -8, -7 ]), 0 exceptional  (6.8 s)
+found CM point at discriminant -4
+found CM point at discriminant -8
+found CM point at discriminant -11
+found CM point at discriminant -16
+found CM point at discriminant -67
+  disc = -4 -> rats[4] -> [ 5, 0, 3, 0, 1, 1, -1 ] (CM)
+  disc = -67 -> rats[6] -> [ 7, 3, 3, 2, 1, 1, 0 ] (CM)
+  disc = -11 -> rats[2] -> [ 1, 1, 1, 0, 1, 0, 0 ] (CM)
+  disc = -8 -> rats[3] -> [ 1, 1, 1, 1, 0, 0, 0 ] (CM)
+  disc = -16 -> rats[5] -> [ 5, 2, 1, 2, 1, 1, 1 ] (CM)
+OK    N = 257  6 points: the cusp, 5 proved CM points (discs [ -67, -16, -11, 
+-8, -4 ]), 0 exceptional  (2.2 s)
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -28
+found CM point at discriminant -232
+found CM point at discriminant -148
+found CM point at discriminant -24
+found CM point at discriminant -72
+found CM point at discriminant -40
+  disc = -148 -> rats[4] -> [ 2, -1, 1, 0, 0, 1, -1 ] (CM)
+  disc = -24 -> rats[3] -> [ 1, 0, 1, 1, 1, 0, 0 ] (CM)
+  disc = -232 -> rats[7] -> [ 5, -4, 5, -3, 1, 0, -2 ] (CM)
+  disc = -7 -> rats[6] -> [ 4, 1, 2, 1, 2, 1, 0 ] (CM)
+  disc = -8 -> rats[5] -> [ 3, 2, 3, 2, 1, 1, 1 ] (CM)
+  disc = -40 -> rats[1] -> [ 0, 1, -1, 1, 0, 0, 1 ] (CM)
+  disc = -72 -> rats[8] -> [ 6, 1, 3, 1, 2, 2, -1 ] (CM)
+  disc = -28 -> rats[9] -> [ 6, 3, 2, 3, 2, 1, 2 ] (CM)
+OK    N = 358  9 points: the cusp, 8 proved CM points (discs [ -232, -148, -72, 
+-40, -28, -24, -8, -7 ]), 0 exceptional  (6.2 s)
+found CM point at discriminant -19
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -28
+found CM point at discriminant -16
+  disc = -4 -> rats[5] -> [ 5, 6, 3, 1, 2, 1, 1 ] (CM)
+  disc = -7 -> rats[2] -> [ 3, 2, 2, 1, 1, 0, 0 ] (CM)
+  disc = -8 -> rats[4] -> [ 4, 4, 2, 2, 1, 1, 0 ] (CM)
+  disc = -19 -> rats[3] -> [ 3, 3, 2, 1, 1, 1, 0 ] (CM)
+  disc = -16 -> rats[6] -> [ 7, 6, 3, 3, 2, 1, 1 ] (CM)
+  disc = -28 -> rats[7] -> [ 9, 8, 4, 3, 3, 2, 0 ] (CM)
+OK    N = 233  7 points: the cusp, 6 proved CM points (discs [ -28, -19, -16, 
+-8, -7, -4 ]), 0 exceptional  (2.5 s)
+found CM point at discriminant -4
+found CM point at discriminant -11
+found CM point at discriminant -16
+found CM point at discriminant -235
+found CM point at discriminant -40
+  disc = -4 -> rats[5] -> [ 2, 3, -1, 1, 0, 3, -1 ] (CM)
+  disc = -11 -> rats[1] -> [ 0, 0, 0, 0, 1, -1, 0 ] (CM)
+  disc = -40 -> rats[4] -> [ 1, 1, 0, 0, 0, 1, 0 ] (CM)
+  disc = -16 -> rats[6] -> [ 4, 3, 3, 1, 2, 1, 1 ] (CM)
+  disc = -235 -> rats[3] -> [ 1, 1, -1, 1, 0, 0, 1 ] (CM)
+OK    N = 445  6 points: the cusp, 5 proved CM points (discs [ -235, -40, -16, 
+-11, -4 ]), 0 exceptional  (5.6 s)
+found CM point at discriminant -19
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -235
+found CM point at discriminant -35
+  disc = -35 -> rats[2] -> [ 2, -2, 2, 0, 1, -1, 1 ] (CM)
+  disc = -4 -> rats[5] -> [ 5, -3, 5, 1, 2, -2, 1 ] (CM)
+  disc = -19 -> rats[3] -> [ 2, 0, 2, 0, 0, 0, 1 ] (CM)
+  disc = -16 -> rats[4] -> [ 3, 1, 3, 1, 0, 0, 1 ] (CM)
+  disc = -235 -> rats[6] -> [ 11, 5, 8, 4, 2, 0, 1 ] (CM)
+OK    N = 365  6 points: the cusp, 5 proved CM points (discs [ -235, -35, -19, 
+-16, -4 ]), 0 exceptional  (4.6 s)
+found CM point at discriminant -19
+found CM point at discriminant -67
+  disc = -67 -> rats[3] -> [ 5, 3, 3, 1, 2, 1, 1 ] (CM)
+  disc = -19 -> rats[2] -> [ 3, 0, 2, 0, 2, 0, 1 ] (CM)
+OK    N = 437  3 points: the cusp, 2 proved CM points (discs [ -67, -19 ]), 0 
+exceptional  (2.1 s)
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -52
+found CM point at discriminant -148
+  disc = -148 -> rats[5] -> [ 5, 4, 3, 2, 2, 1, 1 ] (CM)
+  disc = -7 -> rats[1] -> [ 1, -1, 0, -1, 0, -1, 1 ] (CM)
+  disc = -52 -> rats[3] -> [ 1, 1, 0, 0, 1, 0, 0 ] (CM)
+  disc = -28 -> rats[4] -> [ 1, 1, 2, 1, 0, 1, 1 ] (CM)
+OK    N = 478  5 points: the cusp, 4 proved CM points (discs [ -148, -52, -28, 
+-7 ]), 0 exceptional  (3.8 s)
+found CM point at discriminant -12
+found CM point at discriminant -88
+found CM point at discriminant -52
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -40
+  disc = -24 -> rats[3] -> [ 1, 0, 1, 0, 1, 0, 0 ] (CM)
+  disc = -88 -> rats[6] -> [ 2, 1, 1, 1, 2, 1, 0 ] (CM)
+  disc = -12 -> rats[5] -> [ 2, 1, 1, 1, 1, 1, 0 ] (CM)
+  disc = -40 -> rats[1] -> [ 0, 1, 0, 0, 0, 1, 0 ] (CM)
+  disc = -20 -> rats[7] -> [ 3, 1, 2, 1, 1, 0, 1 ] (CM)
+  disc = -52 -> rats[4] -> [ 1, 1, 0, 0, 1, 1, 0 ] (CM)
+OK    N = 446  7 points: the cusp, 6 proved CM points (discs [ -88, -52, -40, 
+-24, -20, -12 ]), 0 exceptional  (5.8 s)
+found CM point at discriminant -8
+found CM point at discriminant -11
+found CM point at discriminant -267
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -123
+  disc = -267 -> rats[3] -> [ 0, 4, 0, 2, 0, 1, 1 ] (CM)
+  disc = -60 -> rats[2] -> [ 0, 2, 1, 1, 1, -1, 1 ] (CM)
+  disc = -123 -> rats[7] -> [ 4, 4, 2, 2, 2, 1, 1 ] (CM)
+  disc = -11 -> rats[5] -> [ 1, 3, 1, 1, 1, 0, 1 ] (CM)
+  disc = -8 -> rats[1] -> [ 0, 0, 0, 0, 1, -1, 0 ] (CM)
+  disc = -15 -> rats[6] -> [ 2, 2, 1, 1, 1, 1, 1 ] (CM)
+OK    N = 411  7 points: the cusp, 6 proved CM points (discs [ -267, -123, -60, 
+-15, -11, -8 ]), 0 exceptional  (5.6 s)
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+found CM point at discriminant -228
+found CM point at discriminant -372
+found CM point at discriminant -312
+found CM point at discriminant -120
+found CM point at discriminant -132
+  disc = -132 -> rats[11] -> [ 5, 4, 3, 2, 2, 2, 1 ] (CM)
+  disc = -12 -> rats[8] -> [ 3, 1, 0, 2, 1, 1, 1 ] (CM)
+  disc = -120 -> rats[1] -> [ 0, 0, 1, 0, 1, -1, 0 ] (CM)
+  disc = -60 -> rats[2] -> [ 1, -1, 1, -1, 2, -1, 0 ] (CM)
+  disc = -15 -> rats[4] -> [ 1, 1, 1, 1, 0, 1, 0 ] (CM)
+  disc = -228 -> rats[5] -> [ 2, 1, -1, 1, 1, 1, 0 ] (CM)
+  disc = -48 -> rats[7] -> [ 3, -1, 2, 0, 1, -1, 1 ] (CM)
+  disc = -24 -> rats[6] -> [ 2, 1, 0, 1, 1, 0, 1 ] (CM)
+  disc = -372 -> rats[10] -> [ 5, -2, 3, -1, 2, -1, 1 ] (CM)
+  disc = -312 -> rats[9] -> [ 3, 2, -1, 0, -2, 2, 1 ] (CM)
+OK    N = 474  11 points: the cusp, 10 proved CM points (discs [ -372, -312, 
+-228, -132, -120, -60, -48, -24, -15, -12 ]), 0 exceptional  (17.2 s)
+found CM point at discriminant -8
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -72
+found CM point at discriminant -408
+found CM point at discriminant -228
+found CM point at discriminant -168
+  disc = -72 -> rats[6] -> [ 3, -3, 1, -1, 2, -3, 1 ] (CM)
+  disc = -60 -> rats[9] -> [ 3, 1, 1, 1, 1, -1, 1 ] (CM)
+  disc = -408 -> rats[4] -> [ 1, 3, 5, -1, 4, 3, 1 ] (CM)
+  disc = -15 -> rats[1] -> [ 1, -3, -1, -1, 1, -3, 1 ] (CM)
+  disc = -228 -> rats[10] -> [ 7, 2, 4, 2, 3, -1, 1 ] (CM)
+  disc = -168 -> rats[2] -> [ 1, -1, 1, -1, 0, -1, 1 ] (CM)
+  disc = -20 -> rats[7] -> [ 3, 0, 0, 0, 1, -1, 1 ] (CM)
+  disc = -8 -> rats[8] -> [ 3, 0, 1, 2, 2, 0, 1 ] (CM)
+  disc = -24 -> rats[5] -> [ 2, -2, 1, 0, 1, -2, 1 ] (CM)
+OK    N = 498  10 points: the cusp, 9 proved CM points (discs [ -408, -228, 
+-168, -72, -60, -24, -20, -15, -8 ]), 0 exceptional  (18.8 s)
+found CM point at discriminant -51
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -123
+  disc = -60 -> rats[5] -> [ 2, 5, 2, 2, 1, 2, 2 ] (CM)
+  disc = -123 -> rats[4] -> [ 2, 2, 0, 1, 2, 0, 1 ] (CM)
+  disc = -51 -> rats[3] -> [ 1, 2, 1, 1, 1, 0, 1 ] (CM)
+  disc = -15 -> rats[1] -> [ 0, 1, 0, 0, 1, 0, 0 ] (CM)
+OK    N = 501  5 points: the cusp, 4 proved CM points (discs [ -123, -60, -51, 
+-15 ]), 0 exceptional  (3.5 s)
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -112
+found CM point at discriminant -40
+found CM point at discriminant -280
+found CM point at discriminant -84
+  disc = -112 -> rats[4] -> [ 2, 0, 1, 1, 0, 1, 1 ] (CM)
+  disc = -12 -> rats[2] -> [ 1, 0, 1, 0, 0, 0, 1 ] (CM)
+  disc = -7 -> rats[5] -> [ 2, 2, 1, 1, 0, 1, -1 ] (CM)
+  disc = -40 -> rats[3] -> [ 1, 1, 1, 0, 0, 1, 1 ] (CM)
+  disc = -280 -> rats[7] -> [ 3, -3, 3, -2, 2, -1, 1 ] (CM)
+  disc = -84 -> rats[8] -> [ 4, 1, 1, 2, 1, 1, 2 ] (CM)
+  disc = -28 -> rats[6] -> [ 2, 6, 1, 1, 0, 1, 3 ] (CM)
+OK    N = 518  8 points: the cusp, 7 proved CM points (discs [ -280, -112, -84, 
+-40, -28, -12, -7 ]), 0 exceptional  (15.9 s)
+found CM point at discriminant -8
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -24
+found CM point at discriminant -72
+found CM point at discriminant -36
+found CM point at discriminant -372
+found CM point at discriminant -132
+  disc = -24 -> rats[6] -> [ 2, 1, 3, 1, 0, 0, 1 ] (CM)
+  disc = -36 -> rats[5] -> [ 2, 0, 2, 0, 1, 0, 1 ] (CM)
+  disc = -12 -> rats[8] -> [ 3, 1, 1, 0, 1, 2, 1 ] (CM)
+  disc = -132 -> rats[3] -> [ 1, 0, 2, 0, 0, -1, 1 ] (CM)
+  disc = -8 -> rats[7] -> [ 3, -2, 3, -2, 1, -3, 2 ] (CM)
+  disc = -372 -> rats[2] -> [ 1, 0, 2, -1, -1, -2, 1 ] (CM)
+  disc = -72 -> rats[9] -> [ 3, 1, 3, 1, 1, 0, 2 ] (CM)
+  disc = -48 -> rats[4] -> [ 1, 1, 1, 0, 1, 0, 1 ] (CM)
+OK    N = 582  9 points: the cusp, 8 proved CM points (discs [ -372, -132, -72, 
+-48, -36, -24, -12, -8 ]), 0 exceptional  (19.2 s)
+found CM point at discriminant -43
+  disc = -43 -> rats[1] -> [ 0, 0, 1, -1, 0, 0, 0 ] (CM)
+OK    N = 527  2 points: the cusp, 1 proved CM points (discs [ -43 ]), 0 
+exceptional  (1.0 s)
+found CM point at discriminant -8
+found CM point at discriminant -52
+found CM point at discriminant -72
+  disc = -8 -> rats[4] -> [ 4, 3, 1, 2, 3, 1, 1 ] (CM)
+  disc = -72 -> rats[2] -> [ 1, 0, 1, -1, 0, 1, 1 ] (CM)
+  disc = -52 -> rats[3] -> [ 2, 1, 1, 0, 2, 1, 2 ] (CM)
+OK    N = 646  4 points: the cusp, 3 proved CM points (discs [ -72, -52, -8 ]), 
+0 exceptional  (8.1 s)
+found CM point at discriminant -51
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+  disc = -60 -> rats[5] -> [ 1, 2, 0, 1, 2, -1, 1 ] (CM)
+  disc = -24 -> rats[4] -> [ 1, 1, 1, 1, 1, 1, 0 ] (CM)
+  disc = -51 -> rats[1] -> [ 0, 0, 0, 0, 0, 1, 0 ] (CM)
+  disc = -15 -> rats[3] -> [ 1, 0, 0, 1, 0, -1, 1 ] (CM)
+OK    N = 519  5 points: the cusp, 4 proved CM points (discs [ -60, -51, -24, 
+-15 ]), 0 exceptional  (4.5 s)
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -88
+found CM point at discriminant -52
+found CM point at discriminant -24
+found CM point at discriminant -132
+  disc = -24 -> rats[1] -> [ 0, 0, 1, -1, 0, 0, 0 ] (CM)
+  disc = -88 -> rats[7] -> [ 6, 3, 2, -1, 1, 2, 3 ] (CM)
+  disc = -7 -> rats[6] -> [ 2, 1, 1, 2, 1, 1, 2 ] (CM)
+  disc = -132 -> rats[3] -> [ 1, 1, 1, 0, 0, 0, 1 ] (CM)
+  disc = -52 -> rats[5] -> [ 2, 1, 1, 1, 1, 1, 1 ] (CM)
+  disc = -28 -> rats[4] -> [ 2, 1, 1, -2, 1, 1, 0 ] (CM)
+OK    N = 638  7 points: the cusp, 6 proved CM points (discs [ -132, -88, -52, 
+-28, -24, -7 ]), 0 exceptional  (16.4 s)
+found CM point at discriminant -91
+found CM point at discriminant -427
+  disc = -91 -> rats[2] -> [ 1, 0, 1, 1, 0, 0, 0 ] (CM)
+  disc = -427 -> rats[3] -> [ 3, -2, 3, -1, 2, 0, 0 ] (CM)
+OK    N = 623  3 points: the cusp, 2 proved CM points (discs [ -427, -91 ]), 0 
+exceptional  (1.1 s)
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+found CM point at discriminant -36
+found CM point at discriminant -40
+found CM point at discriminant -280
+found CM point at discriminant -520
+  disc = -60 -> rats[9] -> [ 4, 2, 3, 1, 2, 3, 3 ] (CM)
+  disc = -24 -> rats[4] -> [ 1, 1, 1, 0, 1, 0, 1 ] (CM)
+OK    N = 530  11 points: the cusp, 10 proved CM points; 1 at 10000 terms (discs
+[ -520, -280, -100, -60, -40, -36, -24, -16, -15, -4 ]), 0 exceptional  (103.8 
+s)
+found CM point at discriminant -19
+found CM point at discriminant -88
+found CM point at discriminant -187
+  disc = -88 -> rats[1] -> [ 0, 0, 1, 1, 0, -1, 0 ] (CM)
+  disc = -187 -> rats[2] -> [ 0, 2, 0, 1, 0, 1, 1 ] (CM)
+  disc = -19 -> rats[4] -> [ 1, 2, 1, 2, 1, 0, 1 ] (CM)
+OK    N = 671  4 points: the cusp, 3 proved CM points (discs [ -187, -88, -19 
+]), 0 exceptional  (3.1 s)
+found CM point at discriminant -52
+found CM point at discriminant -20
+found CM point at discriminant -40
+found CM point at discriminant -280
+found CM point at discriminant -532
+  disc = -532 -> rats[4] -> [ 2, -2, 2, -1, 1, 0, 0 ] (CM)
+  disc = -40 -> rats[6] -> [ 2, 1, 1, 1, 1, -1, 1 ] (CM)
+  disc = -20 -> rats[1] -> [ 0, 1, -1, 0, 0, -1, 0 ] (CM)
+  disc = -280 -> rats[5] -> [ 2, 1, 1, 0, 1, 0, 1 ] (CM)
+  disc = -52 -> rats[3] -> [ 1, 1, 2, 0, 1, 1, 1 ] (CM)
+OK    N = 658  6 points: the cusp, 5 proved CM points (discs [ -532, -280, -52, 
+-40, -20 ]), 0 exceptional  (10.6 s)
+found CM point at discriminant -340
+found CM point at discriminant -280
+found CM point at discriminant -520
+  disc = -340 -> rats[3] -> [ 2, 3, 1, 2, 1, 1, 1 ] (CM)
+  disc = -280 -> rats[2] -> [ 1, 1, 1, 1, 0, -1, 0 ] (CM)
+  disc = -520 -> rats[4] -> [ 5, -9, 1, -7, 4, -5, -2 ] (CM)
+OK    N = 710  4 points: the cusp, 3 proved CM points (discs [ -520, -340, -280 
+]), 0 exceptional  (2.6 s)
+found CM point at discriminant -483
+found CM point at discriminant -168
+  disc = -483 -> rats[2] -> [ 1, -1, 1, 0, 1, 0, 0 ] (CM)
+  disc = -168 -> rats[1] -> [ 1, -1, 0, 1, 1, 0, 0 ] (CM)
+OK    N = 861  3 points: the cusp, 2 proved CM points (discs [ -483, -168 ]), 0 
+exceptional  (2.7 s)
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -36
+found CM point at discriminant -180
+found CM point at discriminant -120
+found CM point at discriminant -660
+found CM point at discriminant -840
+  disc = -24 -> rats[7] -> [ 1, 1, 2, 0, 2, 1, 1 ] (CM)
+  disc = -180 -> rats[4] -> [ 0, 1, 1, 2, -1, 1, 0 ] (CM)
+  disc = -36 -> rats[1] -> [ 0, 0, 0, 1, -1, 1, 0 ] (CM)
+  disc = -120 -> rats[6] -> [ 1, 0, 0, 0, 0, 1, -1 ] (CM)
+  disc = -660 -> rats[2] -> [ 0, 1, -1, 2, -1, -1, 2 ] (CM)
+  disc = -20 -> rats[3] -> [ 0, 1, 1, -1, 2, 1, 0 ] (CM)
+  disc = -840 -> rats[8] -> [ 3, -1, 2, -1, 2, -1, 1 ] (CM)
+OK    N = 870  8 points: the cusp, 7 proved CM points (discs [ -840, -660, -180,
+-120, -36, -24, -20 ]), 0 exceptional  (39.0 s)
+found CM point at discriminant -51
+found CM point at discriminant -195
+  disc = -195 -> rats[3] -> [ 1, 0, 0, 1, 0, -1, 1 ] (CM)
+  disc = -51 -> rats[1] -> [ 0, 0, 0, 0, 0, 1, 0 ] (CM)
+OK    N = 897  3 points: the cusp, 2 proved CM points (discs [ -195, -51 ]), 0 
+exceptional  (5.2 s)
+
+166 levels: 166 proved, 0 failed, 0 skipped
