@@ -77,7 +77,9 @@ casually: `--slow` is ~43 min, dominated by `test_311_jmap`.
   `hnf_canonical.m`.
 - `scripts/` — `gen_genus_models.m` (regenerates `data/genus<g>_models.m`),
   `certify_committed_models.m`, `certify_triple_cover_maps.m` (exact check of
-  every cached triple-cover map), `classify_triple_covers.m` (writes
+  every cached triple-cover map), `certify_special_points.m` (proves which
+  points of the height-10^6 search in genus 3 to 7 are special),
+  `classify_triple_covers.m` (writes
   `data/triple_cover_classification.txt`), `run_triple_covers.m`,
   `make_exceptional_table.m`, `make_plane_multiplicity_table.m`,
   `pointsearch_examples.m`, `pointsearch_g8.m` + `run_pointsearch_g8.sh`,

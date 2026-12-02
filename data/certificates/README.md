@@ -16,7 +16,7 @@ with that constant, so they are regenerated once #30 is merged here.
 | --- | --- | --- |
 | `special_points.log` | `magma -b scripts/certify_special_points.m` | At all 166 squarefree levels of genus 3 to 7, which points found by the height-10^6 search are special. Every found point is the cusp or a proved CM point, except one exceptional point at each of the 14 levels 178, 183, 246, 290, 310, 318, 329, 430, 455, 510 (genus 3) and 137, 311, 370, 399 (genus 4). With the completeness of the search: in genus 5 to 7 every rational point of height at most 10^6 is special, and in genus 3 and 4 these 14 are the only exceptional points of height at most 10^6. |
 | `pointsearch_g<g>_B1e6.jsonl` | `scripts/batch.py <models file> 1000000 <p^n target> <processes>`, for example `python3 batch.py ../data/genus5_models.m 1000000 100000 8` from `scripts/` | The input of the line above: for each level, every rational point of height at most 10^6 on the committed model (`scripts/run_search.py` and `scripts/lattice_search.gp`; the completeness argument is in the header of `lattice_search.gp` and in the paper's appendix). One JSON object per level; the PARI start-up line is part of the output. |
-| `triple_cover_maps.log` | `magma -b scripts/certify_triple_cover_maps.m` | Every cached map `data/starmodels/map_<M>_<label>.m` (49 maps) lands on its curve, has degree 3, and has pullback differential `c*h`, through the Sturm bound. Two maps with the same pullback differential differ by a translation of E, so this fixes the fibers used in `exceptional_table.log`. |
+| `triple_cover_maps.log` | `magma -b scripts/certify_triple_cover_maps.m` | Every cached map `data/starmodels/map_<M>_<label>.m` (49 maps) lands on its curve, has degree 3, has pullback differential `c*h` through the Sturm bound, and sends the cusp to O. The pullback differential fixes a map up to a translation of E and the image of the cusp fixes the translation, so this fixes the fibers used in `exceptional_table.log`. Made before the script checked the image of the cusp; a rerun with that check prints the same lines apart from timings. |
 | `exceptional_table.log` | `magma -b scripts/make_exceptional_table.m` | For the 11 covers of the triple-cover fiber table: the CM labels on each top curve, and that the CM partners in each exceptional point's fiber are CM of the stated discriminants ("CM partners proved for discs ... of ..."). |
 | `plane_table.log` | `magma -b scripts/make_plane_multiplicity_table.m` | At the 14 levels with an exceptional point: every CM label and the cusp label, that the exceptional point is neither cusp nor CM, and that it lies on a plane through a proved CM pair. Made with the script before #35, so it does not yet list the two planes at N = 246 and 318 whose sections are all rational. |
 
@@ -26,6 +26,11 @@ Notes.
   saturated-HNF basis, satisfy the equations of the committed model (Sturm
   bound), so the coordinates in the `.jsonl` files and the values of the forms
   refer to the same embedding.
+- `certify_special_points.m` also checks its input: each `.jsonl` file lists
+  every level of its models file exactly once, at B = 10^6, with `npts`
+  points, and the points at each level are distinct points of the model.
+  `special_points.log` was made before these checks; a rerun with them prints
+  the same per-level lines apart from timings and line wrapping.
 - Under N^(k/2), a rational elliptic point of order 4 or 6 is certified at
   weight 8 or 12 and needs roughly N^(-e sigma_0(N)) of tail, which takes about
   10^4 q-expansion terms; the cache holds 3000. At the ten levels 219, 237, 273,

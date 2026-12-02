@@ -11,6 +11,10 @@
 // Input: data/certificates/pointsearch_g<g>_B1e6.jsonl, one JSON object per
 // level written by scripts/batch.py (the lattice search of lattice_search.gp,
 // complete up to height B), and the committed models data/genus<g>_models.m.
+// The search output is checked before it is used: each genus file must list
+// every level of the models file exactly once, each at B = 10^6, with as many
+// points as its npts field (an error otherwise); and at each level the points
+// must be distinct points of the model (FAIL otherwise).
 //
 // For each level:
 //   1. Rebuild the saturated-HNF basis of the star forms from the cached
@@ -29,7 +33,8 @@
 // orbit is matched; the leftover (exceptional) points are printed.
 //
 // Reads the cache and never writes it; a level without a starforms_<N>.m entry
-// is reported as SKIP.  Exits with status 1 if any level fails.
+// is reported as SKIP.  Exits with status 1 unless every level is OK: a skipped
+// level is not proved, so the run is then not a certificate.
 //
 // `load` needs a literal filename, so the five genus files are loaded by name.
 
@@ -37,9 +42,14 @@ load "src/AtkinLehner.m";
 load "src/hnf_canonical.m";   // after AtkinLehner.m, which declares what it uses
 SetQuitOnError(true);
 
+// The height bound the search must have used at every level.
+SEARCH_BOUND := 10^6;
+
 // The integer value of "key" in a one-line JSON object.
 function JsonInt(line, key)
-    i := Index(line, "\"" cat key cat "\": ") + #key + 4;
+    k := Index(line, "\"" cat key cat "\": ");
+    error if k eq 0, Sprintf("no \"%o\" field in the search record %o", key, line);
+    i := k + #key + 4;
     j := i;
     while Index("-0123456789", line[j]) gt 0 do j +:= 1; end while;
     return StringToInteger(line[i..j - 1]);
@@ -52,10 +62,15 @@ function ReadSearchResults(path)
     for line in Split(Read(path), "\n") do
         if #line eq 0 or line[1] ne "{" then continue; end if;
         error if Index(line, "\"error\"") gt 0, Sprintf("search failed: %o", line);
+        N := JsonInt(line, "N");
+        error if JsonInt(line, "B") ne SEARCH_BOUND,
+            Sprintf("N = %o: searched to height %o in %o, not %o", N, JsonInt(line, "B"), path, SEARCH_BOUND);
         i := Index(line, "\"pts\": ") + 7;
         j := Index(line, "]], ");
         pts := eval line[i..j + 1];
-        Append(~out, <JsonInt(line, "N"), JsonInt(line, "special"), pts>);
+        error if #pts ne JsonInt(line, "npts"),
+            Sprintf("N = %o: %o points listed in %o, but npts = %o", N, #pts, path, JsonInt(line, "npts"));
+        Append(~out, <N, JsonInt(line, "special"), pts>);
     end for;
     return out;
 end function;
@@ -107,6 +122,22 @@ end function;
 LONG_PREC := 10000;
 
 function CertifyLevel(N, C, special, pts)
+    // A point that is not on C, or a point listed twice, would otherwise be
+    // left unmatched and reported as exceptional.
+    n := Dimension(AmbientSpace(C)) + 1;
+    rats := [[Rationals() | a : a in v] : v in pts];
+    for j in [1..#rats] do
+        if #rats[j] ne n or &and[a eq 0 : a in rats[j]] then
+            return "FAIL", Sprintf("%o is not a point of P^%o", pts[j], n - 1);
+        end if;
+        if exists{e : e in DefiningPolynomials(C) | Evaluate(e, rats[j]) ne 0} then
+            return "FAIL", Sprintf("%o is not on the model", pts[j]);
+        end if;
+    end for;
+    if exists(dup){<i, j> : i, j in [1..#rats] | i lt j and Rank(Matrix([rats[i], rats[j]])) eq 1} then
+        return "FAIL", Sprintf("%o and %o are the same point", pts[dup[1]], pts[dup[2]]);
+    end if;
+
     ok, _, fs_full := LoadStarForms(N);
     if not ok then return "SKIP", "no starforms cache entry"; end if;
     ok, fs := HNFFormsForModel(N, C, fs_full);
@@ -115,7 +146,6 @@ function CertifyLevel(N, C, special, pts)
         return "FAIL", Sprintf("%o points found, fewer than the %o special points", #pts, special);
     end if;
 
-    rats := [[Rationals() | a : a in v] : v in pts];
     cusp := [Rationals() | Coefficient(f, 1) : f in fs];
     cusp_idx := [j : j in [1..#rats] | Rank(Matrix([rats[j], cusp])) eq 1];
     if #cusp_idx ne 1 then
@@ -163,9 +193,16 @@ for s in ["OK", "FAIL", "SKIP"] do counts[s] := 0; end for;
 
 procedure RunGenus(g, models, path, ~counts)
     printf "\n===== genus %o (%o) =====\n", g, path;
-    for r in ReadSearchResults(path) do
+    records := ReadSearchResults(path);
+    levels := [r[1] : r in records];
+    error if #levels ne #Set(levels),
+        Sprintf("%o lists levels %o more than once", path,
+            {N : N in levels | #[M : M in levels | M eq N] gt 1});
+    error if Set(levels) ne Keys(models),
+        Sprintf("%o does not search every genus %o level: levels %o are missing, levels %o are extra",
+            path, g, Keys(models) diff Set(levels), Set(levels) diff Keys(models));
+    for r in records do
         N, special, pts := Explode(r);
-        error if not IsDefined(models, N), Sprintf("level %o is not in the genus %o models", N, g);
         t0 := Cputime();
         status, msg := CertifyLevel(N, models[N]`curve, special, pts);
         counts[status] +:= 1;
@@ -184,9 +221,12 @@ RunGenus(6, models, "data/certificates/pointsearch_g6_B1e6.jsonl", ~counts);
 load "data/genus7_models.m";
 RunGenus(7, models, "data/certificates/pointsearch_g7_B1e6.jsonl", ~counts);
 
-printf "\n%o levels: %o proved, %o failed, %o skipped\n",
-    counts["OK"] + counts["FAIL"] + counts["SKIP"], counts["OK"], counts["FAIL"], counts["SKIP"];
-if counts["FAIL"] gt 0 then
+total := counts["OK"] + counts["FAIL"] + counts["SKIP"];
+complete := counts["OK"] eq total;
+printf "\n%o levels: %o proved, %o failed, %o skipped%o\n",
+    total, counts["OK"], counts["FAIL"], counts["SKIP"],
+    complete select "" else "; INCOMPLETE, not every level is proved";
+if not complete then
     exit 1;
 end if;
 quit;

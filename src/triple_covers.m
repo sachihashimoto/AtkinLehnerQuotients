@@ -15,8 +15,8 @@
 //                    proof that a place of X is CM of discriminant D; the
 //                    fiber functions call it on every numerical match
 //                CertifyTripleCoverMap(pi, X, E, fs, M, c)   exact proof that
-//                    pi is the degree-3 cover with pullback differential c*h;
-//                    run over every cached map by
+//                    pi is the degree-3 cover with pullback differential c*h
+//                    that sends the cusp to O; run over every cached map by
 //                    scripts/certify_triple_cover_maps.m
 //
 // Load this file directly; it loads src/AtkinLehner.m itself.
@@ -205,12 +205,20 @@ end procedure;
 //      holomorphic differential (pi is a morphism, since X is smooth), so both
 //      sides are weight 2 cusp forms on Gamma_0(M), and agreement through the
 //      Sturm bound proves them equal.
+//   4. pi(cusp) = O.  The coordinate series below are expansions in q, a local
+//      parameter at the cusp of X_0(M), and at q = 0 they give the cusp of X
+//      ((a_1(f_1) : ... : a_1(f_g)) on a canonical model).  So pi(cusp) is the
+//      vector of leading coefficients of pi's polynomials evaluated at those
+//      series, an exact computation even when every polynomial vanishes at
+//      the cusp.
 //
 // Two maps with the same pullback differential differ by a translation of E,
-// so 3 fixes the fibers of pi.  The q-expansions of the coordinates are those
-// of fs (x = f_(g-1)/f_g and y = D(x)/f_g on a hyperelliptic model), so the
-// check relies on X being the model those forms satisfy, which
-// StarModelWithForms certifies by its own Sturm-bound check.
+// so 3 fixes pi up to translation and 4 fixes the translation.  CuspFiber and
+// the fiber tables take the fiber over O to be the cusp fiber, so they need 4.
+// The q-expansions of the coordinates are those of fs (x = f_(g-1)/f_g and
+// y = D(x)/f_g on a hyperelliptic model), so the check relies on X being the
+// model those forms satisfy, which StarModelWithForms certifies by its own
+// Sturm-bound check.
 //
 // Returns ok and, when ok is false, a reason naming the failed step.
 // ---------------------------------------------------------------------------
@@ -251,6 +259,16 @@ function CertifyTripleCoverMap(pi, X, E, fs, M, c : expected_deg := 3)
     if Valuation(delta) le B then
         return false, Sprintf("M = %o: pullback differs from c*h at q^%o (Sturm bound %o)",
             M, Valuation(delta), B);
+    end if;
+
+    v := Min([Valuation(s) : s in vals]);
+    if exists{s : s in vals | AbsolutePrecision(s) le v} then
+        return false, Sprintf("M = %o: the image of the cusp is not determined by the known terms", M);
+    end if;
+    cusp_image := [Coefficient(s, v) : s in vals];
+    if cusp_image[1] ne 0 or cusp_image[3] ne 0 then
+        return false, Sprintf("M = %o: pi maps the cusp to %o, not to O; pi is off by a translation of %o",
+            M, E ! cusp_image, CremonaReference(E));
     end if;
     return true, "";
 end function;
