@@ -13,7 +13,8 @@
 //   4. End-to-end known answer on M=286 -> 143a1 (the examples/X0star286.m
 //      example): degree 3, c=1, E=143a1, X isomorphic to the known model of
 //      X_0(286)*, D=-39 fiber third point = the exceptional point
-//      (5/2 : -143/16 : 1), D=-55 fiber third point = the cusp.
+//      (5/2 : -143/16 : 1), D=-55 fiber third point = the cusp; IsCuspExactly,
+//      and the special_fiber divisor test of ExceptionalFiberRows.
 
 load "src/triple_covers.m";
 load "tests/assertions.m";
@@ -116,6 +117,25 @@ if #res55 eq 1 then
     AssertEqual(~results, res55[1][4], "cusp",
         "D=-55: third point labelled cusp");
 end if;
+
+// The cusp of this model is (1 : -1/2 : 0), the third point of the D = -55
+// fiber above.
+AssertEqual(~results, IsCuspExactly(X, Sstar, X ! [1, -1/2, 0]), true,
+    "M=286: IsCuspExactly accepts the cusp (1 : -1/2 : 0)");
+AssertEqual(~results, IsCuspExactly(X, Sstar, X ! [5/2, -143/16, 1]), false,
+    "M=286: IsCuspExactly rejects the exceptional point (5/2 : -143/16 : 1)");
+
+// special_fiber (row field 11) is the divisor test pi^*(pi(x)) = x + D with D
+// special. For (5/2 : -143/16 : 1), D is the disc -39 CM pair; for
+// (5/2 : 143/16 : 1), D is a quadratic pair that is not CM.
+rows286 := ExceptionalFiberRows(286, "143a1" : B := 1000, known_discs := [-39], discover := false);
+AssertEqual(~results, Sort([r[5] : r in rows286]), ["(5/2 : -143/16 : 1)", "(5/2 : 143/16 : 1)"],
+    "M=286 -> 143a1: one fiber row per exceptional point");
+for r in rows286 do
+    want := r[5] eq "(5/2 : -143/16 : 1)";
+    AssertEqual(~results, <r[11], r[12]>, <want, want>,
+        Sprintf("M=286 -> 143a1, %o: special_fiber and special_fiber_proved", r[5]));
+end for;
 
 printf "\n=== 5. PlaceIsProvedCM on a canonical model: quadratic CM pairs at N = 311 ===\n";
 // ---------------------------------------------------------------------------

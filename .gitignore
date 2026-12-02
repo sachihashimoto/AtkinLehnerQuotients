@@ -10,3 +10,19 @@ tests/logs/
 
 # Local agent/tool state, not part of the project.
 .claude/
+
+# Private working material: proof notes, paper drafts at the root, talks and
+# review transcripts.  The repository is public; none of this belongs in it.
+notes/
+talks/
+docs/superpowers/
+/*.tex
+/*.pdf
+
+# LaTeX build products.
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+/*.log
+/*.out
