@@ -49,7 +49,7 @@ for N in [137, 311, 178] do
 end for;
 
 printf "\n=== Rational CM points are proved, level by level ===\n";
-proved_orders := {Integers()|};
+direct := AssociativeArray();   // <N, D> -> <e, proved by CertifyRationalCMPoint>
 for N in [137, 311, 178] do
     rats, X, fs := point_search_X0Nstar(N, 1000);
     discs := Keys(RationalCMDiscs(N));
@@ -79,7 +79,7 @@ for N in [137, 311, 178] do
             a := [Integers()!(den*c) : c in P]; a := [c div GCD(a) : c in a];
             AssertEqual(~results, ok and forall{i : i in [1..#a] | Abs(a[i]) le hb[i]}, true,
                 Sprintf("N=%o D=%o orbit %o: coordinates %o within proved bounds %o", N, d, k, a, hb));
-            if CertifyRationalCMPoint(N, fs, Cs, P, forms[k], e) then Include(~proved_orders, e); end if;
+            if k eq 1 then direct[<N, d>] := <e, CertifyRationalCMPoint(N, fs, Cs, P, forms[k], e)>; end if;
         end for;
     end for;
 
@@ -95,10 +95,12 @@ for N in [137, 311, 178] do
         [j : j in [1..#rats] | j notin proved];
 end for;
 
-// The constant N^e grows with the elliptic order e, so check that a direct
-// CertifyRationalCMPoint call succeeds at some e >= 2 on a canonical model.
-AssertEqual(~results, exists{e : e in proved_orders | e ge 2}, true,
-    Sprintf("N=137, 311, 178: CertifyRationalCMPoint proves a point with e >= 2 (orders proved: %o)", proved_orders));
+// The constant N^e grows with the elliptic order e, so check direct
+// CertifyRationalCMPoint proofs at elliptic points of order 2 and 4.
+for t in [<137, -4, 2>, <178, -8, 2>, <178, -4, 4>] do
+    AssertEqual(~results, IsDefined(direct, <t[1], t[2]>) select direct[<t[1], t[2]>] else <0, false>, <t[3], true>,
+        Sprintf("N=%o D=%o: CertifyRationalCMPoint proves the point, elliptic order %o", t[1], t[2], t[3]));
+end for;
 
 printf "\n=== A plane through a conjugate pair (N=311, D=-123) ===\n";
 N := 311;
