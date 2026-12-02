@@ -22,6 +22,8 @@ magma -b key:=value <file.m>           # script parameters arrive as STRINGS
 magma -b g:=7 scripts/gen_genus_models.m              # also eval_prec:=; default gs = [5,6]
 magma -b caseidx:=5 scripts/run_triple_covers.m       # also bigB:= fibersearch:= ramified:= cuspfiber:=
 magma -b fast:=1 scripts/make_exceptional_table.m     # also discover:=1, only_cm:=0
+magma -b levels:=286 scripts/certify_deg2_cm_fibers.m # also log:=; no levels:= runs all 49 covers
+magma -b levels:=285 scripts/certify_rational_special_fibers.m # likewise
 magma -b B:=100000 shard:=1 nshards:=8 scripts/pointsearch_g8.m
 bash scripts/run_pointsearch_g8.sh                    # 8 shards in parallel, then concatenates
 ```
@@ -31,11 +33,12 @@ Most scripts end in `quit;`/`exit;`, so they are batch-only; `certify_committed_
 do not and can also be `load`ed in a session.
 
 - `load "src/AtkinLehner.m";` pulls in `QuadraticPoints/models_and_maps.m` plus
-  12 of the 14 src modules, in dependency order. Each header says whether the
+  12 of the 15 src modules, in dependency order. Each header says whether the
   module is loadable standalone: most are not, but `cm_points.m`, `cm_orders.m`
   and `cm_numerics.m` are self-contained (`tests/test_cm_points.m` loads
   `cm_points.m` directly).
 - `src/triple_covers.m` loads `AtkinLehner.m` itself — load it *instead*, not after.
+  `src/cm_fiber_certify.m` likewise loads `triple_covers.m` itself.
 - `src/hnf_canonical.m` is not in the chain: load it *after* `AtkinLehner.m`, so
   `all_diag_basis` and `modelsX0Nstar.m`'s helpers are already declared.
 - Script parameters are checked with `assigned x` and are strings, so they need
@@ -78,13 +81,19 @@ casually: `--slow` is ~55 min, dominated by `test_311_jmap`.
   Atkin-Lehner orbit of tau (paper appendix: Proposition prop:algebraic, Theorem
   thm:cmpoints, Remark rem:ellipticpoints), that a CM point lies off a
   hypersurface (`CertifyNonvanishingAtCM`), and that points lie on no common
-  hyperplane (`CertifyNoCommonHyperplane`); out-of-chain `triple_covers.m` and
-  `hnf_canonical.m`.
+  hyperplane (`CertifyNoCommonHyperplane`); out-of-chain `triple_covers.m`,
+  `cm_fiber_certify.m` (proof, for each degree-2 CM pair {P, P'} and triple cover
+  pi, that pi(P) != pi(P') or that the pair lies in an exactly computed fiber
+  over a rational point; and, for each rational special point y, the exact
+  fiber pi^*(pi(y)) with its other points classified) and `hnf_canonical.m`.
 - `scripts/` — `gen_genus_models.m` (regenerates `data/genus<g>_models.m`),
   `certify_committed_models.m`, `certify_triple_cover_maps.m` (exact check of
   every cached triple-cover map), `certify_special_points.m` (proves which
   points of the height-10^6 search in genus 3 to 7 are special),
-  `classify_triple_covers.m` (writes
+  `certify_deg2_cm_fibers.m` and `certify_rational_special_fibers.m` (run
+  `cm_fiber_certify.m` over all 49 covers, write
+  `data/certificates/deg2_cm_fibers.log` and
+  `data/certificates/rational_special_fibers.log`), `classify_triple_covers.m` (writes
   `data/triple_cover_classification.txt`), `run_triple_covers.m`,
   `make_exceptional_table.m`, `make_plane_multiplicity_table.m`,
   `pointsearch_examples.m`, `pointsearch_g8.m` + `run_pointsearch_g8.sh`,
