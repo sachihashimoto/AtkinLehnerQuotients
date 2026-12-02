@@ -5,7 +5,8 @@ For every squarefree N allowed by Lemma [lem:supersingularbd], every d | N and e
 level d with all Atkin-Lehner eigenvalues +1, compute |C| = #{ phi_d(w_n oo) : n | d } in E_f[2].
 Expected: c != 0 exactly for the Cremona classes 65a, 185c, 265a, 481a.
 
-Usage: python3 c_obstruction_check.py ECDATA_DIR        (same data and requirements as the other two scripts)
+Usage, from the repo root:
+       python3 scripts/c_obstruction_check.py ECDATA_DIR     (same data and requirements as the other two scripts)
 """
 import sys
 from isogeny_height_check import *

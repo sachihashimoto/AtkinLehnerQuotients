@@ -43,12 +43,13 @@ function TripleCoverCandidateLevels()
     return Sort([M : M in cands | M ge 11]);
 end function;
 
-// Necessary conditions on delta_f (it must divide 3|C|) from cheap exact data only, so the
+// Necessary conditions on delta_f from cheap exact data only, so the
 // modular-symbols computation of C is skipped for nearly every class.  |C|
 // divides #E(Q)[2] and is 1, 2 or 4; delta_f = |C| * ModularDegree / 2^omega.
+// A cover needs delta_f = 3 when d = N and delta_f * F = 3|C| when d != N
+// (F a positive integer), so in both cases delta_f divides 3|C|.
 // The obstruction lemma gives C = 0 outright when E(Q)[2] = 0, which is the
-// common case.  Neither condition can discard a genuine cover: both are
-// necessary for delta_f in {1,3}.
+// common case.  Neither condition can discard a genuine cover.
 function StarDegreeIsPlausible(E)
     om := #PrimeDivisors(Conductor(E));
     md := ModularDegree(E);
@@ -70,10 +71,10 @@ end function;
 
 // The complete classification.  Returns a sorted list of tuples
 //   <g, N, d, target label, E_f label, |C|, delta_f, factors>
-// The target is E^C_f when d = N and E_f when d != N; each row satisfies
-// delta_f * prod(factors) = 3 if d = N or |C| = 1, and = 3|C| otherwise.
 // where factors is the list of <l, l + 1 + a_l(f)> for l | N/d, and
-// g = GenusStarQuotient(N) >= 2.
+// g = GenusStarQuotient(N) >= 2.  When d = N the cover is pi_f onto
+// E^C_f = E_f/C, of degree delta_f = 3; when d != N it is pi_f' onto E_f, of
+// degree delta_f * prod(factors) / |C| = 3.
 // verbose := true prints sweep progress.
 function ClassifyTripleCovers(: verbose := false)
     delta_cache  := AssociativeArray();   // Cremona label -> delta_f (0 = ruled out)
@@ -125,7 +126,7 @@ function ClassifyTripleCovers(: verbose := false)
                 g := GenusStarQuotient(N);
                 if g lt 2 then continue; end if;
                 // delta_f = 1 means X_0(d)* is the target curve, so d is a
-                // genus-1 star level; delta_f = 3 means it is not.  Independent
+                // genus-1 star level; delta_f > 1 means it is not.  Independent
                 // cross-check of delta_f against a quantity computed a
                 // completely different way.
                 gd := GenusStarQuotient(d);

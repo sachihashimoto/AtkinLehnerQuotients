@@ -1,6 +1,27 @@
+#!/usr/bin/env python3
+"""
+Finds every rational point of height at most B on one committed model of
+X_0(N)*, and proves none is missed. The height of a point is the largest
+absolute value among its coordinates, written as coprime integers. The search
+lifts points mod p to points mod higher powers of p and keeps only lifts that
+can still come from a small integer point (scripts/lattice_search.gp does
+this and its header explains why nothing is missed;
+scripts/certified_point_search.m does the same in Magma).
+
+Entry points:  load_models(path) -> (variable names, {N: (special_points, equations)})
+               run(path, N, p, n, B) -> (special_points, points, classes, vectors tested,
+                                         maximal depth, seconds)
+p is a prime at which the model has no singular point mod p (otherwise run
+raises), and the search starts from points mod p^n; p and n affect running
+time only.  scripts/batch.py runs it over a whole models file.
+
+Needs: cypari.  Reads data/genus<g>_models.m; finds lattice_search.gp next to this file.
+Usage, from the repo root:
+    python3 scripts/run_search.py data/genus5_models.m 157 7 6 1000000
+"""
 import os, re, sys, time
 from cypari import pari
-pari.allocatemem(2*10**9)
+pari.allocatemem(2*10**9, silent=True)     # silent: the size message would go to stdout
 def load_models(path):
     s = open(path).read()
     names = re.search(r'P<([^>]*)>', s).group(1).replace(' ', '').split(',')

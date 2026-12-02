@@ -2,6 +2,7 @@
 //
 // Certified search for the rational points of bounded height on a curve X in P^(g-1) over Q.
 // Magma port of lattice_search.gp, checked against brute force in tests/test_certified_point_search.m.
+// Entry point: CertifiedPointSearch.  Loadable standalone: no dependencies.
 //
 //   pts, info := CertifiedPointSearch(X, p, n, B);
 //
@@ -105,13 +106,16 @@ end function;
 function LiftData(st, P, pk, p, c)
     g := st`g;
     Fv := [Evaluate(f, P) : f in st`F];
-    error if exists{a : a in Fv | a mod pk ne 0}, "LiftData: not a solution mod", pk;
+    error if exists{a : a in Fv | a mod pk ne 0},
+        Sprintf("LiftData: %o is not a solution mod %o", P, pk);
     idx := [i : i in [1..g] | i ne c];
     Jm := Matrix(GF(p), [[Evaluate(st`J[i][j], P) : j in idx] : i in [1..#st`F]]);
     b := Vector(GF(p), [-(a div pk) : a in Fv]);
     ok, x0, K := IsConsistent(Transpose(Jm), b);          // x0 * Jm^t = b
-    error if not ok, "LiftData: no lift (inconsistent system)";
-    error if Dimension(K) ne 1, "LiftData: kernel of dimension", Dimension(K);
+    error if not ok,
+        Sprintf("LiftData: %o mod %o has no lift mod %o (inconsistent system)", P, pk, pk * p);
+    error if Dimension(K) ne 1,
+        Sprintf("LiftData: kernel of dimension %o at %o mod %o, expected 1 (p = %o)", Dimension(K), P, pk, p);
     return [Integers() ! a : a in Eltseq(x0)], [Integers() ! a : a in Eltseq(Basis(K)[1])], idx;
 end function;
 
