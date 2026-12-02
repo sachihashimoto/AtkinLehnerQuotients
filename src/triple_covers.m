@@ -479,8 +479,9 @@ end function;
 // Main constructor.
 // ---------------------------------------------------------------------------
 
-// The Cremona-optimal curve of the isogeny class containing E.  ExactModularDegree
-// and StarDegree are only meaningful there, while the label handed to
+// The Cremona-optimal curve of the isogeny class containing E.  StarDegree
+// (through ALTranslations and the torsion check) is only meaningful there, and
+// ExactModularDegree depends only on the class.  The label handed to
 // BuildTripleCover names E^C_f, which need not be optimal (185c2).
 function OptimalCurveOfClass(E)
     d := Conductor(E);

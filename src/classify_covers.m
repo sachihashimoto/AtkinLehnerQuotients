@@ -43,8 +43,8 @@ function TripleCoverCandidateLevels()
     return Sort([M : M in cands | M ge 11]);
 end function;
 
-// Necessary conditions on delta_f from cheap exact data only, so the
-// modular-symbols computation of C is skipped for nearly every class.  |C|
+// Necessary conditions on delta_f from exact data that do not need C, so the
+// computation of C is skipped for nearly every class.  |C|
 // divides #E(Q)[2] and is 1, 2 or 4; delta_f = |C| * ExactModularDegree / 2^omega.
 // A cover needs delta_f = 3 when d = N and delta_f * F = 3|C| when d != N
 // (F a positive integer), so in both cases delta_f divides 3|C|.
