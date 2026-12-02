@@ -36,7 +36,8 @@ found CM point at discriminant -67
   disc = -27 -> rats[5], (0 : -3 : 1), (CM hyperelliptic)
   disc = -28 -> rats[3], (-1 : -7 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 9 CM labels and the cusp label; the 0 exceptional point(s) are neither cusp nor CM
+Proved: all 9 CM labels and the cusp label; the 0 exceptional point(s) are 
+neither cusp nor CM
 Labelled 10 CM+cusp, 0 exceptional
 found CM point at discriminant -3
 found CM point at discriminant -7
@@ -66,7 +67,8 @@ found CM point at discriminant -67
   disc = -16 -> rats[8], (2 : 3 : 1), (CM hyperelliptic)
   disc = -27 -> rats[3], (0 : -1 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 8 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 8 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
 Labelled 9 CM+cusp, 1 exceptional
   exceptional: rats[10] = (3 : 5 : 2)
 Involution pairs found: 1
@@ -102,13 +104,16 @@ found CM point at discriminant -595
   disc = -16 -> rats[5], (1 : -2 : 1), (CM hyperelliptic)
   disc = -115 -> rats[7], (2 : -5 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 9 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 9 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 10 CM+cusp, 2 exceptional
   exceptional: rats[10] = (3 : 17 : 2)
   exceptional: rats[11] = (-4 : -425 : 3)
 Involution pairs found: 2
-  rats[10] = (3 : 17 : 2) is hyperelliptic involution of rats[9] (CM disc { -51 })
-  rats[11] = (-4 : -425 : 3) is hyperelliptic involution of rats[12] (CM disc { -595 })
+  rats[10] = (3 : 17 : 2) is hyperelliptic involution of rats[9] (CM disc { -51 
+})
+  rats[11] = (-4 : -425 : 3) is hyperelliptic involution of rats[12] (CM disc { 
+-595 })
 All exceptional points explained: true
 found CM point at discriminant -19
 found CM point at discriminant -4
@@ -145,13 +150,16 @@ found CM point at discriminant -123
   disc = -3 -> rats[13], (1 : -143 : 4) (CM hyperelliptic, elliptic order 6)
   disc = -24 -> rats[6], (0 : 3 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 11 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 11 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 12 CM+cusp, 2 exceptional
   exceptional: rats[12] = (3 : 9 : 2)
   exceptional: rats[14] = (1 : 143 : 4)
 Involution pairs found: 2
-  rats[12] = (3 : 9 : 2) is hyperelliptic involution of rats[11] (CM disc { -48 })
-  rats[14] = (1 : 143 : 4) is hyperelliptic involution of rats[13] (CM disc { -3 })
+  rats[12] = (3 : 9 : 2) is hyperelliptic involution of rats[11] (CM disc { -48 
+})
+  rats[14] = (1 : 143 : 4) is hyperelliptic involution of rats[13] (CM disc { -3
+})
 All exceptional points explained: true
 found CM point at discriminant -3
 found CM point at discriminant -27
@@ -180,11 +188,13 @@ found CM point at discriminant -67
   disc = -12 -> rats[5], (1 : -1 : 1), (CM hyperelliptic)
   disc = -27 -> rats[4], (0 : 1 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
 Labelled 7 CM+cusp, 1 exceptional
   exceptional: rats[7] = (3 : -19 : 1)
 Involution pairs found: 1
-  rats[7] = (3 : -19 : 1) is hyperelliptic involution of rats[8] (CM disc { -3 })
+  rats[7] = (3 : -19 : 1) is hyperelliptic involution of rats[8] (CM disc { -3 
+})
 All exceptional points explained: true
 found CM point at discriminant -3
 found CM point at discriminant -43
@@ -216,11 +226,13 @@ found CM point at discriminant -40
   disc = -100 -> rats[9], (2 : -5 : 1), (CM hyperelliptic)
   disc = -40 -> rats[5], (0 : -1 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 10 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 10 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
 Labelled 11 CM+cusp, 1 exceptional
   exceptional: rats[11] = (1 : -5 : 2)
 Involution pairs found: 1
-  rats[11] = (1 : -5 : 2) is hyperelliptic involution of rats[12] (CM disc { -28 })
+  rats[11] = (1 : -5 : 2) is hyperelliptic involution of rats[12] (CM disc { -28
+})
 All exceptional points explained: true
 found CM point at discriminant -4
 found CM point at discriminant -7
@@ -246,7 +258,8 @@ found CM point at discriminant -67
   disc = -8 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
   disc = -28 -> rats[6], (2 : 1 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 5 CM labels and the cusp label; the 0 exceptional point(s) are neither cusp nor CM
+Proved: all 5 CM labels and the cusp label; the 0 exceptional point(s) are 
+neither cusp nor CM
 Labelled 6 CM+cusp, 0 exceptional
 found CM point at discriminant -7
 found CM point at discriminant -8
@@ -270,13 +283,16 @@ found CM point at discriminant -40
   disc = -115 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
   disc = -235 -> rats[5], (2 : -5 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 7 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 7 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 8 CM+cusp, 2 exceptional
   exceptional: rats[7] = (1 : -5 : 2)
   exceptional: rats[10] = (4 : 35 : 3)
 Involution pairs found: 2
-  rats[7] = (1 : -5 : 2) is hyperelliptic involution of rats[8] (CM disc { -40 })
-  rats[10] = (4 : 35 : 3) is hyperelliptic involution of rats[9] (CM disc { -60 })
+  rats[7] = (1 : -5 : 2) is hyperelliptic involution of rats[8] (CM disc { -40 
+})
+  rats[10] = (4 : 35 : 3) is hyperelliptic involution of rats[9] (CM disc { -60 
+})
 All exceptional points explained: true
 found CM point at discriminant -19
 found CM point at discriminant -11
@@ -307,13 +323,16 @@ found CM point at discriminant -36
   disc = -52 -> rats[3], (-1 : -4 : 1), (CM hyperelliptic)
   disc = -100 -> rats[4], (-1 : 4 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 9 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 9 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 10 CM+cusp, 2 exceptional
   exceptional: rats[10] = (3 : 37 : 2)
   exceptional: rats[12] = (2 : 37 : 3)
 Involution pairs found: 2
-  rats[10] = (3 : 37 : 2) is hyperelliptic involution of rats[9] (CM disc { -232 })
-  rats[12] = (2 : 37 : 3) is hyperelliptic involution of rats[11] (CM disc { -4 })
+  rats[10] = (3 : 37 : 2) is hyperelliptic involution of rats[9] (CM disc { -232
+})
+  rats[12] = (2 : 37 : 3) is hyperelliptic involution of rats[11] (CM disc { -4 
+})
 All exceptional points explained: true
 found CM point at discriminant -4
 found CM point at discriminant -12
@@ -346,15 +365,18 @@ found CM point at discriminant -123
   disc = -48 -> rats[4], (-1 : 3 : 1), (CM hyperelliptic)
   disc = -147 -> rats[5], (0 : -2 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 9 CM labels and the cusp label; the 4 exceptional point(s) are neither cusp nor CM
+Proved: all 9 CM labels and the cusp label; the 4 exceptional point(s) are 
+neither cusp nor CM
 Labelled 10 CM+cusp, 4 exceptional
   exceptional: rats[10] = (1 : 3 : 2)
   exceptional: rats[12] = (-7 : 383 : 5)
   exceptional: rats[13] = (7 : -383 : 12)
   exceptional: rats[14] = (7 : 383 : 12)
 Involution pairs found: 2
-  rats[10] = (1 : 3 : 2) is hyperelliptic involution of rats[9] (CM disc { -51 })
-  rats[12] = (-7 : 383 : 5) is hyperelliptic involution of rats[11] (CM disc { -3 })
+  rats[10] = (1 : 3 : 2) is hyperelliptic involution of rats[9] (CM disc { -51 
+})
+  rats[12] = (-7 : 383 : 5) is hyperelliptic involution of rats[11] (CM disc { 
+-3 })
 All exceptional points explained: false
 found CM point at discriminant -3
 found CM point at discriminant -8
@@ -379,12 +401,14 @@ found CM point at discriminant -91
   disc = -19 -> rats[4], (0 : 1 : 1) (CM hyperelliptic, elliptic order 2)
   disc = -27 -> rats[3], (0 : -1 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 5 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 5 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 6 CM+cusp, 2 exceptional
   exceptional: rats[2] = (1 : 1 : 0)
   exceptional: rats[8] = (3 : 83 : 5)
 Involution pairs found: 2
-  rats[2] = (1 : 1 : 0) and rats[1] = (1 : -1 : 0) are a hyperelliptic involution pair
+  rats[2] = (1 : 1 : 0) and rats[1] = (1 : -1 : 0) are a hyperelliptic 
+involution pair
   rats[8] = (3 : 83 : 5) is hyperelliptic involution of rats[7] (CM disc { -3 })
 All exceptional points explained: true
 found CM point at discriminant -19
@@ -412,11 +436,13 @@ found CM point at discriminant -72
   disc = -52 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
   disc = -28 -> rats[8], (1 : 1 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 8 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 8 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
 Labelled 9 CM+cusp, 1 exceptional
   exceptional: rats[9] = (-1 : -7 : 2)
 Involution pairs found: 1
-  rats[9] = (-1 : -7 : 2) is hyperelliptic involution of rats[10] (CM disc { -72 })
+  rats[9] = (-1 : -7 : 2) is hyperelliptic involution of rats[10] (CM disc { -72
+})
 All exceptional points explained: true
 found CM point at discriminant -7
 found CM point at discriminant -8
@@ -448,7 +474,8 @@ found CM point at discriminant -36
   disc = -72 -> rats[8], (1 : 3 : 1), (CM hyperelliptic)
   disc = -16 -> rats[5], (0 : -1 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 9 CM labels and the cusp label; the 0 exceptional point(s) are neither cusp nor CM
+Proved: all 9 CM labels and the cusp label; the 0 exceptional point(s) are 
+neither cusp nor CM
 Labelled 10 CM+cusp, 0 exceptional
 found CM point at discriminant -4
 found CM point at discriminant -8
@@ -482,13 +509,16 @@ found CM point at discriminant -1848
   disc = -84 -> rats[7], (2 : 0 : 1), (CM hyperelliptic)
   disc = -28 -> rats[6], (1 : 4 : 1) (CM hyperelliptic, elliptic order 2)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 10 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 10 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 11 CM+cusp, 2 exceptional
   exceptional: rats[8] = (-3 : -77 : 2)
   exceptional: rats[10] = (-1 : -56 : 3)
 Involution pairs found: 2
-  rats[8] = (-3 : -77 : 2) is hyperelliptic involution of rats[9] (CM disc { -1540 })
-  rats[10] = (-1 : -56 : 3) is hyperelliptic involution of rats[11] (CM disc { -112 })
+  rats[8] = (-3 : -77 : 2) is hyperelliptic involution of rats[9] (CM disc { 
+-1540 })
+  rats[10] = (-1 : -56 : 3) is hyperelliptic involution of rats[11] (CM disc { 
+-112 })
 All exceptional points explained: true
 found CM point at discriminant -7
 found CM point at discriminant -28
@@ -504,9 +534,11 @@ N = 154: 13 rational points, 2 exceptional, labels proved
   Aut_Q = C2, 0 involution(s) with genus 1 quotient
 
   ---- triple cover X_0(154)* -> 77a1 ----
-M = 154, d = 77: E^C_f = 77a1 (E_f = 77a1), delta_f = 1, factors [ <2, 3> ], expected degree 3
-[BuildTripleCover] building model of X_0(154)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 154
-done (0.080 s)
+M = 154, d = 77: E^C_f = 77a1 (E_f = 77a1), delta_f = 1, factors [ <2, 3> ], 
+expected degree 3
+[BuildTripleCover] building model of X_0(154)* (eval_prec = 400, cached if 
+available)... [cache] loaded 3000-term star forms for level 154
+done (0.040 s)
 [cache] loaded triple-cover map for (M=154, 77a1)
 found 13 small rational points on X_0(154)* (bound 10000)
 found CM point at discriminant -7
@@ -532,26 +564,37 @@ labeling the rational points:
   disc = -84 -> rats[7], (2 : 0 : 1), (CM hyperelliptic)
   disc = -28 -> rats[6], (1 : 4 : 1) (CM hyperelliptic, elliptic order 2)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 10 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 10 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 11 CM+cusp, 2 exceptional
   exceptional: rats[8] = (-3 : -77 : 2)
   exceptional: rats[10] = (-1 : -56 : 3)
 Involution pairs found: 2
-  rats[8] = (-3 : -77 : 2) is hyperelliptic involution of rats[9] (CM disc { -1540 })
-  rats[10] = (-1 : -56 : 3) is hyperelliptic involution of rats[11] (CM disc { -112 })
+  rats[8] = (-3 : -77 : 2) is hyperelliptic involution of rats[9] (CM disc { 
+-1540 })
+  rats[10] = (-1 : -56 : 3) is hyperelliptic involution of rats[11] (CM disc { 
+-112 })
 All exceptional points explained: true
 X_0(154)*: 2 exceptional point(s)
-  candidate quadratic-CM discs (known + degree-2 list): [ -55, -63, -68, -220, -252, -264, -292, -308, -420, -448, -616, -868, -952, -1672, -2772, -8008, -8932 ]
+  candidate quadratic-CM discs (known + degree-2 list): [ -55, -63, -68, -220, 
+-252, -264, -292, -308, -420, -448, -616, -868, -952, -1672, -2772, -8008, -8932
+]
   exceptional (-3 : -77 : 2) |--> Q = (1/4 : 3/8 : 1); analyzing fiber...
     CM partners proved for discs [ -63 ] of [ -63 ]
-  exceptional (-1 : -56 : 3) |--> Q = (-26/225 : -1243/3375 : 1); analyzing fiber...
-  (-3 : -77 : 2): fiber x + quadratic CM pair of disc -63 over Number Field with defining polynomial x^2 + x - 5 over the Rational Field; special_fiber true
-  (-1 : -56 : 3): fiber x + quadratic pair over Number Field with defining polynomial x^2 - 44/5*x + 52/5 over the Rational Field, NOT CM; special_fiber false
+  exceptional (-1 : -56 : 3) |--> Q = (-26/225 : -1243/3375 : 1); analyzing 
+fiber...
+  (-3 : -77 : 2): fiber x + quadratic CM pair of disc -63 over Number Field with
+defining polynomial $.1^2 + $.1 - 5 over the Rational Field; special_fiber true
+  (-1 : -56 : 3): fiber x + quadratic pair over Number Field with defining 
+polynomial $.1^2 - 44/5*$.1 + 52/5 over the Rational Field, NOT CM; 
+special_fiber false
 
   ---- triple cover X_0(154)* -> 154a1 ----
-M = 154, d = 154: E^C_f = 154a1 (E_f = 154a1), delta_f = 3, factors [], expected degree 3
-[BuildTripleCover] building model of X_0(154)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 154
-done (0.070 s)
+M = 154, d = 154: E^C_f = 154a1 (E_f = 154a1), delta_f = 3, factors [], expected
+degree 3
+[BuildTripleCover] building model of X_0(154)* (eval_prec = 400, cached if 
+available)... [cache] loaded 3000-term star forms for level 154
+done (0.040 s)
 [cache] loaded triple-cover map for (M=154, 154a1)
 found 13 small rational points on X_0(154)* (bound 10000)
 found CM point at discriminant -7
@@ -577,21 +620,28 @@ labeling the rational points:
   disc = -84 -> rats[7], (2 : 0 : 1), (CM hyperelliptic)
   disc = -28 -> rats[6], (1 : 4 : 1) (CM hyperelliptic, elliptic order 2)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 10 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 10 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 11 CM+cusp, 2 exceptional
   exceptional: rats[8] = (-3 : -77 : 2)
   exceptional: rats[10] = (-1 : -56 : 3)
 Involution pairs found: 2
-  rats[8] = (-3 : -77 : 2) is hyperelliptic involution of rats[9] (CM disc { -1540 })
-  rats[10] = (-1 : -56 : 3) is hyperelliptic involution of rats[11] (CM disc { -112 })
+  rats[8] = (-3 : -77 : 2) is hyperelliptic involution of rats[9] (CM disc { 
+-1540 })
+  rats[10] = (-1 : -56 : 3) is hyperelliptic involution of rats[11] (CM disc { 
+-112 })
 All exceptional points explained: true
 X_0(154)*: 2 exceptional point(s)
-  candidate quadratic-CM discs (known + degree-2 list): [ -55, -63, -68, -220, -252, -264, -292, -308, -420, -448, -616, -868, -952, -1672, -2772, -8008, -8932 ]
+  candidate quadratic-CM discs (known + degree-2 list): [ -55, -63, -68, -220, 
+-252, -264, -292, -308, -420, -448, -616, -868, -952, -1672, -2772, -8008, -8932
+]
   exceptional (-3 : -77 : 2) |--> Q = (-13/4 : -75/8 : 1); analyzing fiber...
   exceptional (-1 : -56 : 3) |--> Q = (-5/9 : 256/27 : 1); analyzing fiber...
     CM partners proved for discs [ -28 ] of [ -28 ]
-  (-3 : -77 : 2): fiber x + quadratic pair over Number Field with defining polynomial x^2 + x + 3 over the Rational Field, NOT CM; special_fiber false
-  (-1 : -56 : 3): fiber x + rational point (1 : 4 : 1) [CM disc -28], mult 2; special_fiber true
+  (-3 : -77 : 2): fiber x + quadratic pair over Number Field with defining 
+polynomial $.1^2 + $.1 + 3 over the Rational Field, NOT CM; special_fiber false
+  (-1 : -56 : 3): fiber x + rational point (1 : 4 : 1) [CM disc -28], mult 2; 
+special_fiber true
 [cache] loaded 3000-term star forms for level 158
 found CM point at discriminant -7
 found CM point at discriminant -28
@@ -606,11 +656,13 @@ found CM point at discriminant -24
   disc = -12 -> rats[3], (0 : -1 : 1), (CM hyperelliptic)
   disc = -28 -> rats[8], (1 : 1 : 2), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
 Labelled 7 CM+cusp, 1 exceptional
   exceptional: rats[7] = (1 : -1 : 2)
 Involution pairs found: 1
-  rats[7] = (1 : -1 : 2) is hyperelliptic involution of rats[8] (CM disc { -28 })
+  rats[7] = (1 : -1 : 2) is hyperelliptic involution of rats[8] (CM disc { -28 
+})
 All exceptional points explained: true
 found CM point at discriminant -7
 found CM point at discriminant -28
@@ -636,13 +688,16 @@ found CM point at discriminant -483
   disc = -115 -> rats[5], (1 : -1 : 1), (CM hyperelliptic)
   disc = -28 -> rats[9], (-1 : -209 : 4) (CM hyperelliptic, elliptic order 2)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 7 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 7 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 8 CM+cusp, 2 exceptional
   exceptional: rats[7] = (-1 : -35 : 2)
   exceptional: rats[10] = (-1 : 209 : 4)
 Involution pairs found: 2
-  rats[7] = (-1 : -35 : 2) is hyperelliptic involution of rats[8] (CM disc { -112 })
-  rats[10] = (-1 : 209 : 4) is hyperelliptic involution of rats[9] (CM disc { -28 })
+  rats[7] = (-1 : -35 : 2) is hyperelliptic involution of rats[8] (CM disc { 
+-112 })
+  rats[10] = (-1 : 209 : 4) is hyperelliptic involution of rats[9] (CM disc { 
+-28 })
 All exceptional points explained: true
 found CM point at discriminant -19
 found CM point at discriminant -7
@@ -675,15 +730,19 @@ found CM point at discriminant -1155
   disc = -24 -> rats[5], (1 : 0 : 1), (CM hyperelliptic)
   disc = -99 -> rats[11], (2 : -55 : 3), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 10 CM labels and the cusp label; the 3 exceptional point(s) are neither cusp nor CM
+Proved: all 10 CM labels and the cusp label; the 3 exceptional point(s) are 
+neither cusp nor CM
 Labelled 11 CM+cusp, 3 exceptional
   exceptional: rats[8] = (-1 : -15 : 2)
   exceptional: rats[12] = (2 : 55 : 3)
   exceptional: rats[14] = (5 : 99 : 2)
 Involution pairs found: 3
-  rats[8] = (-1 : -15 : 2) is hyperelliptic involution of rats[9] (CM disc { -120 })
-  rats[12] = (2 : 55 : 3) is hyperelliptic involution of rats[11] (CM disc { -99 })
-  rats[14] = (5 : 99 : 2) is hyperelliptic involution of rats[13] (CM disc { -1320 })
+  rats[8] = (-1 : -15 : 2) is hyperelliptic involution of rats[9] (CM disc { 
+-120 })
+  rats[12] = (2 : 55 : 3) is hyperelliptic involution of rats[11] (CM disc { -99
+})
+  rats[14] = (5 : 99 : 2) is hyperelliptic involution of rats[13] (CM disc { 
+-1320 })
 All exceptional points explained: true
 found CM point at discriminant -11
 found CM point at discriminant -51
@@ -713,13 +772,16 @@ found CM point at discriminant -72
   disc = -72 -> rats[9], (-1 : -10 : 3), (CM hyperelliptic)
   disc = -52 -> rats[3], (0 : -1 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 7 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 7 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 8 CM+cusp, 2 exceptional
   exceptional: rats[8] = (-3 : 10 : 1)
   exceptional: rats[10] = (-1 : 10 : 3)
 Involution pairs found: 2
-  rats[8] = (-3 : 10 : 1) is hyperelliptic involution of rats[7] (CM disc { -232 })
-  rats[10] = (-1 : 10 : 3) is hyperelliptic involution of rats[9] (CM disc { -72 })
+  rats[8] = (-3 : 10 : 1) is hyperelliptic involution of rats[7] (CM disc { -232
+})
+  rats[10] = (-1 : 10 : 3) is hyperelliptic involution of rats[9] (CM disc { -72
+})
 All exceptional points explained: true
 found CM point at discriminant -8
 found CM point at discriminant -88
@@ -738,7 +800,8 @@ found CM point at discriminant -67
   disc = -43 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
   disc = -163 -> rats[4], (-1 : 1 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 3 CM labels and the cusp label; the 0 exceptional point(s) are neither cusp nor CM
+Proved: all 3 CM labels and the cusp label; the 0 exceptional point(s) are 
+neither cusp nor CM
 Labelled 4 CM+cusp, 0 exceptional
 found CM point at discriminant -43
 found CM point at discriminant -163
@@ -764,13 +827,16 @@ found CM point at discriminant -120
   disc = -16 -> rats[3], (-1 : -2 : 1), (CM hyperelliptic)
   disc = -280 -> rats[7], (2 : -5 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 9 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 9 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 10 CM+cusp, 2 exceptional
   exceptional: rats[10] = (-1 : 5 : 2)
   exceptional: rats[11] = (5 : -38 : 3)
 Involution pairs found: 2
-  rats[10] = (-1 : 5 : 2) is hyperelliptic involution of rats[9] (CM disc { -120 })
-  rats[11] = (5 : -38 : 3) is hyperelliptic involution of rats[12] (CM disc { -4 })
+  rats[10] = (-1 : 5 : 2) is hyperelliptic involution of rats[9] (CM disc { -120
+})
+  rats[11] = (5 : -38 : 3) is hyperelliptic involution of rats[12] (CM disc { -4
+})
 All exceptional points explained: true
 found CM point at discriminant -4
 found CM point at discriminant -16
@@ -793,11 +859,13 @@ found CM point at discriminant -24
   disc = -11 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
   disc = -8 -> rats[4], (0 : 1 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 4 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 4 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
 Labelled 5 CM+cusp, 1 exceptional
   exceptional: rats[6] = (3 : 17 : 2)
 Involution pairs found: 1
-  rats[6] = (3 : 17 : 2) is hyperelliptic involution of rats[5] (CM disc { -267 })
+  rats[6] = (3 : 17 : 2) is hyperelliptic involution of rats[5] (CM disc { -267 
+})
 All exceptional points explained: true
 found CM point at discriminant -8
 found CM point at discriminant -11
@@ -827,15 +895,19 @@ found CM point at discriminant -120
   disc = -48 -> rats[12], (-1/2 : 3/16 : 1), (CM hyperelliptic)
   disc = -24 -> rats[6], (0 : 1/2 : 1) (CM hyperelliptic, elliptic order 2)
   disc = -84 -> rats[3], (-1 : -3/2 : 1), (CM hyperelliptic)
-  disc = -372 -> rats[14], (-4/3 : 143/54 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -372 -> rats[14], (-4/3 : 143/54 : 1) (CM hyperelliptic, elliptic order
+2)
   Cusp -> rats[1] (1 : -1/2 : 0)
-Proved: all 11 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 11 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 12 CM+cusp, 2 exceptional
   exceptional: rats[11] = (-1/2 : -3/16 : 1)
   exceptional: rats[13] = (-4/3 : -143/54 : 1)
 Involution pairs found: 2
-  rats[11] = (-1/2 : -3/16 : 1) is hyperelliptic involution of rats[12] (CM disc { -48 })
-  rats[13] = (-4/3 : -143/54 : 1) is hyperelliptic involution of rats[14] (CM disc { -372 })
+  rats[11] = (-1/2 : -3/16 : 1) is hyperelliptic involution of rats[12] (CM disc
+{ -48 })
+  rats[13] = (-4/3 : -143/54 : 1) is hyperelliptic involution of rats[14] (CM 
+disc { -372 })
 All exceptional points explained: true
 found CM point at discriminant -12
 found CM point at discriminant -48
@@ -860,11 +932,13 @@ found CM point at discriminant -28
   disc = -19 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
   disc = -28 -> rats[6], (2 : 11 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 4 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 4 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
 Labelled 5 CM+cusp, 1 exceptional
   exceptional: rats[5] = (2 : -11 : 1)
 Involution pairs found: 1
-  rats[5] = (2 : -11 : 1) is hyperelliptic involution of rats[6] (CM disc { -28 })
+  rats[5] = (2 : -11 : 1) is hyperelliptic involution of rats[6] (CM disc { -28 
+})
 All exceptional points explained: true
 found CM point at discriminant -19
 found CM point at discriminant -7
@@ -884,7 +958,8 @@ found CM point at discriminant -1435
   disc = -115 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
   disc = -1435 -> rats[6], (-2 : 7 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 5 CM labels and the cusp label; the 0 exceptional point(s) are neither cusp nor CM
+Proved: all 5 CM labels and the cusp label; the 0 exceptional point(s) are 
+neither cusp nor CM
 Labelled 6 CM+cusp, 0 exceptional
 found CM point at discriminant -4
 found CM point at discriminant -16
@@ -906,11 +981,13 @@ found CM point at discriminant -40
   disc = -40 -> rats[5], (0 : -1 : 1), (CM hyperelliptic)
   disc = -20 -> rats[6], (0 : 1 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
 Labelled 7 CM+cusp, 1 exceptional
   exceptional: rats[8] = (1 : 19 : 2)
 Involution pairs found: 1
-  rats[8] = (1 : 19 : 2) is hyperelliptic involution of rats[7] (CM disc { -148 })
+  rats[8] = (1 : 19 : 2) is hyperelliptic involution of rats[7] (CM disc { -148 
+})
 All exceptional points explained: true
 found CM point at discriminant -12
 found CM point at discriminant -88
@@ -930,11 +1007,13 @@ found CM point at discriminant -627
   disc = -8 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
   disc = -19 -> rats[3], (0 : -2 : 1) (CM hyperelliptic, elliptic order 2)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 4 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 4 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
 Labelled 5 CM+cusp, 1 exceptional
   exceptional: rats[5] = (-1 : -19 : 2)
 Involution pairs found: 1
-  rats[5] = (-1 : -19 : 2) is hyperelliptic involution of rats[6] (CM disc { -627 })
+  rats[5] = (-1 : -19 : 2) is hyperelliptic involution of rats[6] (CM disc { 
+-627 })
 All exceptional points explained: true
 found CM point at discriminant -19
 found CM point at discriminant -8
@@ -950,7 +1029,8 @@ found CM point at discriminant -123
   disc = -11 -> rats[4], (1 : 1 : 1), (CM hyperelliptic)
   disc = -51 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 3 CM labels and the cusp label; the 0 exceptional point(s) are neither cusp nor CM
+Proved: all 3 CM labels and the cusp label; the 0 exceptional point(s) are 
+neither cusp nor CM
 Labelled 4 CM+cusp, 0 exceptional
 found CM point at discriminant -11
 found CM point at discriminant -51
@@ -964,13 +1044,16 @@ found CM point at discriminant -115
   disc = -115 -> rats[6], (2 : 10 : 1), (CM hyperelliptic)
   disc = -235 -> rats[3], (1 : -1 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 3 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 3 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 4 CM+cusp, 2 exceptional
   exceptional: rats[2] = (1 : 1 : 0)
   exceptional: rats[5] = (2 : -10 : 1)
 Involution pairs found: 2
-  rats[2] = (1 : 1 : 0) and rats[1] = (1 : -1 : 0) are a hyperelliptic involution pair
-  rats[5] = (2 : -10 : 1) is hyperelliptic involution of rats[6] (CM disc { -115 })
+  rats[2] = (1 : 1 : 0) and rats[1] = (1 : -1 : 0) are a hyperelliptic 
+involution pair
+  rats[5] = (2 : -10 : 1) is hyperelliptic involution of rats[6] (CM disc { -115
+})
 All exceptional points explained: true
 found CM point at discriminant -19
 found CM point at discriminant -235
@@ -987,7 +1070,8 @@ found CM point at discriminant -51
   disc = -51 -> rats[4], (0 : 1 : 1), (CM hyperelliptic)
   disc = -16 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 4 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 4 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
 Labelled 5 CM+cusp, 1 exceptional
   exceptional: rats[5] = (1 : -9 : 2)
 Involution pairs found: 1
@@ -1017,11 +1101,13 @@ found CM point at discriminant -1380
   disc = -20 -> rats[3], (0 : -1/2 : 1) (CM hyperelliptic, elliptic order 2)
   disc = -520 -> rats[5], (1 : -5/2 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1/2 : 0)
-Proved: all 8 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 8 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
 Labelled 9 CM+cusp, 1 exceptional
   exceptional: rats[9] = (3 : -35/2 : 1)
 Involution pairs found: 1
-  rats[9] = (3 : -35/2 : 1) is hyperelliptic involution of rats[10] (CM disc { -180 })
+  rats[9] = (3 : -35/2 : 1) is hyperelliptic involution of rats[10] (CM disc { 
+-180 })
 All exceptional points explained: true
 found CM point at discriminant -15
 found CM point at discriminant -60
@@ -1053,13 +1139,16 @@ found CM point at discriminant -3315
   disc = -15 -> rats[4], (-1 : 2 : 1) (CM hyperelliptic, elliptic order 2)
   disc = -3315 -> rats[8], (-2 : 5 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 9 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 9 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 10 CM+cusp, 2 exceptional
   exceptional: rats[9] = (1 : -5 : 2)
   exceptional: rats[12] = (3 : 38 : 5)
 Involution pairs found: 2
-  rats[9] = (1 : -5 : 2) is hyperelliptic involution of rats[10] (CM disc { -195 })
-  rats[12] = (3 : 38 : 5) is hyperelliptic involution of rats[11] (CM disc { -60 })
+  rats[9] = (1 : -5 : 2) is hyperelliptic involution of rats[10] (CM disc { -195
+})
+  rats[12] = (3 : 38 : 5) is hyperelliptic involution of rats[11] (CM disc { -60
+})
 All exceptional points explained: true
 found CM point at discriminant -51
 found CM point at discriminant -15
@@ -1086,11 +1175,13 @@ found CM point at discriminant -532
   disc = -280 -> rats[5], (0 : -1 : 1), (CM hyperelliptic)
   disc = -84 -> rats[3], (-1 : -1 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
 Labelled 7 CM+cusp, 1 exceptional
   exceptional: rats[7] = (-5 : -83 : 2)
 Involution pairs found: 1
-  rats[7] = (-5 : -83 : 2) is hyperelliptic involution of rats[8] (CM disc { -532 })
+  rats[7] = (-5 : -83 : 2) is hyperelliptic involution of rats[8] (CM disc { 
+-532 })
 All exceptional points explained: true
 found CM point at discriminant -12
 found CM point at discriminant -52
@@ -1114,13 +1205,16 @@ found CM point at discriminant -1995
   disc = -15 -> rats[3], (-1 : -2 : 1) (CM hyperelliptic, elliptic order 2)
   disc = -1995 -> rats[9], (-3/2 : 57/16 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1/2 : 0)
-Proved: all 6 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 6 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 7 CM+cusp, 2 exceptional
   exceptional: rats[6] = (3 : -12 : 1)
   exceptional: rats[8] = (-3/2 : -57/16 : 1)
 Involution pairs found: 2
-  rats[6] = (3 : -12 : 1) is hyperelliptic involution of rats[7] (CM disc { -240 })
-  rats[8] = (-3/2 : -57/16 : 1) is hyperelliptic involution of rats[9] (CM disc { -1995 })
+  rats[6] = (3 : -12 : 1) is hyperelliptic involution of rats[7] (CM disc { -240
+})
+  rats[8] = (-3/2 : -57/16 : 1) is hyperelliptic involution of rats[9] (CM disc 
+{ -1995 })
 All exceptional points explained: true
 found CM point at discriminant -51
 found CM point at discriminant -15
@@ -1132,9 +1226,11 @@ N = 285: 9 rational points, 2 exceptional, labels proved
   Aut_Q = C2, 0 involution(s) with genus 1 quotient
 
   ---- triple cover X_0(285)* -> 57a1 ----
-M = 285, d = 57: E^C_f = 57a1 (E_f = 57a1), delta_f = 1, factors [ <5, 3> ], expected degree 3
-[BuildTripleCover] building model of X_0(285)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 285
-done (0.210 s)
+M = 285, d = 57: E^C_f = 57a1 (E_f = 57a1), delta_f = 1, factors [ <5, 3> ], 
+expected degree 3
+[BuildTripleCover] building model of X_0(285)* (eval_prec = 400, cached if 
+available)... [cache] loaded 3000-term star forms for level 285
+done (0.180 s)
 [cache] loaded triple-cover map for (M=285, 57a1)
 found 9 small rational points on X_0(285)* (bound 10000)
 found CM point at discriminant -51
@@ -1152,26 +1248,37 @@ labeling the rational points:
   disc = -15 -> rats[3], (-1 : -2 : 1) (CM hyperelliptic, elliptic order 2)
   disc = -1995 -> rats[9], (-3/2 : 57/16 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1/2 : 0)
-Proved: all 6 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 6 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 7 CM+cusp, 2 exceptional
   exceptional: rats[6] = (3 : -12 : 1)
   exceptional: rats[8] = (-3/2 : -57/16 : 1)
 Involution pairs found: 2
-  rats[6] = (3 : -12 : 1) is hyperelliptic involution of rats[7] (CM disc { -240 })
-  rats[8] = (-3/2 : -57/16 : 1) is hyperelliptic involution of rats[9] (CM disc { -1995 })
+  rats[6] = (3 : -12 : 1) is hyperelliptic involution of rats[7] (CM disc { -240
+})
+  rats[8] = (-3/2 : -57/16 : 1) is hyperelliptic involution of rats[9] (CM disc 
+{ -1995 })
 All exceptional points explained: true
 X_0(285)*: 2 exceptional point(s)
-  candidate quadratic-CM discs (known + degree-2 list): [ -84, -155, -171, -219, -420, -456, -660, -915, -960, -1155, -1380, -2280, -2451, -8835 ]
-  exceptional (3 : -12 : 1) |--> Q = (995/49 : -30701/343 : 1); analyzing fiber...
+  candidate quadratic-CM discs (known + degree-2 list): [ -84, -155, -171, -219,
+-420, -456, -660, -915, -960, -1155, -1380, -2280, -2451, -8835 ]
+  exceptional (3 : -12 : 1) |--> Q = (995/49 : -30701/343 : 1); analyzing 
+fiber...
   exceptional (-3/2 : -57/16 : 1) |--> Q = (5/4 : -7/8 : 1); analyzing fiber...
     CM partners proved for discs [ -219 ] of [ -219 ]
-  (3 : -12 : 1): fiber x + quadratic pair over Number Field with defining polynomial x^2 - 20/7*x + 16/7 over the Rational Field, NOT CM; special_fiber false
-  (-3/2 : -57/16 : 1): fiber x + quadratic CM pair of disc -219 over Number Field with defining polynomial x^2 + x + 1 over the Rational Field; special_fiber true
+  (3 : -12 : 1): fiber x + quadratic pair over Number Field with defining 
+polynomial $.1^2 - 20/7*$.1 + 16/7 over the Rational Field, NOT CM; 
+special_fiber false
+  (-3/2 : -57/16 : 1): fiber x + quadratic CM pair of disc -219 over Number 
+Field with defining polynomial $.1^2 + $.1 + 1 over the Rational Field; 
+special_fiber true
 
   ---- triple cover X_0(285)* -> 285b1 ----
-M = 285, d = 285: E^C_f = 285b1 (E_f = 285b1), delta_f = 3, factors [], expected degree 3
-[BuildTripleCover] building model of X_0(285)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 285
-done (0.210 s)
+M = 285, d = 285: E^C_f = 285b1 (E_f = 285b1), delta_f = 3, factors [], expected
+degree 3
+[BuildTripleCover] building model of X_0(285)* (eval_prec = 400, cached if 
+available)... [cache] loaded 3000-term star forms for level 285
+done (0.180 s)
 [cache] loaded triple-cover map for (M=285, 285b1)
 found 9 small rational points on X_0(285)* (bound 10000)
 found CM point at discriminant -51
@@ -1189,21 +1296,29 @@ labeling the rational points:
   disc = -15 -> rats[3], (-1 : -2 : 1) (CM hyperelliptic, elliptic order 2)
   disc = -1995 -> rats[9], (-3/2 : 57/16 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1/2 : 0)
-Proved: all 6 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 6 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 7 CM+cusp, 2 exceptional
   exceptional: rats[6] = (3 : -12 : 1)
   exceptional: rats[8] = (-3/2 : -57/16 : 1)
 Involution pairs found: 2
-  rats[6] = (3 : -12 : 1) is hyperelliptic involution of rats[7] (CM disc { -240 })
-  rats[8] = (-3/2 : -57/16 : 1) is hyperelliptic involution of rats[9] (CM disc { -1995 })
+  rats[6] = (3 : -12 : 1) is hyperelliptic involution of rats[7] (CM disc { -240
+})
+  rats[8] = (-3/2 : -57/16 : 1) is hyperelliptic involution of rats[9] (CM disc 
+{ -1995 })
 All exceptional points explained: true
 X_0(285)*: 2 exceptional point(s)
-  candidate quadratic-CM discs (known + degree-2 list): [ -84, -155, -171, -219, -420, -456, -660, -915, -960, -1155, -1380, -2280, -2451, -8835 ]
+  candidate quadratic-CM discs (known + degree-2 list): [ -84, -155, -171, -219,
+-420, -456, -660, -915, -960, -1155, -1380, -2280, -2451, -8835 ]
   exceptional (3 : -12 : 1) |--> Q = (6 : -19 : 1); analyzing fiber...
     CM partners proved for discs [ -15 ] of [ -15 ]
-  exceptional (-3/2 : -57/16 : 1) |--> Q = (27/4 : -179/8 : 1); analyzing fiber...
-  (3 : -12 : 1): fiber x + rational point (-1 : -2 : 1) [CM disc -15], mult 2; special_fiber true
-  (-3/2 : -57/16 : 1): fiber x + quadratic pair over Number Field with defining polynomial x^2 - 5/2*x - 2 over the Rational Field, NOT CM; special_fiber false
+  exceptional (-3/2 : -57/16 : 1) |--> Q = (27/4 : -179/8 : 1); analyzing 
+fiber...
+  (3 : -12 : 1): fiber x + rational point (-1 : -2 : 1) [CM disc -15], mult 2; 
+special_fiber true
+  (-3/2 : -57/16 : 1): fiber x + quadratic pair over Number Field with defining 
+polynomial $.1^2 - 5/2*$.1 - 2 over the Rational Field, NOT CM; special_fiber 
+false
 [cache] loaded 3000-term star forms for level 286
 found CM point at discriminant -88
 found CM point at discriminant -52
@@ -1212,7 +1327,8 @@ found CM point at discriminant -40
   disc = -40 -> rats[2], (1 : 1/2 : 0) (CM hyperelliptic, WPS infinity)
   disc = -52 -> rats[3], (-1 : -2 : 1) (CM hyperelliptic, elliptic order 2)
   Cusp -> rats[1] (1 : -1/2 : 0)
-Proved: all 3 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 3 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 4 CM+cusp, 2 exceptional
   exceptional: rats[5] = (5/2 : -143/16 : 1)
   exceptional: rats[6] = (5/2 : 143/16 : 1)
@@ -1225,9 +1341,11 @@ N = 286: 6 rational points, 2 exceptional, labels proved
   Aut_Q = C2, 0 involution(s) with genus 1 quotient
 
   ---- triple cover X_0(286)* -> 143a1 ----
-M = 286, d = 143: E^C_f = 143a1 (E_f = 143a1), delta_f = 1, factors [ <2, 3> ], expected degree 3
-[BuildTripleCover] building model of X_0(286)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 286
-done (0.220 s)
+M = 286, d = 143: E^C_f = 143a1 (E_f = 143a1), delta_f = 1, factors [ <2, 3> ], 
+expected degree 3
+[BuildTripleCover] building model of X_0(286)* (eval_prec = 400, cached if 
+available)... [cache] loaded 3000-term star forms for level 286
+done (0.140 s)
 [cache] loaded triple-cover map for (M=286, 143a1)
 found 6 small rational points on X_0(286)* (bound 10000)
 found CM point at discriminant -88
@@ -1239,24 +1357,34 @@ labeling the rational points:
   disc = -40 -> rats[2], (1 : 1/2 : 0) (CM hyperelliptic, WPS infinity)
   disc = -52 -> rats[3], (-1 : -2 : 1) (CM hyperelliptic, elliptic order 2)
   Cusp -> rats[1] (1 : -1/2 : 0)
-Proved: all 3 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 3 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 4 CM+cusp, 2 exceptional
   exceptional: rats[5] = (5/2 : -143/16 : 1)
   exceptional: rats[6] = (5/2 : 143/16 : 1)
 Involution pairs found: 0
 All exceptional points explained: false
 X_0(286)*: 2 exceptional point(s)
-  candidate quadratic-CM discs (known + degree-2 list): [ -39, -55, -68, -120, -156, -208, -220, -260, -264, -308, -352, -468, -568, -660, -792, -1716, -1768, -3432, -8008 ]
+  candidate quadratic-CM discs (known + degree-2 list): [ -39, -55, -68, -120, 
+-156, -208, -220, -260, -264, -308, -352, -468, -568, -660, -792, -1716, -1768, 
+-3432, -8008 ]
   exceptional (5/2 : -143/16 : 1) |--> Q = (4 : -7 : 1); analyzing fiber...
     CM partners proved for discs [ -39 ] of [ -39 ]
-  exceptional (5/2 : 143/16 : 1) |--> Q = (29/4 : -147/8 : 1); analyzing fiber...
-  (5/2 : -143/16 : 1): fiber x + quadratic CM pair of disc -39 over Number Field with defining polynomial x^2 - 3*x - 1 over the Rational Field; special_fiber true
-  (5/2 : 143/16 : 1): fiber x + quadratic pair over Number Field with defining polynomial x^2 - 3*x - 1 over the Rational Field, NOT CM; special_fiber false
+  exceptional (5/2 : 143/16 : 1) |--> Q = (29/4 : -147/8 : 1); analyzing 
+fiber...
+  (5/2 : -143/16 : 1): fiber x + quadratic CM pair of disc -39 over Number Field
+with defining polynomial $.1^2 - 3*$.1 - 1 over the Rational Field; 
+special_fiber true
+  (5/2 : 143/16 : 1): fiber x + quadratic pair over Number Field with defining 
+polynomial $.1^2 - 3*$.1 - 1 over the Rational Field, NOT CM; special_fiber 
+false
 
   ---- triple cover X_0(286)* -> 286c1 ----
-M = 286, d = 286: E^C_f = 286c1 (E_f = 286c1), delta_f = 3, factors [], expected degree 3
-[BuildTripleCover] building model of X_0(286)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 286
-done (0.220 s)
+M = 286, d = 286: E^C_f = 286c1 (E_f = 286c1), delta_f = 3, factors [], expected
+degree 3
+[BuildTripleCover] building model of X_0(286)* (eval_prec = 400, cached if 
+available)... [cache] loaded 3000-term star forms for level 286
+done (0.140 s)
 [cache] loaded triple-cover map for (M=286, 286c1)
 found 6 small rational points on X_0(286)* (bound 10000)
 found CM point at discriminant -88
@@ -1268,30 +1396,40 @@ labeling the rational points:
   disc = -40 -> rats[2], (1 : 1/2 : 0) (CM hyperelliptic, WPS infinity)
   disc = -52 -> rats[3], (-1 : -2 : 1) (CM hyperelliptic, elliptic order 2)
   Cusp -> rats[1] (1 : -1/2 : 0)
-Proved: all 3 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Proved: all 3 CM labels and the cusp label; the 2 exceptional point(s) are 
+neither cusp nor CM
 Labelled 4 CM+cusp, 2 exceptional
   exceptional: rats[5] = (5/2 : -143/16 : 1)
   exceptional: rats[6] = (5/2 : 143/16 : 1)
 Involution pairs found: 0
 All exceptional points explained: false
 X_0(286)*: 2 exceptional point(s)
-  candidate quadratic-CM discs (known + degree-2 list): [ -39, -55, -68, -120, -156, -208, -220, -260, -264, -308, -352, -468, -568, -660, -792, -1716, -1768, -3432, -8008 ]
-  exceptional (5/2 : -143/16 : 1) |--> Q = (97/9 : -1042/27 : 1); analyzing fiber...
+  candidate quadratic-CM discs (known + degree-2 list): [ -39, -55, -68, -120, 
+-156, -208, -220, -260, -264, -308, -352, -468, -568, -660, -792, -1716, -1768, 
+-3432, -8008 ]
+  exceptional (5/2 : -143/16 : 1) |--> Q = (97/9 : -1042/27 : 1); analyzing 
+fiber...
   exceptional (5/2 : 143/16 : 1) |--> Q = (15/4 : -37/8 : 1); analyzing fiber...
     CM partners proved for discs [ -220 ] of [ -220 ]
-  (5/2 : -143/16 : 1): fiber x + quadratic pair over Number Field with defining polynomial x^2 - 1/3*x + 1/3 over the Rational Field, NOT CM; special_fiber false
-  (5/2 : 143/16 : 1): fiber x + quadratic CM pair of disc -220 over Number Field with defining polynomial x^2 - 1/3*x + 1/3 over the Rational Field; special_fiber true
+  (5/2 : -143/16 : 1): fiber x + quadratic pair over Number Field with defining 
+polynomial $.1^2 - 1/3*$.1 + 1/3 over the Rational Field, NOT CM; special_fiber 
+false
+  (5/2 : 143/16 : 1): fiber x + quadratic CM pair of disc -220 over Number Field
+with defining polynomial $.1^2 - 1/3*$.1 + 1/3 over the Rational Field; 
+special_fiber true
 [cache] saved 3000-term star forms for level 287
 found CM point at discriminant -91
 found CM point at discriminant -1435
   disc = -91 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
   disc = -1435 -> rats[3], (-2 : -9 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 2 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 2 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
 Labelled 3 CM+cusp, 1 exceptional
   exceptional: rats[4] = (-2 : 9 : 1)
 Involution pairs found: 1
-  rats[4] = (-2 : 9 : 1) is hyperelliptic involution of rats[3] (CM disc { -1435 })
+  rats[4] = (-2 : 9 : 1) is hyperelliptic involution of rats[3] (CM disc { -1435
+})
 All exceptional points explained: true
 found CM point at discriminant -91
 found CM point at discriminant -1435
@@ -1303,11 +1441,13 @@ found CM point at discriminant -91
   disc = -91 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
   disc = -43 -> rats[3], (-1 : -1 : 2), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 2 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 2 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
 Labelled 3 CM+cusp, 1 exceptional
   exceptional: rats[4] = (-1 : 1 : 2)
 Involution pairs found: 1
-  rats[4] = (-1 : 1 : 2) is hyperelliptic involution of rats[3] (CM disc { -43 })
+  rats[4] = (-1 : 1 : 2) is hyperelliptic involution of rats[3] (CM disc { -43 
+})
 All exceptional points explained: true
 found CM point at discriminant -43
 found CM point at discriminant -91
@@ -1321,17 +1461,20 @@ found CM point at discriminant -420
 found CM point at discriminant -1320
 found CM point at discriminant -660
   disc = -24 -> rats[3], (-1 : -2 : 1) (CM hyperelliptic, elliptic order 2)
-  disc = -1320 -> rats[7], (7/8 : -3497/1024 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -1320 -> rats[7], (7/8 : -3497/1024 : 1) (CM hyperelliptic, elliptic 
+order 2)
   disc = -120 -> rats[2], (1 : 1/2 : 0) (CM hyperelliptic, WPS infinity)
   disc = -420 -> rats[5], (0 : -3/2 : 1), (CM hyperelliptic)
   disc = -660 -> rats[4], (-1 : 2 : 1) (CM hyperelliptic, elliptic order 2)
   disc = -84 -> rats[6], (0 : 3/2 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1/2 : 0)
-Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
 Labelled 7 CM+cusp, 1 exceptional
   exceptional: rats[8] = (7/8 : 3497/1024 : 1)
 Involution pairs found: 1
-  rats[8] = (7/8 : 3497/1024 : 1) is hyperelliptic involution of rats[7] (CM disc { -1320 })
+  rats[8] = (7/8 : 3497/1024 : 1) is hyperelliptic involution of rats[7] (CM 
+disc { -1320 })
 All exceptional points explained: true
 found CM point at discriminant -24
 found CM point at discriminant -84
@@ -1347,11 +1490,13 @@ found CM point at discriminant -168
   disc = -35 -> rats[4], (2 : 14 : 1), (CM hyperelliptic)
   disc = -168 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 2 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 2 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
 Labelled 3 CM+cusp, 1 exceptional
   exceptional: rats[3] = (2 : -14 : 1)
 Involution pairs found: 1
-  rats[3] = (2 : -14 : 1) is hyperelliptic involution of rats[4] (CM disc { -35 })
+  rats[3] = (2 : -14 : 1) is hyperelliptic involution of rats[4] (CM disc { -35 
+})
 All exceptional points explained: true
 found CM point at discriminant -35
 found CM point at discriminant -168
@@ -1369,7 +1514,8 @@ found CM point at discriminant -5460
   disc = -420 -> rats[4], (0 : 1 : 1), (CM hyperelliptic)
   disc = -660 -> rats[5], (1 : -2 : 1), (CM hyperelliptic)
   Cusp -> rats[1] (1 : -1 : 0)
-Proved: all 5 CM labels and the cusp label; the 0 exceptional point(s) are neither cusp nor CM
+Proved: all 5 CM labels and the cusp label; the 0 exceptional point(s) are 
+neither cusp nor CM
 Labelled 6 CM+cusp, 0 exceptional
 found CM point at discriminant -36
 found CM point at discriminant -120
@@ -1590,7 +1736,8 @@ found CM point at discriminant -72
 found CM point at discriminant -36
 found CM point at discriminant -40
 N = 178: 11 rational points, 1 exceptional, labels proved
-  involution swapping (9/4 : 1/2 : 1) and (1/2 : -5/4 : 1) (CM -4): quotient genus 1
+  involution swapping (9/4 : 1/2 : 1) and (1/2 : -5/4 : 1) (CM -4): quotient 
+genus 1
 [cache] loaded 3000-term star forms for level 179
 found CM point at discriminant -7
 found CM point at discriminant -8
@@ -1643,7 +1790,8 @@ found CM point at discriminant -147
 found CM point at discriminant -75
 found CM point at discriminant -123
 N = 183: 11 rational points, 1 exceptional, labels proved
-  involution swapping (-20/9 : -7/3 : 1) and (30 : 21 : 1) (CM -3): quotient genus 1
+  involution swapping (-20/9 : -7/3 : 1) and (30 : 21 : 1) (CM -3): quotient 
+genus 1
 [cache] loaded 3000-term star forms for level 185
 found CM point at discriminant -4
 found CM point at discriminant -11
@@ -1806,11 +1954,14 @@ found CM point at discriminant -168
 found CM point at discriminant -312
 found CM point at discriminant -132
 N = 246: 12 rational points, 1 exceptional, labels proved
-  involution swapping (1/4 : 1/2 : 1) and (-2 : 2 : 1) (CM -312): quotient genus 1
+  involution swapping (1/4 : 1/2 : 1) and (-2 : 2 : 1) (CM -312): quotient genus
+1
 
   ---- triple cover X_0(246)* -> 123b1 ----
-M = 246, d = 123: E^C_f = 123b1 (E_f = 123b1), delta_f = 1, factors [ <2, 3> ], expected degree 3
-[BuildTripleCover] building model of X_0(246)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 246
+M = 246, d = 123: E^C_f = 123b1 (E_f = 123b1), delta_f = 1, factors [ <2, 3> ], 
+expected degree 3
+[BuildTripleCover] building model of X_0(246)* (eval_prec = 400, cached if 
+available)... [cache] loaded 3000-term star forms for level 246
 done (0.010 s)
 [cache] loaded triple-cover map for (M=246, 123b1)
 found 12 small rational points on X_0(246)* (bound 1000)
@@ -1838,14 +1989,17 @@ labeling the rational points:
   disc = -312 -> rats[11] -> (-2 : 2 : 1) (CM)
   Cusp -> rats[5]
 Labelled 11 CM+cusp, 1 exceptional
-Proved: all 10 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 10 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
   exceptional: rats[1] = (1/4 : 1/2 : 1)
 analyze := false: skipping the coplanarity search
 X_0(246)*: 1 exceptional point(s)
-  candidate quadratic-CM discs (known + degree-2 list): [ -32, -39, -156, -180, -264, -420, -456, -564, -660, -840, -852, -1128, -1320, -5412 ]
+  candidate quadratic-CM discs (known + degree-2 list): [ -32, -39, -156, -180, 
+-264, -420, -456, -564, -660, -840, -852, -1128, -1320, -5412 ]
   exceptional (1/4 : 1/2 : 1) |--> Q = (13/4 : 37/8 : 1); analyzing fiber...
     CM partners proved for discs [ -228 ] of [ -228 ]
-  (1/4 : 1/2 : 1): fiber x + rational point (-1 : 1 : 1) [CM disc -228], mult 2; special_fiber true
+  (1/4 : 1/2 : 1): fiber x + rational point (-1 : 1 : 1) [CM disc -228], mult 2;
+special_fiber true
 [cache] loaded 3000-term star forms for level 249
 found CM point at discriminant -8
 found CM point at discriminant -267
@@ -1960,12 +2114,15 @@ found CM point at discriminant -760
 found CM point at discriminant -180
 found CM point at discriminant -120
 N = 290: 11 rational points, 1 exceptional, labels proved
-  involution swapping (-2/9 : -5/3 : 1) and (5/3 : 2/9 : 1) (CM -4): quotient genus 1
+  involution swapping (-2/9 : -5/3 : 1) and (5/3 : 2/9 : 1) (CM -4): quotient 
+genus 1
 
   ---- triple cover X_0(290)* -> 58a1 ----
-M = 290, d = 58: E^C_f = 58a1 (E_f = 58a1), delta_f = 1, factors [ <5, 3> ], expected degree 3
-[BuildTripleCover] building model of X_0(290)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 290
-done (0.000 s)
+M = 290, d = 58: E^C_f = 58a1 (E_f = 58a1), delta_f = 1, factors [ <5, 3> ], 
+expected degree 3
+[BuildTripleCover] building model of X_0(290)* (eval_prec = 400, cached if 
+available)... [cache] loaded 3000-term star forms for level 290
+done (0.010 s)
 [cache] loaded triple-cover map for (M=290, 58a1)
 found 11 small rational points on X_0(290)* (bound 1000)
 found CM point at discriminant -4
@@ -1990,13 +2147,18 @@ labeling the rational points:
   disc = -16 -> rats[8] -> (1 : 0 : 1) (CM)
   Cusp -> rats[10]
 Labelled 10 CM+cusp, 1 exceptional
-Proved: all 9 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 9 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
   exceptional: rats[5] = (-2/9 : -5/3 : 1)
 analyze := false: skipping the coplanarity search
 X_0(290)*: 1 exceptional point(s)
-  candidate quadratic-CM discs (known + degree-2 list): [ -64, -80, -136, -196, -260, -580, -660, -840, -1060, -1240, -3480, -7540 ]
-  exceptional (-2/9 : -5/3 : 1) |--> Q = (1441/3249 : -171520/185193 : 1); analyzing fiber...
-  (-2/9 : -5/3 : 1): fiber x + quadratic pair over Number Field with defining polynomial $.1^2 + 328/19*$.1 - 91/19 over the Rational Field, NOT CM; special_fiber false
+  candidate quadratic-CM discs (known + degree-2 list): [ -64, -80, -136, -196, 
+-260, -580, -660, -840, -1060, -1240, -3480, -7540 ]
+  exceptional (-2/9 : -5/3 : 1) |--> Q = (1441/3249 : -171520/185193 : 1); 
+analyzing fiber...
+  (-2/9 : -5/3 : 1): fiber x + quadratic pair over Number Field with defining 
+polynomial $.1^2 + 328/19*$.1 - 91/19 over the Rational Field, NOT CM; 
+special_fiber false
 [cache] loaded 3000-term star forms for level 295
 found CM point at discriminant -11
 found CM point at discriminant -235
@@ -2052,9 +2214,11 @@ found CM point at discriminant -120
 N = 310: 8 rational points, 1 exceptional, labels proved
 
   ---- triple cover X_0(310)* -> 155c1 ----
-M = 310, d = 155: E^C_f = 155c1 (E_f = 155c1), delta_f = 1, factors [ <2, 3> ], expected degree 3
-[BuildTripleCover] building model of X_0(310)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 310
-done (0.010 s)
+M = 310, d = 155: E^C_f = 155c1 (E_f = 155c1), delta_f = 1, factors [ <2, 3> ], 
+expected degree 3
+[BuildTripleCover] building model of X_0(310)* (eval_prec = 400, cached if 
+available)... [cache] loaded 3000-term star forms for level 310
+done (0.000 s)
 [cache] loaded triple-cover map for (M=310, 155c1)
 found 8 small rational points on X_0(310)* (bound 1000)
 found CM point at discriminant -15
@@ -2073,14 +2237,18 @@ labeling the rational points:
   disc = -520 -> rats[7] -> (2 : -1/2 : 1) (CM)
   Cusp -> rats[3]
 Labelled 7 CM+cusp, 1 exceptional
-Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
   exceptional: rats[1] = (6 : -2 : 1)
 analyze := false: skipping the coplanarity search
 X_0(310)*: 1 exceptional point(s)
-  candidate quadratic-CM discs (known + degree-2 list): [ -55, -84, -136, -184, -220, -240, -260, -420, -580, -840, -1060, -1240, -1540, -1780, -1860, -6820, -8680 ]
+  candidate quadratic-CM discs (known + degree-2 list): [ -55, -84, -136, -184, 
+-220, -240, -260, -420, -580, -840, -1060, -1240, -1540, -1780, -1860, -6820, 
+-8680 ]
   exceptional (6 : -2 : 1) |--> Q = (19 : 80 : 1); analyzing fiber...
     CM partners proved for discs [ -520 ] of [ -520 ]
-  (6 : -2 : 1): fiber x + rational point (2 : -1/2 : 1) [CM disc -520], mult 2; special_fiber true
+  (6 : -2 : 1): fiber x + rational point (2 : -1/2 : 1) [CM disc -520], mult 2; 
+special_fiber true
 [cache] loaded 3000-term star forms for level 318
 found CM point at discriminant -15
 found CM point at discriminant -60
@@ -2117,8 +2285,10 @@ N = 318: 11 rational points, 1 exceptional, labels proved
   involution swapping (8 : -2 : 1) and (2 : -8 : 1) (CM -408): quotient genus 1
 
   ---- triple cover X_0(318)* -> 318c1 ----
-M = 318, d = 318: E^C_f = 318c1 (E_f = 318c1), delta_f = 3, factors [], expected degree 3
-[BuildTripleCover] building model of X_0(318)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 318
+M = 318, d = 318: E^C_f = 318c1 (E_f = 318c1), delta_f = 3, factors [], expected
+degree 3
+[BuildTripleCover] building model of X_0(318)* (eval_prec = 400, cached if 
+available)... [cache] loaded 3000-term star forms for level 318
 done (0.000 s)
 [cache] loaded triple-cover map for (M=318, 318c1)
 found 11 small rational points on X_0(318)* (bound 1000)
@@ -2144,14 +2314,17 @@ labeling the rational points:
   disc = -168 -> rats[11] -> (0 : 1 : 0) (CM)
   Cusp -> rats[8]
 Labelled 10 CM+cusp, 1 exceptional
-Proved: all 9 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 9 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
   exceptional: rats[9] = (8 : -2 : 1)
 analyze := false: skipping the coplanarity search
 X_0(318)*: 1 exceptional point(s)
-  candidate quadratic-CM discs (known + degree-2 list): [ -68, -96, -240, -264, -276, -420, -600, -660, -852, -1032, -1128, -1848, -4452 ]
+  candidate quadratic-CM discs (known + degree-2 list): [ -68, -96, -240, -264, 
+-276, -420, -600, -660, -852, -1032, -1128, -1848, -4452 ]
   exceptional (8 : -2 : 1) |--> Q = (5 : 11 : 1); analyzing fiber...
     CM partners proved for discs [ -15 ] of [ -15 ]
-  (8 : -2 : 1): fiber x + rational point (-1 : -2 : 1) [CM disc -15], mult 2; special_fiber true
+  (8 : -2 : 1): fiber x + rational point (-1 : -2 : 1) [CM disc -15], mult 2; 
+special_fiber true
 [cache] loaded 3000-term star forms for level 329
 found CM point at discriminant -19
 found CM point at discriminant -91
@@ -2207,11 +2380,14 @@ found CM point at discriminant -760
 found CM point at discriminant -180
 found CM point at discriminant -120
 N = 430: 8 rational points, 1 exceptional, labels proved
-  involution swapping (3/4 : 1/2 : 1) and (-3 : -2 : 1) (CM -340): quotient genus 1
+  involution swapping (3/4 : 1/2 : 1) and (-3 : -2 : 1) (CM -340): quotient 
+genus 1
 
   ---- triple cover X_0(430)* -> 430a1 ----
-M = 430, d = 430: E^C_f = 430a1 (E_f = 430a1), delta_f = 3, factors [], expected degree 3
-[BuildTripleCover] building model of X_0(430)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 430
+M = 430, d = 430: E^C_f = 430a1 (E_f = 430a1), delta_f = 3, factors [], expected
+degree 3
+[BuildTripleCover] building model of X_0(430)* (eval_prec = 400, cached if 
+available)... [cache] loaded 3000-term star forms for level 430
 done (0.000 s)
 [cache] loaded triple-cover map for (M=430, 430a1)
 found 8 small rational points on X_0(430)* (bound 1000)
@@ -2231,14 +2407,17 @@ labeling the rational points:
   disc = -280 -> rats[7] -> (1 : 1 : 0) (CM)
   Cusp -> rats[5]
 Labelled 7 CM+cusp, 1 exceptional
-Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
   exceptional: rats[8] = (3/4 : 1/2 : 1)
 analyze := false: skipping the coplanarity search
 X_0(430)*: 1 exceptional point(s)
-  candidate quadratic-CM discs (known + degree-2 list): [ -55, -80, -136, -184, -220, -260, -420, -820, -1060, -1204, -1320, -2020, -2580, -5160 ]
+  candidate quadratic-CM discs (known + degree-2 list): [ -55, -80, -136, -184, 
+-220, -260, -420, -820, -1060, -1204, -1320, -2020, -2580, -5160 ]
   exceptional (3/4 : 1/2 : 1) |--> Q = (3/4 : 37/8 : 1); analyzing fiber...
     CM partners proved for discs [ -280 ] of [ -280 ]
-  (3/4 : 1/2 : 1): fiber x + rational point (1 : 1 : 0) [CM disc -280], mult 2; special_fiber true
+  (3/4 : 1/2 : 1): fiber x + rational point (1 : 1 : 0) [CM disc -280], mult 2; 
+special_fiber true
 [cache] loaded 3000-term star forms for level 455
 found CM point at discriminant -91
 found CM point at discriminant -35
@@ -2263,11 +2442,14 @@ found CM point at discriminant -315
 found CM point at discriminant -595
 found CM point at discriminant -195
 N = 455: 8 rational points, 1 exceptional, labels proved
-  involution swapping (3/4 : 1/2 : 1) and (-1 : -2/3 : 1) (CM -315): quotient genus 1
+  involution swapping (3/4 : 1/2 : 1) and (-1 : -2/3 : 1) (CM -315): quotient 
+genus 1
 
   ---- triple cover X_0(455)* -> 91a1 ----
-M = 455, d = 91: E^C_f = 91a1 (E_f = 91a1), delta_f = 1, factors [ <5, 3> ], expected degree 3
-[BuildTripleCover] building model of X_0(455)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 455
+M = 455, d = 91: E^C_f = 91a1 (E_f = 91a1), delta_f = 1, factors [ <5, 3> ], 
+expected degree 3
+[BuildTripleCover] building model of X_0(455)* (eval_prec = 400, cached if 
+available)... [cache] loaded 3000-term star forms for level 455
 done (0.000 s)
 [cache] loaded triple-cover map for (M=455, 91a1)
 found 8 small rational points on X_0(455)* (bound 1000)
@@ -2287,13 +2469,17 @@ labeling the rational points:
   disc = -315 -> rats[4] -> (-1 : -2/3 : 1) (CM)
   Cusp -> rats[7]
 Labelled 7 CM+cusp, 1 exceptional
-Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
   exceptional: rats[5] = (3/4 : 1/2 : 1)
 analyze := false: skipping the coplanarity search
 X_0(455)*: 1 exceptional point(s)
-  candidate quadratic-CM discs (known + degree-2 list): [ -55, -56, -75, -160, -220, -259, -355, -420, -819, -2275, -3640, -5460, -13195 ]
+  candidate quadratic-CM discs (known + degree-2 list): [ -55, -56, -75, -160, 
+-220, -259, -355, -420, -819, -2275, -3640, -5460, -13195 ]
   exceptional (3/4 : 1/2 : 1) |--> Q = (33/4 : 187/8 : 1); analyzing fiber...
-  (3/4 : 1/2 : 1): fiber x + quadratic pair over Number Field with defining polynomial $.1^2 + 4*$.1 - 1 over the Rational Field, NOT CM; special_fiber false
+  (3/4 : 1/2 : 1): fiber x + quadratic pair over Number Field with defining 
+polynomial $.1^2 + 4*$.1 - 1 over the Rational Field, NOT CM; special_fiber 
+false
 [cache] loaded 3000-term star forms for level 462
 found CM point at discriminant -24
 found CM point at discriminant -84
@@ -2508,6 +2694,29 @@ found CM point at discriminant -24
 found CM point at discriminant -72
 N = 214: 9 rational points, 0 exceptional, labels proved
 [cache] loaded 3000-term star forms for level 219
+found CM point at discriminant -3
+found CM point at discriminant -8
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -267
+found CM point at discriminant -147
+found CM point at discriminant -24
+found CM point at discriminant -75
+found CM point at discriminant -123
+  disc = -267 -> rats[10] -> (2 : 0 : 0 : 1) (CM)
+  disc = -147 -> rats[11] -> (6 : 4 : 4 : 1) (CM)
+  disc = -12 -> rats[4] -> (1/2 : 3/2 : 0 : 1) (CM)
+  disc = -27 -> rats[6] -> (0 : 0 : 1 : 0) (CM)
+  disc = -75 -> rats[9] -> (1 : 0 : 1 : 0) (CM)
+  disc = -123 -> rats[1] -> (3/2 : 1 : -1/2 : 1) (CM)
+  disc = -48 -> rats[8] -> (1 : 1 : 0 : 0) (CM)
+  disc = -3 -> rats[7] -> (11/10 : 1/2 : 4/15 : 1) (CM)
+  disc = -8 -> rats[2] -> (1 : 1 : 0 : 1) (CM)
+  disc = -24 -> rats[5] -> (0 : 1 : 1 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 11 CM+cusp, 0 exceptional
+N = 219: labels not proved with 3000 terms; retrying with 10000
 found CM point at discriminant -3
 found CM point at discriminant -8
 found CM point at discriminant -27
@@ -2990,6 +3199,27 @@ found CM point at discriminant -120
 Labelled 9 CM+cusp, 1 exceptional
   exceptional: rats[9] = (25 : 9 : 3 : 1)
 analyze := false: skipping the coplanarity search
+N = 370: labels not proved with 3000 terms; retrying with 10000
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -36
+found CM point at discriminant -40
+found CM point at discriminant -340
+found CM point at discriminant -280
+found CM point at discriminant -120
+  disc = -4 -> rats[10] -> (-16/15 : -7/3 : -2/5 : 1) (CM)
+  disc = -36 -> rats[2] -> (2/3 : 1/3 : 0 : 1) (CM)
+  disc = -120 -> rats[3] -> (0 : -1 : 0 : 1) (CM)
+  disc = -100 -> rats[6] -> (1 : 0 : 1 : 0) (CM)
+  disc = -40 -> rats[5] -> (0 : 0 : -1 : 1) (CM)
+  disc = -340 -> rats[4] -> (-2 : 3 : 0 : 1) (CM)
+  disc = -16 -> rats[1] -> (0 : -1 : -2 : 1) (CM)
+  disc = -280 -> rats[7] -> (-2 : 1 : -2 : 1) (CM)
+  Cusp -> rats[8]
+Labelled 9 CM+cusp, 1 exceptional
+  exceptional: rats[9] = (25 : 9 : 3 : 1)
+analyze := false: skipping the coplanarity search
 found CM point at discriminant -4
 found CM point at discriminant -16
 found CM point at discriminant -100
@@ -2999,7 +3229,8 @@ found CM point at discriminant -340
 found CM point at discriminant -280
 found CM point at discriminant -120
 N = 370: 10 rational points, 1 exceptional, labels proved
-  involution swapping (25 : 9 : 3 : 1) and (-16/15 : -7/3 : -2/5 : 1) (CM -4): quotient genus 1
+  involution swapping (25 : 9 : 3 : 1) and (-16/15 : -7/3 : -2/5 : 1) (CM -4): 
+quotient genus 1
 [cache] loaded 3000-term star forms for level 374
 found CM point at discriminant -8
 found CM point at discriminant -52
@@ -3089,8 +3320,10 @@ found CM point at discriminant -1995
 N = 399: 10 rational points, 1 exceptional, labels proved
 
   ---- triple cover X_0(399)* -> 57a1 ----
-M = 399, d = 57: E^C_f = 57a1 (E_f = 57a1), delta_f = 1, factors [ <7, 3> ], expected degree 3
-[BuildTripleCover] building model of X_0(399)* (eval_prec = 400, cached if available)... [cache] loaded 7000-term star forms for level 399
+M = 399, d = 57: E^C_f = 57a1 (E_f = 57a1), delta_f = 1, factors [ <7, 3> ], 
+expected degree 3
+[BuildTripleCover] building model of X_0(399)* (eval_prec = 400, cached if 
+available)... [cache] loaded 7000-term star forms for level 399
 done (0.010 s)
 [cache] loaded triple-cover map for (M=399, 57a1)
 found 10 small rational points on X_0(399)* (bound 1000)
@@ -3114,14 +3347,17 @@ labeling the rational points:
   disc = -3 -> rats[2] -> (21/166 : 167/83 : -29/166 : 1) (CM)
   Cusp -> rats[3]
 Labelled 9 CM+cusp, 1 exceptional
-Proved: all 8 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Proved: all 8 CM labels and the cusp label; the 1 exceptional point(s) are 
+neither cusp nor CM
   exceptional: rats[9] = (5 : -3/2 : 1 : 0)
 analyze := false: skipping the coplanarity search
 X_0(399)*: 1 exceptional point(s)
-  candidate quadratic-CM discs (known + degree-2 list): [ -56, -84, -132, -171, -192, -203, -336, -363, -420, -507, -987, -1155, -1428, -3192, -5187, -14763 ]
+  candidate quadratic-CM discs (known + degree-2 list): [ -56, -84, -132, -171, 
+-192, -203, -336, -363, -420, -507, -987, -1155, -1428, -3192, -5187, -14763 ]
   exceptional (5 : -3/2 : 1 : 0) |--> Q = (4 : 6 : 1); analyzing fiber...
     CM partners proved for discs [ -75, -483 ] of [ -75, -483 ]
-  (5 : -3/2 : 1 : 0): fiber x + rational point (1 : 3/2 : 1 : 1) [CM disc -75]; rational point (-2 : 2 : 1 : 0) [CM disc -483]; special_fiber true
+  (5 : -3/2 : 1 : 0): fiber x + rational point (1 : 3/2 : 1 : 1) [CM disc -75]; 
+rational point (-2 : 2 : 1 : 0) [CM disc -483]; special_fiber true
 [cache] loaded 3000-term star forms for level 426
 found CM point at discriminant -408
 found CM point at discriminant -84
@@ -3225,7 +3461,8 @@ found CM point at discriminant -660
 N = 570: 8 rational points, 0 exceptional, labels proved
 
 
-==================== exceptional points and their elliptic covers ====================
+==================== exceptional points and their elliptic covers 
+====================
 (degree 2: a bielliptic involution swaps the point with a special point;
  degree 3: the fiber of the triple cover is x + D with D special)
 
@@ -3257,7 +3494,8 @@ N = 133  (1 : 1 : 0)              not explained                labels proved
 N = 133  (3 : 83 : 5)             not explained                labels proved
 N = 134  (-1 : -7 : 2)            not explained                labels proved
 N = 154  (-3 : -77 : 2)           explained, degree 3          labels proved
-      degree 3: 77a1: quadratic CM pair of disc -63 over Number Field with defining polynomial x^2 + x - 5 over the Rational Field (proved)
+      degree 3: 77a1: quadratic CM pair of disc -63 over Number Field with 
+defining polynomial $.1^2 + $.1 - 5 over the Rational Field (proved)
 N = 154  (-1 : -56 : 3)           explained, degree 3          labels proved
       degree 3: 154a1: rational point (1 : 4 : 1) [CM disc -28], mult 2 (proved)
 N = 158  (1 : -1 : 2)             explained, degree 2          labels proved
@@ -3291,18 +3529,24 @@ N = 255  (1 : -5 : 2)             not explained                labels proved
 N = 255  (3 : 38 : 5)             not explained                labels proved
 N = 266  (-5 : -83 : 2)           not explained                labels proved
 N = 285  (3 : -12 : 1)            explained, degree 3          labels proved
-      degree 3: 285b1: rational point (-1 : -2 : 1) [CM disc -15], mult 2 (proved)
+      degree 3: 285b1: rational point (-1 : -2 : 1) [CM disc -15], mult 2 
+(proved)
 N = 285  (-3/2 : -57/16 : 1)      explained, degree 3          labels proved
-      degree 3: 57a1: quadratic CM pair of disc -219 over Number Field with defining polynomial x^2 + x + 1 over the Rational Field (proved)
+      degree 3: 57a1: quadratic CM pair of disc -219 over Number Field with 
+defining polynomial $.1^2 + $.1 + 1 over the Rational Field (proved)
 N = 286  (5/2 : -143/16 : 1)      explained, degree 3          labels proved
-      degree 3: 143a1: quadratic CM pair of disc -39 over Number Field with defining polynomial x^2 - 3*x - 1 over the Rational Field (proved)
+      degree 3: 143a1: quadratic CM pair of disc -39 over Number Field with 
+defining polynomial $.1^2 - 3*$.1 - 1 over the Rational Field (proved)
 N = 286  (5/2 : 143/16 : 1)       explained, degree 3          labels proved
-      degree 3: 286c1: quadratic CM pair of disc -220 over Number Field with defining polynomial x^2 - 1/3*x + 1/3 over the Rational Field (proved)
+      degree 3: 286c1: quadratic CM pair of disc -220 over Number Field with 
+defining polynomial $.1^2 - 1/3*$.1 + 1/3 over the Rational Field (proved)
 N = 287  (-2 : 9 : 1)             not explained                labels proved
 N = 299  (-1 : 1 : 2)             not explained                labels proved
 N = 330  (7/8 : 3497/1024 : 1)    not explained                labels proved
 N = 357  (2 : -14 : 1)            not explained                labels proved
-genus 2: 51 exceptional points; bielliptic involution: 11; triple cover: 6 (proved 6), of which not bielliptic: 6; explained: 17 (proved 17, not proved 0); not explained: 34
+genus 2: 51 exceptional points; bielliptic involution: 11; triple cover: 6 
+(proved 6), of which not bielliptic: 6; explained: 17 (proved 17, not proved 0);
+not explained: 34
 genus 2: levels with unproved labels: 0 []
 
 ---- genus 3 ----
@@ -3312,23 +3556,29 @@ N = 183  (-20/9 : -7/3 : 1)       explained, degree 2          labels proved
       degree 2: swaps with (30 : 21 : 1) CM -3
 N = 246  (1/4 : 1/2 : 1)          explained, degree 2 and 3    labels proved
       degree 2: swaps with (-2 : 2 : 1) CM -312
-      degree 3: 123b1: rational point (-1 : 1 : 1) [CM disc -228], mult 2 (proved)
+      degree 3: 123b1: rational point (-1 : 1 : 1) [CM disc -228], mult 2 
+(proved)
 N = 290  (-2/9 : -5/3 : 1)        explained, degree 2          labels proved
       degree 2: swaps with (5/3 : 2/9 : 1) CM -4
 N = 310  (6 : -2 : 1)             explained, degree 3          labels proved
-      degree 3: 155c1: rational point (2 : -1/2 : 1) [CM disc -520], mult 2 (proved)
+      degree 3: 155c1: rational point (2 : -1/2 : 1) [CM disc -520], mult 2 
+(proved)
 N = 318  (8 : -2 : 1)             explained, degree 2 and 3    labels proved
       degree 2: swaps with (2 : -8 : 1) CM -408
-      degree 3: 318c1: rational point (-1 : -2 : 1) [CM disc -15], mult 2 (proved)
+      degree 3: 318c1: rational point (-1 : -2 : 1) [CM disc -15], mult 2 
+(proved)
 N = 329  (-1/4 : -1/2 : 1)        not explained                labels proved
 N = 430  (3/4 : 1/2 : 1)          explained, degree 2 and 3    labels proved
       degree 2: swaps with (-3 : -2 : 1) CM -340
-      degree 3: 430a1: rational point (1 : 1 : 0) [CM disc -280], mult 2 (proved)
+      degree 3: 430a1: rational point (1 : 1 : 0) [CM disc -280], mult 2 
+(proved)
 N = 455  (3/4 : 1/2 : 1)          explained, degree 2          labels proved
       degree 2: swaps with (-1 : -2/3 : 1) CM -315
 N = 510  (8 : 3 : 1)              explained, degree 2          labels proved
       degree 2: swaps with (4/3 : 5/3 : 1) CM -60
-genus 3: 10 exceptional points; bielliptic involution: 8; triple cover: 4 (proved 4), of which not bielliptic: 1; explained: 9 (proved 9, not proved 0); not explained: 1
+genus 3: 10 exceptional points; bielliptic involution: 8; triple cover: 4 
+(proved 4), of which not bielliptic: 1; explained: 9 (proved 9, not proved 0); 
+not explained: 1
 genus 3: levels with unproved labels: 0 []
 
 ---- genus 4 ----
@@ -3337,9 +3587,13 @@ N = 311  (8 : 4 : 2 : 1)          not explained                labels proved
 N = 370  (25 : 9 : 3 : 1)         explained, degree 2          labels proved
       degree 2: swaps with (-16/15 : -7/3 : -2/5 : 1) CM -4
 N = 399  (5 : -3/2 : 1 : 0)       explained, degree 3          labels proved
-      degree 3: 57a1: rational point (1 : 3/2 : 1 : 1) [CM disc -75]; rational point (-2 : 2 : 1 : 0) [CM disc -483] (proved)
-genus 4: 4 exceptional points; bielliptic involution: 1; triple cover: 1 (proved 1), of which not bielliptic: 1; explained: 2 (proved 2, not proved 0); not explained: 2
+      degree 3: 57a1: rational point (1 : 3/2 : 1 : 1) [CM disc -75]; rational 
+point (-2 : 2 : 1 : 0) [CM disc -483] (proved)
+genus 4: 4 exceptional points; bielliptic involution: 1; triple cover: 1 (proved
+1), of which not bielliptic: 1; explained: 2 (proved 2, not proved 0); not 
+explained: 2
 genus 4: levels with unproved labels: 0 []
 
-TOTAL: 65 exceptional points, 28 explained by an elliptic cover of degree 2 or 3 (proved 28, not proved 0); 0 level(s) with unproved labels
-(B2 = 10000, B = 1000; 821.510 s)
+TOTAL: 65 exceptional points, 28 explained by an elliptic cover of degree 2 or 3
+(proved 28, not proved 0); 0 level(s) with unproved labels
+(B2 = 10000, B = 1000; 525.140 s)

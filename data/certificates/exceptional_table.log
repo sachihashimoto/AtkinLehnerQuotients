@@ -111,7 +111,7 @@ M = 285, d = 57: E^C_f = 57a1 (E_f = 57a1), delta_f = 1, factors [ <5, 3> ],
 expected degree 3
 [BuildTripleCover] building model of X_0(285)* (eval_prec = 400, cached if 
 available)... [cache] loaded 3000-term star forms for level 285
-done (0.190 s)
+done (0.180 s)
 [cache] loaded triple-cover map for (M=285, 57a1)
 found 9 small rational points on X_0(285)* (bound 100000)
 found CM point at discriminant -51
@@ -323,7 +323,7 @@ M = 310, d = 155: E^C_f = 155c1 (E_f = 155c1), delta_f = 1, factors [ <2, 3> ],
 expected degree 3
 [BuildTripleCover] building model of X_0(310)* (eval_prec = 400, cached if 
 available)... [cache] loaded 3000-term star forms for level 310
-done (0.010 s)
+done (0.000 s)
 [cache] loaded triple-cover map for (M=310, 155c1)
 found 8 small rational points on X_0(310)* (bound 100000)
 found CM point at discriminant -15
@@ -354,7 +354,7 @@ M = 455, d = 91: E^C_f = 91a1 (E_f = 91a1), delta_f = 1, factors [ <5, 3> ],
 expected degree 3
 [BuildTripleCover] building model of X_0(455)* (eval_prec = 400, cached if 
 available)... [cache] loaded 3000-term star forms for level 455
-done (0.010 s)
+done (0.000 s)
 [cache] loaded triple-cover map for (M=455, 91a1)
 found 8 small rational points on X_0(455)* (bound 100000)
 found CM point at discriminant -91
@@ -419,7 +419,7 @@ M = 318, d = 318: E^C_f = 318c1 (E_f = 318c1), delta_f = 3, factors [], expected
 degree 3
 [BuildTripleCover] building model of X_0(318)* (eval_prec = 400, cached if 
 available)... [cache] loaded 3000-term star forms for level 318
-done (0.010 s)
+done (0.000 s)
 [cache] loaded triple-cover map for (M=318, 318c1)
 found 11 small rational points on X_0(318)* (bound 100000)
 found CM point at discriminant -15
@@ -456,7 +456,7 @@ M = 430, d = 430: E^C_f = 430a1 (E_f = 430a1), delta_f = 3, factors [], expected
 degree 3
 [BuildTripleCover] building model of X_0(430)* (eval_prec = 400, cached if 
 available)... [cache] loaded 3000-term star forms for level 430
-done (0.010 s)
+done (0.000 s)
 [cache] loaded triple-cover map for (M=430, 430a1)
 found 8 small rational points on X_0(430)* (bound 100000)
 found CM point at discriminant -20
