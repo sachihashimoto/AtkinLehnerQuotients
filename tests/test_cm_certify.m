@@ -2,9 +2,9 @@
 // Tests for the exact CM certificates in src/cm_certify.m.
 // Run: tests/run.sh test_cm_certify
 //
-// The certificates rest on: for squarefree N and h in M_k(Gamma_0(N)) with
-// integral q-expansion and h|_k w_N = +-h, (N^(k/2) h(tau))^12 / Delta(tau)^k
-// is an algebraic integer at every CM point tau. Expected values come from
+// The certificates rest on the integrality result in the appendix of the paper
+// (Proposition prop:algebraic, Theorem thm:cmpoints, Remark rem:ellipticpoints;
+// summarized in the header of src/cm_certify.m). Expected values come from
 // Magma's own real arithmetic (for the ball functions) and from the point
 // search and the existing floating-point labeling (for the CM points), never
 // from this module.
@@ -49,7 +49,7 @@ for N in [137, 311, 178] do
 end for;
 
 printf "\n=== Rational CM points are proved, level by level ===\n";
-rat_orders := {Integers()|};
+proved_orders := {Integers()|};
 for N in [137, 311, 178] do
     rats, X, fs := point_search_X0Nstar(N, 1000);
     discs := Keys(RationalCMDiscs(N));
@@ -72,7 +72,6 @@ for N in [137, 311, 178] do
     for d in discs do
         forms := CMOrbitForms(d, N);
         e := EllipticOrderOfDisc(d, ell_pts);
-        if #d2i[d] gt 0 then Include(~rat_orders, e); end if;
         for k in [1..#forms] do
             ok, hb := CMHeightBounds(N, fs, Cs, forms[k], e);
             P := Eltseq(rats[d2i[d][k]]);
@@ -80,6 +79,7 @@ for N in [137, 311, 178] do
             a := [Integers()!(den*c) : c in P]; a := [c div GCD(a) : c in a];
             AssertEqual(~results, ok and forall{i : i in [1..#a] | Abs(a[i]) le hb[i]}, true,
                 Sprintf("N=%o D=%o orbit %o: coordinates %o within proved bounds %o", N, d, k, a, hb));
+            if CertifyRationalCMPoint(N, fs, Cs, P, forms[k], e) then Include(~proved_orders, e); end if;
         end for;
     end for;
 
@@ -95,10 +95,10 @@ for N in [137, 311, 178] do
         [j : j in [1..#rats] | j notin proved];
 end for;
 
-// The constant grows with the weight 2e, so a proved point with e >= 2 on a
-// canonical model shows the elliptic case is within reach.
-AssertEqual(~results, exists{e : e in rat_orders | e ge 2}, true,
-    Sprintf("N=137, 311, 178: a rational CM point with e >= 2 is proved (orders %o)", rat_orders));
+// The constant N^e grows with the elliptic order e, so check that a direct
+// CertifyRationalCMPoint call succeeds at some e >= 2 on a canonical model.
+AssertEqual(~results, exists{e : e in proved_orders | e ge 2}, true,
+    Sprintf("N=137, 311, 178: CertifyRationalCMPoint proves a point with e >= 2 (orders proved: %o)", proved_orders));
 
 printf "\n=== A plane through a conjugate pair (N=311, D=-123) ===\n";
 N := 311;
@@ -210,6 +210,12 @@ ok := CMHeightBounds(N, fs, Cs, form, e0);
 AssertEqual(~results, ok, true, "N=137 D=-19: height bounds with the true order");
 ok := CMHeightBounds(N, fs, Cs, form, e0 + 1);
 AssertEqual(~results, ok, false, "N=137 D=-19: a wrong order is refused");
+// Callers round at the precision CMEvaluationData returns, which must grow
+// with ExtraBits (TailBits 48 plus 64 guard bits).
+ok, _, _, _, p := CMEvaluationData(N, fs, form, e0, 128 : ExtraBits := 150);
+AssertEqual(~results, <ok, p>, <true, 48 + 150 + 64>, "N=137 D=-19: working precision covers ExtraBits = 150");
+ok, _, _, _, p := CMEvaluationData(N, fs, form, e0, 128);
+AssertEqual(~results, <ok, p>, <true, 128>, "N=137 D=-19: working precision is Prec when ExtraBits = 0");
 
 printf "\n=== The constant in the integrality statement ===\n";
 // c_{N,k} = N^(k/2), written out by hand.
