@@ -1,0 +1,3345 @@
+Loading "src/triple_covers.m"
+Loading "src/AtkinLehner.m"
+Loading "QuadraticPoints/models_and_maps.m"
+Loading "src/cm_points.m"
+Loading "src/cm_orders.m"
+Loading "src/star_quotients.m"
+Loading "src/modelsX0Nstar.m"
+Loading "src/star_model_cache.m"
+Loading "src/star_degree.m"
+Loading "src/cm_numerics.m"
+Loading "src/classify_covers.m"
+Loading "src/fields_of_definition.m"
+Loading "src/cm_certify.m"
+Loading "src/labeling.m"
+Loading "src/point_search.m"
+Loading "scripts/cm_terms_overrides.m"
+
+==================== genus 2: 39 levels, height bound 10000 ====================
+[cache] saved 3000-term star forms for level 67
+found CM point at discriminant -3
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -11
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -67
+  disc = -3 -> rats[6], (0 : 3 : 1) (CM hyperelliptic, elliptic order 3)
+  disc = -67 -> rats[4], (-1 : 7 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -11 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -7 -> rats[8], (1 : 1 : 1), (CM hyperelliptic)
+  disc = -12 -> rats[10], (2 : 1 : 1), (CM hyperelliptic)
+  disc = -43 -> rats[9], (2 : -1 : 1), (CM hyperelliptic)
+  disc = -8 -> rats[7], (1 : -1 : 1), (CM hyperelliptic)
+  disc = -27 -> rats[5], (0 : -3 : 1), (CM hyperelliptic)
+  disc = -28 -> rats[3], (-1 : -7 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 9 CM labels and the cusp label; the 0 exceptional point(s) are neither cusp nor CM
+Labelled 10 CM+cusp, 0 exceptional
+found CM point at discriminant -3
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -11
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -67
+N = 67: 10 rational points, 0 exceptional, labels proved
+[cache] saved 3000-term star forms for level 73
+found CM point at discriminant -19
+found CM point at discriminant -3
+found CM point at discriminant -4
+found CM point at discriminant -8
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -16
+found CM point at discriminant -67
+  disc = -3 -> rats[9], (3 : -5 : 2) (CM hyperelliptic, elliptic order 3)
+  disc = -4 -> rats[4], (0 : 1 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -67 -> rats[7], (2 : -3 : 1), (CM hyperelliptic)
+  disc = -12 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -8 -> rats[6], (1 : 1 : 1), (CM hyperelliptic)
+  disc = -19 -> rats[5], (1 : -1 : 1), (CM hyperelliptic)
+  disc = -16 -> rats[8], (2 : 3 : 1), (CM hyperelliptic)
+  disc = -27 -> rats[3], (0 : -1 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 8 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Labelled 9 CM+cusp, 1 exceptional
+  exceptional: rats[10] = (3 : 5 : 2)
+Involution pairs found: 1
+  rats[10] = (3 : 5 : 2) is hyperelliptic involution of rats[9] (CM disc { -3 })
+All exceptional points explained: true
+found CM point at discriminant -19
+found CM point at discriminant -3
+found CM point at discriminant -4
+found CM point at discriminant -8
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -16
+found CM point at discriminant -67
+N = 73: 10 rational points, 1 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] saved 3000-term star forms for level 85
+found CM point at discriminant -19
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -51
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -115
+found CM point at discriminant -35
+found CM point at discriminant -595
+  disc = -60 -> rats[4], (0 : 5 : 1), (CM hyperelliptic)
+  disc = -4 -> rats[6], (1 : 2 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -35 -> rats[3], (0 : -5 : 1), (CM hyperelliptic)
+  disc = -595 -> rats[12], (-4 : 425 : 3), (CM hyperelliptic)
+  disc = -19 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -51 -> rats[9], (3 : -17 : 2), (CM hyperelliptic)
+  disc = -15 -> rats[8], (2 : 5 : 1), (CM hyperelliptic)
+  disc = -16 -> rats[5], (1 : -2 : 1), (CM hyperelliptic)
+  disc = -115 -> rats[7], (2 : -5 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 9 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 10 CM+cusp, 2 exceptional
+  exceptional: rats[10] = (3 : 17 : 2)
+  exceptional: rats[11] = (-4 : -425 : 3)
+Involution pairs found: 2
+  rats[10] = (3 : 17 : 2) is hyperelliptic involution of rats[9] (CM disc { -51 })
+  rats[11] = (-4 : -425 : 3) is hyperelliptic involution of rats[12] (CM disc { -595 })
+All exceptional points explained: true
+found CM point at discriminant -19
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -51
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -115
+found CM point at discriminant -35
+found CM point at discriminant -595
+N = 85: 12 rational points, 2 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] loaded 3000-term star forms for level 93
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -147
+found CM point at discriminant -24
+found CM point at discriminant -75
+found CM point at discriminant -123
+  disc = -11 -> rats[7], (1 : -1 : 1), (CM hyperelliptic)
+  disc = -147 -> rats[9], (2 : -3 : 1), (CM hyperelliptic)
+  disc = -12 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -27 -> rats[8], (1 : 1 : 1), (CM hyperelliptic)
+  disc = -60 -> rats[5], (0 : -3 : 1), (CM hyperelliptic)
+  disc = -15 -> rats[10], (2 : 3 : 1), (CM hyperelliptic)
+  disc = -75 -> rats[4], (-1 : 3 : 1), (CM hyperelliptic)
+  disc = -123 -> rats[3], (-1 : -3 : 1), (CM hyperelliptic)
+  disc = -48 -> rats[11], (3 : -9 : 2), (CM hyperelliptic)
+  disc = -3 -> rats[13], (1 : -143 : 4) (CM hyperelliptic, elliptic order 6)
+  disc = -24 -> rats[6], (0 : 3 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 11 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 12 CM+cusp, 2 exceptional
+  exceptional: rats[12] = (3 : 9 : 2)
+  exceptional: rats[14] = (1 : 143 : 4)
+Involution pairs found: 2
+  rats[12] = (3 : 9 : 2) is hyperelliptic involution of rats[11] (CM disc { -48 })
+  rats[14] = (1 : 143 : 4) is hyperelliptic involution of rats[13] (CM disc { -3 })
+All exceptional points explained: true
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -147
+found CM point at discriminant -24
+found CM point at discriminant -75
+found CM point at discriminant -123
+N = 93: 14 rational points, 2 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] loaded 3000-term star forms for level 103
+found CM point at discriminant -3
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -67
+  disc = -3 -> rats[8], (3 : 19 : 1) (CM hyperelliptic, elliptic order 3)
+  disc = -67 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -11 -> rats[6], (1 : 1 : 1), (CM hyperelliptic)
+  disc = -43 -> rats[3], (0 : -1 : 1), (CM hyperelliptic)
+  disc = -12 -> rats[5], (1 : -1 : 1), (CM hyperelliptic)
+  disc = -27 -> rats[4], (0 : 1 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Labelled 7 CM+cusp, 1 exceptional
+  exceptional: rats[7] = (3 : -19 : 1)
+Involution pairs found: 1
+  rats[7] = (3 : -19 : 1) is hyperelliptic involution of rats[8] (CM disc { -3 })
+All exceptional points explained: true
+found CM point at discriminant -3
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -67
+N = 103: 8 rational points, 1 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] loaded 3000-term star forms for level 106
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -16
+found CM point at discriminant -52
+found CM point at discriminant -100
+found CM point at discriminant -148
+found CM point at discriminant -24
+found CM point at discriminant -36
+found CM point at discriminant -40
+  disc = -148 -> rats[4], (-1 : 4 : 1), (CM hyperelliptic)
+  disc = -28 -> rats[12], (1 : 5 : 2), (CM hyperelliptic)
+  disc = -16 -> rats[6], (0 : 1 : 1), (CM hyperelliptic)
+  disc = -4 -> rats[10], (2 : 5 : 1) (CM hyperelliptic, elliptic order 4)
+  disc = -36 -> rats[3], (-1 : -4 : 1), (CM hyperelliptic)
+  disc = -7 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -52 -> rats[8], (1 : 2 : 1), (CM hyperelliptic)
+  disc = -24 -> rats[7], (1 : -2 : 1), (CM hyperelliptic)
+  disc = -100 -> rats[9], (2 : -5 : 1), (CM hyperelliptic)
+  disc = -40 -> rats[5], (0 : -1 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 10 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Labelled 11 CM+cusp, 1 exceptional
+  exceptional: rats[11] = (1 : -5 : 2)
+Involution pairs found: 1
+  rats[11] = (1 : -5 : 2) is hyperelliptic involution of rats[12] (CM disc { -28 })
+All exceptional points explained: true
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -16
+found CM point at discriminant -52
+found CM point at discriminant -100
+found CM point at discriminant -148
+found CM point at discriminant -24
+found CM point at discriminant -36
+found CM point at discriminant -40
+N = 106: 12 rational points, 1 exceptional, labels proved
+  Aut_Q = C2^2, 2 involution(s) with genus 1 quotient
+[cache] loaded 3000-term star forms for level 107
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -28
+found CM point at discriminant -67
+  disc = -67 -> rats[5], (2 : -1 : 1), (CM hyperelliptic)
+  disc = -7 -> rats[3], (0 : -1 : 1), (CM hyperelliptic)
+  disc = -43 -> rats[4], (0 : 1 : 1), (CM hyperelliptic)
+  disc = -8 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -28 -> rats[6], (2 : 1 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 5 CM labels and the cusp label; the 0 exceptional point(s) are neither cusp nor CM
+Labelled 6 CM+cusp, 0 exceptional
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -28
+found CM point at discriminant -67
+N = 107: 6 rational points, 0 exceptional, labels proved
+[cache] saved 3000-term star forms for level 115
+found CM point at discriminant -19
+found CM point at discriminant -11
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -235
+found CM point at discriminant -115
+found CM point at discriminant -40
+  disc = -60 -> rats[9], (4 : -35 : 3), (CM hyperelliptic)
+  disc = -11 -> rats[4], (1 : 1 : 1), (CM hyperelliptic)
+  disc = -19 -> rats[3], (1 : -1 : 1), (CM hyperelliptic)
+  disc = -40 -> rats[8], (1 : 5 : 2), (CM hyperelliptic)
+  disc = -15 -> rats[6], (2 : 5 : 1), (CM hyperelliptic)
+  disc = -115 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -235 -> rats[5], (2 : -5 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 7 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 8 CM+cusp, 2 exceptional
+  exceptional: rats[7] = (1 : -5 : 2)
+  exceptional: rats[10] = (4 : 35 : 3)
+Involution pairs found: 2
+  rats[7] = (1 : -5 : 2) is hyperelliptic involution of rats[8] (CM disc { -40 })
+  rats[10] = (4 : 35 : 3) is hyperelliptic involution of rats[9] (CM disc { -60 })
+All exceptional points explained: true
+found CM point at discriminant -19
+found CM point at discriminant -11
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -235
+found CM point at discriminant -115
+found CM point at discriminant -40
+N = 115: 10 rational points, 2 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] loaded 3000-term star forms for level 122
+found CM point at discriminant -4
+found CM point at discriminant -12
+found CM point at discriminant -16
+found CM point at discriminant -88
+found CM point at discriminant -52
+found CM point at discriminant -100
+found CM point at discriminant -232
+found CM point at discriminant -20
+found CM point at discriminant -36
+  disc = -88 -> rats[7], (1 : -2 : 1), (CM hyperelliptic)
+  disc = -12 -> rats[5], (0 : -1 : 1), (CM hyperelliptic)
+  disc = -16 -> rats[6], (0 : 1 : 1), (CM hyperelliptic)
+  disc = -4 -> rats[11], (2 : -37 : 3) (CM hyperelliptic, elliptic order 4)
+  disc = -232 -> rats[9], (3 : -37 : 2), (CM hyperelliptic)
+  disc = -20 -> rats[8], (1 : 2 : 1), (CM hyperelliptic)
+  disc = -36 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -52 -> rats[3], (-1 : -4 : 1), (CM hyperelliptic)
+  disc = -100 -> rats[4], (-1 : 4 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 9 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 10 CM+cusp, 2 exceptional
+  exceptional: rats[10] = (3 : 37 : 2)
+  exceptional: rats[12] = (2 : 37 : 3)
+Involution pairs found: 2
+  rats[10] = (3 : 37 : 2) is hyperelliptic involution of rats[9] (CM disc { -232 })
+  rats[12] = (2 : 37 : 3) is hyperelliptic involution of rats[11] (CM disc { -4 })
+All exceptional points explained: true
+found CM point at discriminant -4
+found CM point at discriminant -12
+found CM point at discriminant -16
+found CM point at discriminant -88
+found CM point at discriminant -52
+found CM point at discriminant -100
+found CM point at discriminant -232
+found CM point at discriminant -20
+found CM point at discriminant -36
+N = 122: 12 rational points, 2 exceptional, labels proved
+  Aut_Q = C2^2, 2 involution(s) with genus 1 quotient
+[cache] loaded 3000-term star forms for level 129
+found CM point at discriminant -3
+found CM point at discriminant -8
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -51
+found CM point at discriminant -147
+found CM point at discriminant -75
+found CM point at discriminant -123
+  disc = -3 -> rats[11], (-7 : -383 : 5) (CM hyperelliptic, elliptic order 6)
+  disc = -123 -> rats[3], (-1 : -3 : 1), (CM hyperelliptic)
+  disc = -12 -> rats[8], (1 : 1 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -8 -> rats[6], (0 : 2 : 1), (CM hyperelliptic)
+  disc = -75 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -51 -> rats[9], (1 : -3 : 2), (CM hyperelliptic)
+  disc = -27 -> rats[7], (1 : -1 : 1), (CM hyperelliptic)
+  disc = -48 -> rats[4], (-1 : 3 : 1), (CM hyperelliptic)
+  disc = -147 -> rats[5], (0 : -2 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 9 CM labels and the cusp label; the 4 exceptional point(s) are neither cusp nor CM
+Labelled 10 CM+cusp, 4 exceptional
+  exceptional: rats[10] = (1 : 3 : 2)
+  exceptional: rats[12] = (-7 : 383 : 5)
+  exceptional: rats[13] = (7 : -383 : 12)
+  exceptional: rats[14] = (7 : 383 : 12)
+Involution pairs found: 2
+  rats[10] = (1 : 3 : 2) is hyperelliptic involution of rats[9] (CM disc { -51 })
+  rats[12] = (-7 : 383 : 5) is hyperelliptic involution of rats[11] (CM disc { -3 })
+All exceptional points explained: false
+found CM point at discriminant -3
+found CM point at discriminant -8
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -51
+found CM point at discriminant -147
+found CM point at discriminant -75
+found CM point at discriminant -123
+N = 129: 14 rational points, 4 exceptional, labels proved
+  Aut_Q = C2^2, 2 involution(s) with genus 1 quotient
+[cache] saved 3000-term star forms for level 133
+found CM point at discriminant -19
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -91
+  disc = -3 -> rats[7], (3 : -83 : 5) (CM hyperelliptic, elliptic order 3)
+  disc = -91 -> rats[5], (1 : -1 : 1), (CM hyperelliptic)
+  disc = -12 -> rats[6], (1 : 1 : 1), (CM hyperelliptic)
+  disc = -19 -> rats[4], (0 : 1 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -27 -> rats[3], (0 : -1 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 5 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 6 CM+cusp, 2 exceptional
+  exceptional: rats[2] = (1 : 1 : 0)
+  exceptional: rats[8] = (3 : 83 : 5)
+Involution pairs found: 2
+  rats[2] = (1 : 1 : 0) and rats[1] = (1 : -1 : 0) are a hyperelliptic involution pair
+  rats[8] = (3 : 83 : 5) is hyperelliptic involution of rats[7] (CM disc { -3 })
+All exceptional points explained: true
+found CM point at discriminant -19
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -91
+N = 133: 8 rational points, 2 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] saved 3000-term star forms for level 134
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -52
+found CM point at discriminant -232
+found CM point at discriminant -20
+found CM point at discriminant -72
+  disc = -232 -> rats[4], (-1 : 3 : 1), (CM hyperelliptic)
+  disc = -7 -> rats[3], (-1 : -3 : 1), (CM hyperelliptic)
+  disc = -12 -> rats[6], (0 : 1 : 1), (CM hyperelliptic)
+  disc = -8 -> rats[7], (1 : -1 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -20 -> rats[5], (0 : -1 : 1), (CM hyperelliptic)
+  disc = -72 -> rats[10], (-1 : 7 : 2), (CM hyperelliptic)
+  disc = -52 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -28 -> rats[8], (1 : 1 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 8 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Labelled 9 CM+cusp, 1 exceptional
+  exceptional: rats[9] = (-1 : -7 : 2)
+Involution pairs found: 1
+  rats[9] = (-1 : -7 : 2) is hyperelliptic involution of rats[10] (CM disc { -72 })
+All exceptional points explained: true
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -52
+found CM point at discriminant -232
+found CM point at discriminant -20
+found CM point at discriminant -72
+N = 134: 10 rational points, 1 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] saved 3000-term star forms for level 146
+found CM point at discriminant -4
+found CM point at discriminant -8
+found CM point at discriminant -12
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -148
+found CM point at discriminant -24
+found CM point at discriminant -72
+found CM point at discriminant -36
+  disc = -148 -> rats[4], (-1 : 1 : 1), (CM hyperelliptic)
+  disc = -24 -> rats[6], (0 : 1 : 1), (CM hyperelliptic)
+  disc = -4 -> rats[10], (2 : 5 : 1) (CM hyperelliptic, elliptic order 4)
+  disc = -36 -> rats[3], (-1 : -1 : 1), (CM hyperelliptic)
+  disc = -12 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -100 -> rats[9], (2 : -5 : 1), (CM hyperelliptic)
+  disc = -8 -> rats[7], (1 : -3 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -72 -> rats[8], (1 : 3 : 1), (CM hyperelliptic)
+  disc = -16 -> rats[5], (0 : -1 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 9 CM labels and the cusp label; the 0 exceptional point(s) are neither cusp nor CM
+Labelled 10 CM+cusp, 0 exceptional
+found CM point at discriminant -4
+found CM point at discriminant -8
+found CM point at discriminant -12
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -148
+found CM point at discriminant -24
+found CM point at discriminant -72
+found CM point at discriminant -36
+N = 146: 10 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 154
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -52
+found CM point at discriminant -24
+found CM point at discriminant -112
+found CM point at discriminant -40
+found CM point at discriminant -84
+found CM point at discriminant -132
+found CM point at discriminant -1540
+found CM point at discriminant -1848
+  disc = -24 -> rats[3], (0 : -2 : 1), (CM hyperelliptic)
+  disc = -112 -> rats[11], (-1 : 56 : 3), (CM hyperelliptic)
+  disc = -1848 -> rats[12], (4 : -22 : 1), (CM hyperelliptic)
+  disc = -7 -> rats[5], (1 : -4 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -132 -> rats[13], (4 : 22 : 1), (CM hyperelliptic)
+  disc = -1540 -> rats[9], (-3 : 77 : 2), (CM hyperelliptic)
+  disc = -40 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -52 -> rats[4], (0 : 2 : 1), (CM hyperelliptic)
+  disc = -84 -> rats[7], (2 : 0 : 1), (CM hyperelliptic)
+  disc = -28 -> rats[6], (1 : 4 : 1) (CM hyperelliptic, elliptic order 2)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 10 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 11 CM+cusp, 2 exceptional
+  exceptional: rats[8] = (-3 : -77 : 2)
+  exceptional: rats[10] = (-1 : -56 : 3)
+Involution pairs found: 2
+  rats[8] = (-3 : -77 : 2) is hyperelliptic involution of rats[9] (CM disc { -1540 })
+  rats[10] = (-1 : -56 : 3) is hyperelliptic involution of rats[11] (CM disc { -112 })
+All exceptional points explained: true
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -52
+found CM point at discriminant -24
+found CM point at discriminant -112
+found CM point at discriminant -40
+found CM point at discriminant -84
+found CM point at discriminant -132
+found CM point at discriminant -1540
+found CM point at discriminant -1848
+N = 154: 13 rational points, 2 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+
+  ---- triple cover X_0(154)* -> 77a1 ----
+M = 154, d = 77: E^C_f = 77a1 (E_f = 77a1), delta_f = 1, factors [ <2, 3> ], expected degree 3
+[BuildTripleCover] building model of X_0(154)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 154
+done (0.080 s)
+[cache] loaded triple-cover map for (M=154, 77a1)
+found 13 small rational points on X_0(154)* (bound 10000)
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -52
+found CM point at discriminant -24
+found CM point at discriminant -112
+found CM point at discriminant -40
+found CM point at discriminant -84
+found CM point at discriminant -132
+found CM point at discriminant -1540
+found CM point at discriminant -1848
+
+labeling the rational points:
+  disc = -24 -> rats[3], (0 : -2 : 1), (CM hyperelliptic)
+  disc = -112 -> rats[11], (-1 : 56 : 3), (CM hyperelliptic)
+  disc = -1848 -> rats[12], (4 : -22 : 1), (CM hyperelliptic)
+  disc = -7 -> rats[5], (1 : -4 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -132 -> rats[13], (4 : 22 : 1), (CM hyperelliptic)
+  disc = -1540 -> rats[9], (-3 : 77 : 2), (CM hyperelliptic)
+  disc = -40 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -52 -> rats[4], (0 : 2 : 1), (CM hyperelliptic)
+  disc = -84 -> rats[7], (2 : 0 : 1), (CM hyperelliptic)
+  disc = -28 -> rats[6], (1 : 4 : 1) (CM hyperelliptic, elliptic order 2)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 10 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 11 CM+cusp, 2 exceptional
+  exceptional: rats[8] = (-3 : -77 : 2)
+  exceptional: rats[10] = (-1 : -56 : 3)
+Involution pairs found: 2
+  rats[8] = (-3 : -77 : 2) is hyperelliptic involution of rats[9] (CM disc { -1540 })
+  rats[10] = (-1 : -56 : 3) is hyperelliptic involution of rats[11] (CM disc { -112 })
+All exceptional points explained: true
+X_0(154)*: 2 exceptional point(s)
+  candidate quadratic-CM discs (known + degree-2 list): [ -55, -63, -68, -220, -252, -264, -292, -308, -420, -448, -616, -868, -952, -1672, -2772, -8008, -8932 ]
+  exceptional (-3 : -77 : 2) |--> Q = (1/4 : 3/8 : 1); analyzing fiber...
+    CM partners proved for discs [ -63 ] of [ -63 ]
+  exceptional (-1 : -56 : 3) |--> Q = (-26/225 : -1243/3375 : 1); analyzing fiber...
+  (-3 : -77 : 2): fiber x + quadratic CM pair of disc -63 over Number Field with defining polynomial x^2 + x - 5 over the Rational Field; special_fiber true
+  (-1 : -56 : 3): fiber x + quadratic pair over Number Field with defining polynomial x^2 - 44/5*x + 52/5 over the Rational Field, NOT CM; special_fiber false
+
+  ---- triple cover X_0(154)* -> 154a1 ----
+M = 154, d = 154: E^C_f = 154a1 (E_f = 154a1), delta_f = 3, factors [], expected degree 3
+[BuildTripleCover] building model of X_0(154)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 154
+done (0.070 s)
+[cache] loaded triple-cover map for (M=154, 154a1)
+found 13 small rational points on X_0(154)* (bound 10000)
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -52
+found CM point at discriminant -24
+found CM point at discriminant -112
+found CM point at discriminant -40
+found CM point at discriminant -84
+found CM point at discriminant -132
+found CM point at discriminant -1540
+found CM point at discriminant -1848
+
+labeling the rational points:
+  disc = -24 -> rats[3], (0 : -2 : 1), (CM hyperelliptic)
+  disc = -112 -> rats[11], (-1 : 56 : 3), (CM hyperelliptic)
+  disc = -1848 -> rats[12], (4 : -22 : 1), (CM hyperelliptic)
+  disc = -7 -> rats[5], (1 : -4 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -132 -> rats[13], (4 : 22 : 1), (CM hyperelliptic)
+  disc = -1540 -> rats[9], (-3 : 77 : 2), (CM hyperelliptic)
+  disc = -40 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -52 -> rats[4], (0 : 2 : 1), (CM hyperelliptic)
+  disc = -84 -> rats[7], (2 : 0 : 1), (CM hyperelliptic)
+  disc = -28 -> rats[6], (1 : 4 : 1) (CM hyperelliptic, elliptic order 2)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 10 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 11 CM+cusp, 2 exceptional
+  exceptional: rats[8] = (-3 : -77 : 2)
+  exceptional: rats[10] = (-1 : -56 : 3)
+Involution pairs found: 2
+  rats[8] = (-3 : -77 : 2) is hyperelliptic involution of rats[9] (CM disc { -1540 })
+  rats[10] = (-1 : -56 : 3) is hyperelliptic involution of rats[11] (CM disc { -112 })
+All exceptional points explained: true
+X_0(154)*: 2 exceptional point(s)
+  candidate quadratic-CM discs (known + degree-2 list): [ -55, -63, -68, -220, -252, -264, -292, -308, -420, -448, -616, -868, -952, -1672, -2772, -8008, -8932 ]
+  exceptional (-3 : -77 : 2) |--> Q = (-13/4 : -75/8 : 1); analyzing fiber...
+  exceptional (-1 : -56 : 3) |--> Q = (-5/9 : 256/27 : 1); analyzing fiber...
+    CM partners proved for discs [ -28 ] of [ -28 ]
+  (-3 : -77 : 2): fiber x + quadratic pair over Number Field with defining polynomial x^2 + x + 3 over the Rational Field, NOT CM; special_fiber false
+  (-1 : -56 : 3): fiber x + rational point (1 : 4 : 1) [CM disc -28], mult 2; special_fiber true
+[cache] loaded 3000-term star forms for level 158
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -232
+found CM point at discriminant -148
+found CM point at discriminant -24
+  disc = -148 -> rats[6], (2 : 1 : 1), (CM hyperelliptic)
+  disc = -24 -> rats[4], (0 : 1 : 1), (CM hyperelliptic)
+  disc = -232 -> rats[5], (2 : -1 : 1), (CM hyperelliptic)
+  disc = -7 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -12 -> rats[3], (0 : -1 : 1), (CM hyperelliptic)
+  disc = -28 -> rats[8], (1 : 1 : 2), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Labelled 7 CM+cusp, 1 exceptional
+  exceptional: rats[7] = (1 : -1 : 2)
+Involution pairs found: 1
+  rats[7] = (1 : -1 : 2) is hyperelliptic involution of rats[8] (CM disc { -28 })
+All exceptional points explained: true
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -232
+found CM point at discriminant -148
+found CM point at discriminant -24
+N = 158: 8 rational points, 1 exceptional, labels proved
+  Aut_Q = C2^2, 2 involution(s) with genus 1 quotient
+[cache] loaded 3000-term star forms for level 161
+found CM point at discriminant -19
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -91
+found CM point at discriminant -112
+found CM point at discriminant -115
+found CM point at discriminant -483
+  disc = -91 -> rats[3], (-1 : -7 : 1), (CM hyperelliptic)
+  disc = -112 -> rats[8], (-1 : 35 : 2), (CM hyperelliptic)
+  disc = -7 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -483 -> rats[4], (-1 : 7 : 1), (CM hyperelliptic)
+  disc = -19 -> rats[6], (1 : 1 : 1), (CM hyperelliptic)
+  disc = -115 -> rats[5], (1 : -1 : 1), (CM hyperelliptic)
+  disc = -28 -> rats[9], (-1 : -209 : 4) (CM hyperelliptic, elliptic order 2)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 7 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 8 CM+cusp, 2 exceptional
+  exceptional: rats[7] = (-1 : -35 : 2)
+  exceptional: rats[10] = (-1 : 209 : 4)
+Involution pairs found: 2
+  rats[7] = (-1 : -35 : 2) is hyperelliptic involution of rats[8] (CM disc { -112 })
+  rats[10] = (-1 : 209 : 4) is hyperelliptic involution of rats[9] (CM disc { -28 })
+All exceptional points explained: true
+found CM point at discriminant -19
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -91
+found CM point at discriminant -112
+found CM point at discriminant -115
+found CM point at discriminant -483
+N = 161: 10 rational points, 2 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] loaded 3000-term star forms for level 165
+found CM point at discriminant -11
+found CM point at discriminant -51
+found CM point at discriminant -99
+found CM point at discriminant -24
+found CM point at discriminant -35
+found CM point at discriminant -435
+found CM point at discriminant -120
+found CM point at discriminant -195
+found CM point at discriminant -1320
+found CM point at discriminant -1155
+  disc = -11 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -435 -> rats[6], (2 : -5 : 1), (CM hyperelliptic)
+  disc = -120 -> rats[9], (-1 : 15 : 2), (CM hyperelliptic)
+  disc = -195 -> rats[3], (0 : -3 : 1), (CM hyperelliptic)
+  disc = -35 -> rats[7], (2 : 5 : 1), (CM hyperelliptic)
+  disc = -1320 -> rats[13], (5 : -99 : 2), (CM hyperelliptic)
+  disc = -51 -> rats[4], (0 : 3 : 1), (CM hyperelliptic)
+  disc = -1155 -> rats[10], (-3 : 0 : 1), (CM hyperelliptic)
+  disc = -24 -> rats[5], (1 : 0 : 1), (CM hyperelliptic)
+  disc = -99 -> rats[11], (2 : -55 : 3), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 10 CM labels and the cusp label; the 3 exceptional point(s) are neither cusp nor CM
+Labelled 11 CM+cusp, 3 exceptional
+  exceptional: rats[8] = (-1 : -15 : 2)
+  exceptional: rats[12] = (2 : 55 : 3)
+  exceptional: rats[14] = (5 : 99 : 2)
+Involution pairs found: 3
+  rats[8] = (-1 : -15 : 2) is hyperelliptic involution of rats[9] (CM disc { -120 })
+  rats[12] = (2 : 55 : 3) is hyperelliptic involution of rats[11] (CM disc { -99 })
+  rats[14] = (5 : 99 : 2) is hyperelliptic involution of rats[13] (CM disc { -1320 })
+All exceptional points explained: true
+found CM point at discriminant -11
+found CM point at discriminant -51
+found CM point at discriminant -99
+found CM point at discriminant -24
+found CM point at discriminant -35
+found CM point at discriminant -435
+found CM point at discriminant -120
+found CM point at discriminant -195
+found CM point at discriminant -1320
+found CM point at discriminant -1155
+N = 165: 14 rational points, 3 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] loaded 3000-term star forms for level 166
+found CM point at discriminant -8
+found CM point at discriminant -88
+found CM point at discriminant -52
+found CM point at discriminant -232
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -72
+  disc = -24 -> rats[6], (1 : 2 : 1), (CM hyperelliptic)
+  disc = -232 -> rats[7], (-3 : -10 : 1), (CM hyperelliptic)
+  disc = -88 -> rats[5], (1 : -2 : 1), (CM hyperelliptic)
+  disc = -8 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -20 -> rats[4], (0 : 1 : 1), (CM hyperelliptic)
+  disc = -72 -> rats[9], (-1 : -10 : 3), (CM hyperelliptic)
+  disc = -52 -> rats[3], (0 : -1 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 7 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 8 CM+cusp, 2 exceptional
+  exceptional: rats[8] = (-3 : 10 : 1)
+  exceptional: rats[10] = (-1 : 10 : 3)
+Involution pairs found: 2
+  rats[8] = (-3 : 10 : 1) is hyperelliptic involution of rats[7] (CM disc { -232 })
+  rats[10] = (-1 : 10 : 3) is hyperelliptic involution of rats[9] (CM disc { -72 })
+All exceptional points explained: true
+found CM point at discriminant -8
+found CM point at discriminant -88
+found CM point at discriminant -52
+found CM point at discriminant -232
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -72
+N = 166: 10 rational points, 2 exceptional, labels proved
+  Aut_Q = C2^2, 2 involution(s) with genus 1 quotient
+[cache] saved 3000-term star forms for level 167
+found CM point at discriminant -43
+found CM point at discriminant -163
+found CM point at discriminant -67
+  disc = -67 -> rats[3], (-1 : -1 : 1), (CM hyperelliptic)
+  disc = -43 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -163 -> rats[4], (-1 : 1 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 3 CM labels and the cusp label; the 0 exceptional point(s) are neither cusp nor CM
+Labelled 4 CM+cusp, 0 exceptional
+found CM point at discriminant -43
+found CM point at discriminant -163
+found CM point at discriminant -67
+N = 167: 4 rational points, 0 exceptional, labels proved
+[cache] saved 3000-term star forms for level 170
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -36
+found CM point at discriminant -340
+found CM point at discriminant -280
+found CM point at discriminant -120
+  disc = -60 -> rats[8], (2 : 5 : 1), (CM hyperelliptic)
+  disc = -4 -> rats[12], (5 : 38 : 3) (CM hyperelliptic, elliptic order 4)
+  disc = -36 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -120 -> rats[9], (-1 : -5 : 2), (CM hyperelliptic)
+  disc = -100 -> rats[5], (0 : -1 : 1), (CM hyperelliptic)
+  disc = -340 -> rats[4], (-1 : 2 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -15 -> rats[6], (0 : 1 : 1), (CM hyperelliptic)
+  disc = -16 -> rats[3], (-1 : -2 : 1), (CM hyperelliptic)
+  disc = -280 -> rats[7], (2 : -5 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 9 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 10 CM+cusp, 2 exceptional
+  exceptional: rats[10] = (-1 : 5 : 2)
+  exceptional: rats[11] = (5 : -38 : 3)
+Involution pairs found: 2
+  rats[10] = (-1 : 5 : 2) is hyperelliptic involution of rats[9] (CM disc { -120 })
+  rats[11] = (5 : -38 : 3) is hyperelliptic involution of rats[12] (CM disc { -4 })
+All exceptional points explained: true
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -36
+found CM point at discriminant -340
+found CM point at discriminant -280
+found CM point at discriminant -120
+N = 170: 12 rational points, 2 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] saved 3000-term star forms for level 177
+found CM point at discriminant -8
+found CM point at discriminant -11
+found CM point at discriminant -267
+found CM point at discriminant -24
+  disc = -267 -> rats[5], (3 : -17 : 2), (CM hyperelliptic)
+  disc = -24 -> rats[3], (0 : -1 : 1), (CM hyperelliptic)
+  disc = -11 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -8 -> rats[4], (0 : 1 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 4 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Labelled 5 CM+cusp, 1 exceptional
+  exceptional: rats[6] = (3 : 17 : 2)
+Involution pairs found: 1
+  rats[6] = (3 : 17 : 2) is hyperelliptic involution of rats[5] (CM disc { -267 })
+All exceptional points explained: true
+found CM point at discriminant -8
+found CM point at discriminant -11
+found CM point at discriminant -267
+found CM point at discriminant -24
+N = 177: 6 rational points, 1 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] saved 3000-term star forms for level 186
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+found CM point at discriminant -84
+found CM point at discriminant -228
+found CM point at discriminant -168
+found CM point at discriminant -372
+found CM point at discriminant -708
+found CM point at discriminant -120
+  disc = -12 -> rats[2], (1 : 1/2 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -708 -> rats[9], (2 : -9/2 : 1), (CM hyperelliptic)
+  disc = -120 -> rats[8], (1 : 3/2 : 1), (CM hyperelliptic)
+  disc = -60 -> rats[10], (2 : 9/2 : 1), (CM hyperelliptic)
+  disc = -15 -> rats[5], (0 : -1/2 : 1), (CM hyperelliptic)
+  disc = -228 -> rats[4], (-1 : 3/2 : 1), (CM hyperelliptic)
+  disc = -168 -> rats[7], (1 : -3/2 : 1), (CM hyperelliptic)
+  disc = -48 -> rats[12], (-1/2 : 3/16 : 1), (CM hyperelliptic)
+  disc = -24 -> rats[6], (0 : 1/2 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -84 -> rats[3], (-1 : -3/2 : 1), (CM hyperelliptic)
+  disc = -372 -> rats[14], (-4/3 : 143/54 : 1) (CM hyperelliptic, elliptic order 2)
+  Cusp -> rats[1] (1 : -1/2 : 0)
+Proved: all 11 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 12 CM+cusp, 2 exceptional
+  exceptional: rats[11] = (-1/2 : -3/16 : 1)
+  exceptional: rats[13] = (-4/3 : -143/54 : 1)
+Involution pairs found: 2
+  rats[11] = (-1/2 : -3/16 : 1) is hyperelliptic involution of rats[12] (CM disc { -48 })
+  rats[13] = (-4/3 : -143/54 : 1) is hyperelliptic involution of rats[14] (CM disc { -372 })
+All exceptional points explained: true
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+found CM point at discriminant -84
+found CM point at discriminant -228
+found CM point at discriminant -168
+found CM point at discriminant -372
+found CM point at discriminant -708
+found CM point at discriminant -120
+N = 186: 14 rational points, 2 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] saved 3000-term star forms for level 191
+found CM point at discriminant -19
+found CM point at discriminant -7
+found CM point at discriminant -11
+found CM point at discriminant -28
+  disc = -11 -> rats[3], (0 : -1 : 1), (CM hyperelliptic)
+  disc = -7 -> rats[4], (0 : 1 : 1), (CM hyperelliptic)
+  disc = -19 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -28 -> rats[6], (2 : 11 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 4 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Labelled 5 CM+cusp, 1 exceptional
+  exceptional: rats[5] = (2 : -11 : 1)
+Involution pairs found: 1
+  rats[5] = (2 : -11 : 1) is hyperelliptic involution of rats[6] (CM disc { -28 })
+All exceptional points explained: true
+found CM point at discriminant -19
+found CM point at discriminant -7
+found CM point at discriminant -11
+found CM point at discriminant -28
+N = 191: 6 rational points, 1 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] saved 3000-term star forms for level 205
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -115
+found CM point at discriminant -40
+found CM point at discriminant -1435
+  disc = -4 -> rats[5], (-2 : -7 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -40 -> rats[4], (0 : 1 : 1), (CM hyperelliptic)
+  disc = -16 -> rats[3], (0 : -1 : 1), (CM hyperelliptic)
+  disc = -115 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -1435 -> rats[6], (-2 : 7 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 5 CM labels and the cusp label; the 0 exceptional point(s) are neither cusp nor CM
+Labelled 6 CM+cusp, 0 exceptional
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -115
+found CM point at discriminant -40
+found CM point at discriminant -1435
+N = 205: 6 rational points, 0 exceptional, labels proved
+[cache] saved 3000-term star forms for level 206
+found CM point at discriminant -12
+found CM point at discriminant -88
+found CM point at discriminant -148
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -40
+  disc = -148 -> rats[7], (1 : -19 : 2), (CM hyperelliptic)
+  disc = -24 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -88 -> rats[4], (-1 : 1 : 1), (CM hyperelliptic)
+  disc = -12 -> rats[3], (-1 : -1 : 1), (CM hyperelliptic)
+  disc = -40 -> rats[5], (0 : -1 : 1), (CM hyperelliptic)
+  disc = -20 -> rats[6], (0 : 1 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Labelled 7 CM+cusp, 1 exceptional
+  exceptional: rats[8] = (1 : 19 : 2)
+Involution pairs found: 1
+  rats[8] = (1 : 19 : 2) is hyperelliptic involution of rats[7] (CM disc { -148 })
+All exceptional points explained: true
+found CM point at discriminant -12
+found CM point at discriminant -88
+found CM point at discriminant -148
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -40
+N = 206: 8 rational points, 1 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] loaded 3000-term star forms for level 209
+found CM point at discriminant -19
+found CM point at discriminant -8
+found CM point at discriminant -88
+found CM point at discriminant -627
+  disc = -88 -> rats[4], (0 : 2 : 1), (CM hyperelliptic)
+  disc = -627 -> rats[6], (-1 : 19 : 2), (CM hyperelliptic)
+  disc = -8 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -19 -> rats[3], (0 : -2 : 1) (CM hyperelliptic, elliptic order 2)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 4 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Labelled 5 CM+cusp, 1 exceptional
+  exceptional: rats[5] = (-1 : -19 : 2)
+Involution pairs found: 1
+  rats[5] = (-1 : -19 : 2) is hyperelliptic involution of rats[6] (CM disc { -627 })
+All exceptional points explained: true
+found CM point at discriminant -19
+found CM point at discriminant -8
+found CM point at discriminant -88
+found CM point at discriminant -627
+N = 209: 6 rational points, 1 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] saved 3000-term star forms for level 213
+found CM point at discriminant -11
+found CM point at discriminant -51
+found CM point at discriminant -123
+  disc = -123 -> rats[3], (1 : -1 : 1), (CM hyperelliptic)
+  disc = -11 -> rats[4], (1 : 1 : 1), (CM hyperelliptic)
+  disc = -51 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 3 CM labels and the cusp label; the 0 exceptional point(s) are neither cusp nor CM
+Labelled 4 CM+cusp, 0 exceptional
+found CM point at discriminant -11
+found CM point at discriminant -51
+found CM point at discriminant -123
+N = 213: 4 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 215
+found CM point at discriminant -19
+found CM point at discriminant -235
+found CM point at discriminant -115
+  disc = -19 -> rats[4], (1 : 1 : 1), (CM hyperelliptic)
+  disc = -115 -> rats[6], (2 : 10 : 1), (CM hyperelliptic)
+  disc = -235 -> rats[3], (1 : -1 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 3 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 4 CM+cusp, 2 exceptional
+  exceptional: rats[2] = (1 : 1 : 0)
+  exceptional: rats[5] = (2 : -10 : 1)
+Involution pairs found: 2
+  rats[2] = (1 : 1 : 0) and rats[1] = (1 : -1 : 0) are a hyperelliptic involution pair
+  rats[5] = (2 : -10 : 1) is hyperelliptic involution of rats[6] (CM disc { -115 })
+All exceptional points explained: true
+found CM point at discriminant -19
+found CM point at discriminant -235
+found CM point at discriminant -115
+N = 215: 6 rational points, 2 exceptional, labels proved
+  Aut_Q = C2^2, 2 involution(s) with genus 1 quotient
+[cache] saved 3000-term star forms for level 221
+found CM point at discriminant -4
+found CM point at discriminant -43
+found CM point at discriminant -16
+found CM point at discriminant -51
+  disc = -4 -> rats[6], (1 : 9 : 2) (CM hyperelliptic, elliptic order 2)
+  disc = -43 -> rats[3], (0 : -1 : 1), (CM hyperelliptic)
+  disc = -51 -> rats[4], (0 : 1 : 1), (CM hyperelliptic)
+  disc = -16 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 4 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Labelled 5 CM+cusp, 1 exceptional
+  exceptional: rats[5] = (1 : -9 : 2)
+Involution pairs found: 1
+  rats[5] = (1 : -9 : 2) is hyperelliptic involution of rats[6] (CM disc { -4 })
+All exceptional points explained: true
+found CM point at discriminant -4
+found CM point at discriminant -43
+found CM point at discriminant -16
+found CM point at discriminant -51
+N = 221: 6 rational points, 1 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] loaded 3000-term star forms for level 230
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -20
+found CM point at discriminant -40
+found CM point at discriminant -180
+found CM point at discriminant -520
+found CM point at discriminant -120
+found CM point at discriminant -1380
+  disc = -60 -> rats[7], (-2 : -5/2 : 1), (CM hyperelliptic)
+  disc = -1380 -> rats[8], (-2 : 5/2 : 1), (CM hyperelliptic)
+  disc = -180 -> rats[10], (3 : 35/2 : 1), (CM hyperelliptic)
+  disc = -120 -> rats[6], (1 : 5/2 : 1), (CM hyperelliptic)
+  disc = -40 -> rats[2], (1 : 1/2 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -15 -> rats[4], (0 : 1/2 : 1), (CM hyperelliptic)
+  disc = -20 -> rats[3], (0 : -1/2 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -520 -> rats[5], (1 : -5/2 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1/2 : 0)
+Proved: all 8 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Labelled 9 CM+cusp, 1 exceptional
+  exceptional: rats[9] = (3 : -35/2 : 1)
+Involution pairs found: 1
+  rats[9] = (3 : -35/2 : 1) is hyperelliptic involution of rats[10] (CM disc { -180 })
+All exceptional points explained: true
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -20
+found CM point at discriminant -40
+found CM point at discriminant -180
+found CM point at discriminant -520
+found CM point at discriminant -120
+found CM point at discriminant -1380
+N = 230: 10 rational points, 1 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] saved 3000-term star forms for level 255
+found CM point at discriminant -51
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -35
+found CM point at discriminant -240
+found CM point at discriminant -120
+found CM point at discriminant -795
+found CM point at discriminant -195
+found CM point at discriminant -3315
+  disc = -60 -> rats[11], (3 : -38 : 5) (CM hyperelliptic, elliptic order 2)
+  disc = -795 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -35 -> rats[6], (0 : 1 : 1), (CM hyperelliptic)
+  disc = -120 -> rats[7], (-2 : -5 : 1), (CM hyperelliptic)
+  disc = -240 -> rats[3], (-1 : -2 : 1), (CM hyperelliptic)
+  disc = -195 -> rats[10], (1 : 5 : 2), (CM hyperelliptic)
+  disc = -51 -> rats[5], (0 : -1 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -15 -> rats[4], (-1 : 2 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -3315 -> rats[8], (-2 : 5 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 9 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 10 CM+cusp, 2 exceptional
+  exceptional: rats[9] = (1 : -5 : 2)
+  exceptional: rats[12] = (3 : 38 : 5)
+Involution pairs found: 2
+  rats[9] = (1 : -5 : 2) is hyperelliptic involution of rats[10] (CM disc { -195 })
+  rats[12] = (3 : 38 : 5) is hyperelliptic involution of rats[11] (CM disc { -60 })
+All exceptional points explained: true
+found CM point at discriminant -51
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -35
+found CM point at discriminant -240
+found CM point at discriminant -120
+found CM point at discriminant -795
+found CM point at discriminant -195
+found CM point at discriminant -3315
+N = 255: 12 rational points, 2 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] saved 3000-term star forms for level 266
+found CM point at discriminant -12
+found CM point at discriminant -52
+found CM point at discriminant -40
+found CM point at discriminant -280
+found CM point at discriminant -84
+found CM point at discriminant -532
+  disc = -532 -> rats[8], (-5 : 83 : 2) (CM hyperelliptic, elliptic order 2)
+  disc = -12 -> rats[4], (-1 : 1 : 1), (CM hyperelliptic)
+  disc = -40 -> rats[6], (0 : 1 : 1), (CM hyperelliptic)
+  disc = -52 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -280 -> rats[5], (0 : -1 : 1), (CM hyperelliptic)
+  disc = -84 -> rats[3], (-1 : -1 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Labelled 7 CM+cusp, 1 exceptional
+  exceptional: rats[7] = (-5 : -83 : 2)
+Involution pairs found: 1
+  rats[7] = (-5 : -83 : 2) is hyperelliptic involution of rats[8] (CM disc { -532 })
+All exceptional points explained: true
+found CM point at discriminant -12
+found CM point at discriminant -52
+found CM point at discriminant -40
+found CM point at discriminant -280
+found CM point at discriminant -84
+found CM point at discriminant -532
+N = 266: 8 rational points, 1 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] loaded 3000-term star forms for level 285
+found CM point at discriminant -51
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -75
+found CM point at discriminant -240
+found CM point at discriminant -1995
+  disc = -60 -> rats[4], (-1 : 2 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -240 -> rats[7], (3 : 12 : 1), (CM hyperelliptic)
+  disc = -75 -> rats[5], (0 : 0 : 1), (CM hyperelliptic)
+  disc = -51 -> rats[2], (1 : 1/2 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -15 -> rats[3], (-1 : -2 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -1995 -> rats[9], (-3/2 : 57/16 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1/2 : 0)
+Proved: all 6 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 7 CM+cusp, 2 exceptional
+  exceptional: rats[6] = (3 : -12 : 1)
+  exceptional: rats[8] = (-3/2 : -57/16 : 1)
+Involution pairs found: 2
+  rats[6] = (3 : -12 : 1) is hyperelliptic involution of rats[7] (CM disc { -240 })
+  rats[8] = (-3/2 : -57/16 : 1) is hyperelliptic involution of rats[9] (CM disc { -1995 })
+All exceptional points explained: true
+found CM point at discriminant -51
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -75
+found CM point at discriminant -240
+found CM point at discriminant -1995
+N = 285: 9 rational points, 2 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+
+  ---- triple cover X_0(285)* -> 57a1 ----
+M = 285, d = 57: E^C_f = 57a1 (E_f = 57a1), delta_f = 1, factors [ <5, 3> ], expected degree 3
+[BuildTripleCover] building model of X_0(285)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 285
+done (0.210 s)
+[cache] loaded triple-cover map for (M=285, 57a1)
+found 9 small rational points on X_0(285)* (bound 10000)
+found CM point at discriminant -51
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -75
+found CM point at discriminant -240
+found CM point at discriminant -1995
+
+labeling the rational points:
+  disc = -60 -> rats[4], (-1 : 2 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -240 -> rats[7], (3 : 12 : 1), (CM hyperelliptic)
+  disc = -75 -> rats[5], (0 : 0 : 1), (CM hyperelliptic)
+  disc = -51 -> rats[2], (1 : 1/2 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -15 -> rats[3], (-1 : -2 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -1995 -> rats[9], (-3/2 : 57/16 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1/2 : 0)
+Proved: all 6 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 7 CM+cusp, 2 exceptional
+  exceptional: rats[6] = (3 : -12 : 1)
+  exceptional: rats[8] = (-3/2 : -57/16 : 1)
+Involution pairs found: 2
+  rats[6] = (3 : -12 : 1) is hyperelliptic involution of rats[7] (CM disc { -240 })
+  rats[8] = (-3/2 : -57/16 : 1) is hyperelliptic involution of rats[9] (CM disc { -1995 })
+All exceptional points explained: true
+X_0(285)*: 2 exceptional point(s)
+  candidate quadratic-CM discs (known + degree-2 list): [ -84, -155, -171, -219, -420, -456, -660, -915, -960, -1155, -1380, -2280, -2451, -8835 ]
+  exceptional (3 : -12 : 1) |--> Q = (995/49 : -30701/343 : 1); analyzing fiber...
+  exceptional (-3/2 : -57/16 : 1) |--> Q = (5/4 : -7/8 : 1); analyzing fiber...
+    CM partners proved for discs [ -219 ] of [ -219 ]
+  (3 : -12 : 1): fiber x + quadratic pair over Number Field with defining polynomial x^2 - 20/7*x + 16/7 over the Rational Field, NOT CM; special_fiber false
+  (-3/2 : -57/16 : 1): fiber x + quadratic CM pair of disc -219 over Number Field with defining polynomial x^2 + x + 1 over the Rational Field; special_fiber true
+
+  ---- triple cover X_0(285)* -> 285b1 ----
+M = 285, d = 285: E^C_f = 285b1 (E_f = 285b1), delta_f = 3, factors [], expected degree 3
+[BuildTripleCover] building model of X_0(285)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 285
+done (0.210 s)
+[cache] loaded triple-cover map for (M=285, 285b1)
+found 9 small rational points on X_0(285)* (bound 10000)
+found CM point at discriminant -51
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -75
+found CM point at discriminant -240
+found CM point at discriminant -1995
+
+labeling the rational points:
+  disc = -60 -> rats[4], (-1 : 2 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -240 -> rats[7], (3 : 12 : 1), (CM hyperelliptic)
+  disc = -75 -> rats[5], (0 : 0 : 1), (CM hyperelliptic)
+  disc = -51 -> rats[2], (1 : 1/2 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -15 -> rats[3], (-1 : -2 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -1995 -> rats[9], (-3/2 : 57/16 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1/2 : 0)
+Proved: all 6 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 7 CM+cusp, 2 exceptional
+  exceptional: rats[6] = (3 : -12 : 1)
+  exceptional: rats[8] = (-3/2 : -57/16 : 1)
+Involution pairs found: 2
+  rats[6] = (3 : -12 : 1) is hyperelliptic involution of rats[7] (CM disc { -240 })
+  rats[8] = (-3/2 : -57/16 : 1) is hyperelliptic involution of rats[9] (CM disc { -1995 })
+All exceptional points explained: true
+X_0(285)*: 2 exceptional point(s)
+  candidate quadratic-CM discs (known + degree-2 list): [ -84, -155, -171, -219, -420, -456, -660, -915, -960, -1155, -1380, -2280, -2451, -8835 ]
+  exceptional (3 : -12 : 1) |--> Q = (6 : -19 : 1); analyzing fiber...
+    CM partners proved for discs [ -15 ] of [ -15 ]
+  exceptional (-3/2 : -57/16 : 1) |--> Q = (27/4 : -179/8 : 1); analyzing fiber...
+  (3 : -12 : 1): fiber x + rational point (-1 : -2 : 1) [CM disc -15], mult 2; special_fiber true
+  (-3/2 : -57/16 : 1): fiber x + quadratic pair over Number Field with defining polynomial x^2 - 5/2*x - 2 over the Rational Field, NOT CM; special_fiber false
+[cache] loaded 3000-term star forms for level 286
+found CM point at discriminant -88
+found CM point at discriminant -52
+found CM point at discriminant -40
+  disc = -88 -> rats[4], (-1 : 2 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -40 -> rats[2], (1 : 1/2 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -52 -> rats[3], (-1 : -2 : 1) (CM hyperelliptic, elliptic order 2)
+  Cusp -> rats[1] (1 : -1/2 : 0)
+Proved: all 3 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 4 CM+cusp, 2 exceptional
+  exceptional: rats[5] = (5/2 : -143/16 : 1)
+  exceptional: rats[6] = (5/2 : 143/16 : 1)
+Involution pairs found: 0
+All exceptional points explained: false
+found CM point at discriminant -88
+found CM point at discriminant -52
+found CM point at discriminant -40
+N = 286: 6 rational points, 2 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+
+  ---- triple cover X_0(286)* -> 143a1 ----
+M = 286, d = 143: E^C_f = 143a1 (E_f = 143a1), delta_f = 1, factors [ <2, 3> ], expected degree 3
+[BuildTripleCover] building model of X_0(286)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 286
+done (0.220 s)
+[cache] loaded triple-cover map for (M=286, 143a1)
+found 6 small rational points on X_0(286)* (bound 10000)
+found CM point at discriminant -88
+found CM point at discriminant -52
+found CM point at discriminant -40
+
+labeling the rational points:
+  disc = -88 -> rats[4], (-1 : 2 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -40 -> rats[2], (1 : 1/2 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -52 -> rats[3], (-1 : -2 : 1) (CM hyperelliptic, elliptic order 2)
+  Cusp -> rats[1] (1 : -1/2 : 0)
+Proved: all 3 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 4 CM+cusp, 2 exceptional
+  exceptional: rats[5] = (5/2 : -143/16 : 1)
+  exceptional: rats[6] = (5/2 : 143/16 : 1)
+Involution pairs found: 0
+All exceptional points explained: false
+X_0(286)*: 2 exceptional point(s)
+  candidate quadratic-CM discs (known + degree-2 list): [ -39, -55, -68, -120, -156, -208, -220, -260, -264, -308, -352, -468, -568, -660, -792, -1716, -1768, -3432, -8008 ]
+  exceptional (5/2 : -143/16 : 1) |--> Q = (4 : -7 : 1); analyzing fiber...
+    CM partners proved for discs [ -39 ] of [ -39 ]
+  exceptional (5/2 : 143/16 : 1) |--> Q = (29/4 : -147/8 : 1); analyzing fiber...
+  (5/2 : -143/16 : 1): fiber x + quadratic CM pair of disc -39 over Number Field with defining polynomial x^2 - 3*x - 1 over the Rational Field; special_fiber true
+  (5/2 : 143/16 : 1): fiber x + quadratic pair over Number Field with defining polynomial x^2 - 3*x - 1 over the Rational Field, NOT CM; special_fiber false
+
+  ---- triple cover X_0(286)* -> 286c1 ----
+M = 286, d = 286: E^C_f = 286c1 (E_f = 286c1), delta_f = 3, factors [], expected degree 3
+[BuildTripleCover] building model of X_0(286)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 286
+done (0.220 s)
+[cache] loaded triple-cover map for (M=286, 286c1)
+found 6 small rational points on X_0(286)* (bound 10000)
+found CM point at discriminant -88
+found CM point at discriminant -52
+found CM point at discriminant -40
+
+labeling the rational points:
+  disc = -88 -> rats[4], (-1 : 2 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -40 -> rats[2], (1 : 1/2 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -52 -> rats[3], (-1 : -2 : 1) (CM hyperelliptic, elliptic order 2)
+  Cusp -> rats[1] (1 : -1/2 : 0)
+Proved: all 3 CM labels and the cusp label; the 2 exceptional point(s) are neither cusp nor CM
+Labelled 4 CM+cusp, 2 exceptional
+  exceptional: rats[5] = (5/2 : -143/16 : 1)
+  exceptional: rats[6] = (5/2 : 143/16 : 1)
+Involution pairs found: 0
+All exceptional points explained: false
+X_0(286)*: 2 exceptional point(s)
+  candidate quadratic-CM discs (known + degree-2 list): [ -39, -55, -68, -120, -156, -208, -220, -260, -264, -308, -352, -468, -568, -660, -792, -1716, -1768, -3432, -8008 ]
+  exceptional (5/2 : -143/16 : 1) |--> Q = (97/9 : -1042/27 : 1); analyzing fiber...
+  exceptional (5/2 : 143/16 : 1) |--> Q = (15/4 : -37/8 : 1); analyzing fiber...
+    CM partners proved for discs [ -220 ] of [ -220 ]
+  (5/2 : -143/16 : 1): fiber x + quadratic pair over Number Field with defining polynomial x^2 - 1/3*x + 1/3 over the Rational Field, NOT CM; special_fiber false
+  (5/2 : 143/16 : 1): fiber x + quadratic CM pair of disc -220 over Number Field with defining polynomial x^2 - 1/3*x + 1/3 over the Rational Field; special_fiber true
+[cache] saved 3000-term star forms for level 287
+found CM point at discriminant -91
+found CM point at discriminant -1435
+  disc = -91 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -1435 -> rats[3], (-2 : -9 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 2 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Labelled 3 CM+cusp, 1 exceptional
+  exceptional: rats[4] = (-2 : 9 : 1)
+Involution pairs found: 1
+  rats[4] = (-2 : 9 : 1) is hyperelliptic involution of rats[3] (CM disc { -1435 })
+All exceptional points explained: true
+found CM point at discriminant -91
+found CM point at discriminant -1435
+N = 287: 4 rational points, 1 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] saved 3000-term star forms for level 299
+found CM point at discriminant -43
+found CM point at discriminant -91
+  disc = -91 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -43 -> rats[3], (-1 : -1 : 2), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 2 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Labelled 3 CM+cusp, 1 exceptional
+  exceptional: rats[4] = (-1 : 1 : 2)
+Involution pairs found: 1
+  rats[4] = (-1 : 1 : 2) is hyperelliptic involution of rats[3] (CM disc { -43 })
+All exceptional points explained: true
+found CM point at discriminant -43
+found CM point at discriminant -91
+N = 299: 4 rational points, 1 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] loaded 3000-term star forms for level 330
+found CM point at discriminant -24
+found CM point at discriminant -84
+found CM point at discriminant -120
+found CM point at discriminant -420
+found CM point at discriminant -1320
+found CM point at discriminant -660
+  disc = -24 -> rats[3], (-1 : -2 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -1320 -> rats[7], (7/8 : -3497/1024 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -120 -> rats[2], (1 : 1/2 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -420 -> rats[5], (0 : -3/2 : 1), (CM hyperelliptic)
+  disc = -660 -> rats[4], (-1 : 2 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -84 -> rats[6], (0 : 3/2 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1/2 : 0)
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Labelled 7 CM+cusp, 1 exceptional
+  exceptional: rats[8] = (7/8 : 3497/1024 : 1)
+Involution pairs found: 1
+  rats[8] = (7/8 : 3497/1024 : 1) is hyperelliptic involution of rats[7] (CM disc { -1320 })
+All exceptional points explained: true
+found CM point at discriminant -24
+found CM point at discriminant -84
+found CM point at discriminant -120
+found CM point at discriminant -420
+found CM point at discriminant -1320
+found CM point at discriminant -660
+N = 330: 8 rational points, 1 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] saved 3000-term star forms for level 357
+found CM point at discriminant -35
+found CM point at discriminant -168
+  disc = -35 -> rats[4], (2 : 14 : 1), (CM hyperelliptic)
+  disc = -168 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 2 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+Labelled 3 CM+cusp, 1 exceptional
+  exceptional: rats[3] = (2 : -14 : 1)
+Involution pairs found: 1
+  rats[3] = (2 : -14 : 1) is hyperelliptic involution of rats[4] (CM disc { -35 })
+All exceptional points explained: true
+found CM point at discriminant -35
+found CM point at discriminant -168
+N = 357: 4 rational points, 1 exceptional, labels proved
+  Aut_Q = C2, 0 involution(s) with genus 1 quotient
+[cache] loaded 3000-term star forms for level 390
+found CM point at discriminant -36
+found CM point at discriminant -120
+found CM point at discriminant -420
+found CM point at discriminant -660
+found CM point at discriminant -5460
+  disc = -5460 -> rats[2], (1 : 1 : 0) (CM hyperelliptic, WPS infinity)
+  disc = -36 -> rats[6], (1 : 2 : 1), (CM hyperelliptic)
+  disc = -120 -> rats[3], (0 : -1 : 1) (CM hyperelliptic, elliptic order 2)
+  disc = -420 -> rats[4], (0 : 1 : 1), (CM hyperelliptic)
+  disc = -660 -> rats[5], (1 : -2 : 1), (CM hyperelliptic)
+  Cusp -> rats[1] (1 : -1 : 0)
+Proved: all 5 CM labels and the cusp label; the 0 exceptional point(s) are neither cusp nor CM
+Labelled 6 CM+cusp, 0 exceptional
+found CM point at discriminant -36
+found CM point at discriminant -120
+found CM point at discriminant -420
+found CM point at discriminant -660
+found CM point at discriminant -5460
+N = 390: 6 rational points, 0 exceptional, labels proved
+
+==================== genus 3: 31 levels, height bound 1000 ====================
+[cache] loaded 3000-term star forms for level 97
+found CM point at discriminant -3
+found CM point at discriminant -4
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -163
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -16
+  disc = -3 -> rats[5] -> (1 : 2 : 1) (CM)
+  disc = -4 -> rats[2] -> (1 : 1 : 1) (CM)
+  disc = -11 -> rats[3] -> (1 : 1 : 0) (CM)
+  disc = -43 -> rats[10] -> (0 : 1 : 0) (CM)
+  disc = -12 -> rats[8] -> (1 : 0 : 1) (CM)
+  disc = -8 -> rats[4] -> (2 : 1 : 1) (CM)
+  disc = -163 -> rats[6] -> (6 : 5/2 : 1) (CM)
+  disc = -16 -> rats[7] -> (3 : 1 : 1) (CM)
+  disc = -27 -> rats[1] -> (4 : 2 : 1) (CM)
+  Cusp -> rats[9]
+Labelled 10 CM+cusp, 0 exceptional
+found CM point at discriminant -3
+found CM point at discriminant -4
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -163
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -16
+N = 97: 10 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 109
+found CM point at discriminant -3
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -16
+  disc = -3 -> rats[6] -> (3/2 : 5/2 : 1) (CM)
+  disc = -4 -> rats[1] -> (0 : 0 : 1) (CM)
+  disc = -7 -> rats[8] -> (1 : 1 : 1) (CM)
+  disc = -12 -> rats[9] -> (1 : 1 : 0) (CM)
+  disc = -43 -> rats[3] -> (2 : 1 : 1) (CM)
+  disc = -16 -> rats[5] -> (2 : 2 : 1) (CM)
+  disc = -27 -> rats[4] -> (0 : 1 : 1) (CM)
+  disc = -28 -> rats[2] -> (1 : 3 : 1) (CM)
+  Cusp -> rats[7]
+Labelled 9 CM+cusp, 0 exceptional
+found CM point at discriminant -3
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -16
+N = 109: 9 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 113
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -163
+found CM point at discriminant -11
+found CM point at discriminant -28
+found CM point at discriminant -16
+  disc = -4 -> rats[1] -> (3 : 2 : 1) (CM)
+  disc = -11 -> rats[8] -> (1 : 1 : 0) (CM)
+  disc = -7 -> rats[4] -> (0 : 1 : 0) (CM)
+  disc = -8 -> rats[7] -> (2 : 1 : 1) (CM)
+  disc = -163 -> rats[2] -> (6 : 3 : 1) (CM)
+  disc = -16 -> rats[6] -> (1 : 0 : 1) (CM)
+  disc = -28 -> rats[5] -> (1 : 1/2 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 8 CM+cusp, 0 exceptional
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -163
+found CM point at discriminant -11
+found CM point at discriminant -28
+found CM point at discriminant -16
+N = 113: 8 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 127
+found CM point at discriminant -3
+found CM point at discriminant -7
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -67
+  disc = -3 -> rats[3] -> (5/2 : 3/2 : 1) (CM)
+  disc = -67 -> rats[1] -> (4 : 2 : 1) (CM)
+  disc = -7 -> rats[4] -> (2 : 1 : 1) (CM)
+  disc = -12 -> rats[2] -> (1 : 1 : 0) (CM)
+  disc = -43 -> rats[8] -> (0 : 1 : 0) (CM)
+  disc = -27 -> rats[5] -> (1 : 0 : 1) (CM)
+  disc = -28 -> rats[6] -> (0 : 1 : 1) (CM)
+  Cusp -> rats[7]
+Labelled 8 CM+cusp, 0 exceptional
+found CM point at discriminant -3
+found CM point at discriminant -7
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -67
+N = 127: 8 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 139
+found CM point at discriminant -19
+found CM point at discriminant -3
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -12
+  disc = -3 -> rats[6] -> (2 : -2 : 1) (CM)
+  disc = -43 -> rats[5] -> (0 : 1 : 1) (CM)
+  disc = -12 -> rats[3] -> (0 : 0 : 1) (CM)
+  disc = -8 -> rats[1] -> (1 : 1 : 1) (CM)
+  disc = -19 -> rats[4] -> (1 : 0 : 1) (CM)
+  disc = -27 -> rats[2] -> (2 : 1 : 1) (CM)
+  Cusp -> rats[7]
+Labelled 7 CM+cusp, 0 exceptional
+found CM point at discriminant -19
+found CM point at discriminant -3
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -27
+found CM point at discriminant -12
+N = 139: 7 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 149
+found CM point at discriminant -19
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -16
+found CM point at discriminant -67
+  disc = -4 -> rats[1] -> (0 : 0 : 1) (CM)
+  disc = -67 -> rats[4] -> (3 : 2 : 1) (CM)
+  disc = -7 -> rats[7] -> (1 : 1 : 1) (CM)
+  disc = -19 -> rats[3] -> (1 : 0 : 1) (CM)
+  disc = -16 -> rats[5] -> (2 : 0 : 1) (CM)
+  disc = -28 -> rats[2] -> (1 : -1 : 1) (CM)
+  Cusp -> rats[6]
+Labelled 7 CM+cusp, 0 exceptional
+found CM point at discriminant -19
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -16
+found CM point at discriminant -67
+N = 149: 7 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 151
+found CM point at discriminant -3
+found CM point at discriminant -7
+found CM point at discriminant -27
+found CM point at discriminant -163
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -67
+  disc = -3 -> rats[4] -> (-1 : -2 : 1) (CM)
+  disc = -67 -> rats[3] -> (2 : 0 : 1) (CM)
+  disc = -7 -> rats[7] -> (0 : 1 : 0) (CM)
+  disc = -12 -> rats[2] -> (1 : 2 : 1) (CM)
+  disc = -163 -> rats[5] -> (4 : 2 : 1) (CM)
+  disc = -27 -> rats[1] -> (2 : 1 : 1) (CM)
+  disc = -28 -> rats[8] -> (2 : 3/2 : 1) (CM)
+  Cusp -> rats[6]
+Labelled 8 CM+cusp, 0 exceptional
+found CM point at discriminant -3
+found CM point at discriminant -7
+found CM point at discriminant -27
+found CM point at discriminant -163
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -67
+N = 151: 8 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 178
+found CM point at discriminant -4
+found CM point at discriminant -8
+found CM point at discriminant -16
+found CM point at discriminant -88
+found CM point at discriminant -100
+found CM point at discriminant -20
+found CM point at discriminant -72
+found CM point at discriminant -36
+found CM point at discriminant -40
+  disc = -4 -> rats[4] -> (1/2 : -5/4 : 1) (CM)
+  disc = -88 -> rats[7] -> (0 : 0 : 1) (CM)
+  disc = -36 -> rats[6] -> (2 : 1 : 1) (CM)
+  disc = -100 -> rats[5] -> (3 : 0 : 1) (CM)
+  disc = -8 -> rats[2] -> (1 : 1 : 1) (CM)
+  disc = -40 -> rats[1] -> (0 : -1 : 1) (CM)
+  disc = -20 -> rats[9] -> (1 : 0 : 1) (CM)
+  disc = -72 -> rats[3] -> (1 : -2 : 1) (CM)
+  disc = -16 -> rats[11] -> (0 : 1 : 0) (CM)
+  Cusp -> rats[10]
+Labelled 10 CM+cusp, 1 exceptional
+  exceptional: rats[8] = (9/4 : 1/2 : 1)
+analyze := false: skipping the coplanarity search
+found CM point at discriminant -4
+found CM point at discriminant -8
+found CM point at discriminant -16
+found CM point at discriminant -88
+found CM point at discriminant -100
+found CM point at discriminant -20
+found CM point at discriminant -72
+found CM point at discriminant -36
+found CM point at discriminant -40
+N = 178: 11 rational points, 1 exceptional, labels proved
+  involution swapping (9/4 : 1/2 : 1) and (1/2 : -5/4 : 1) (CM -4): quotient genus 1
+[cache] loaded 3000-term star forms for level 179
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -163
+found CM point at discriminant -11
+found CM point at discriminant -28
+  disc = -11 -> rats[5] -> (1 : 1 : 1) (CM)
+  disc = -7 -> rats[2] -> (1 : 0 : 1) (CM)
+  disc = -8 -> rats[6] -> (0 : 1 : 0) (CM)
+  disc = -163 -> rats[4] -> (-1 : 3 : 1) (CM)
+  disc = -28 -> rats[1] -> (1 : 2 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 6 CM+cusp, 0 exceptional
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -163
+found CM point at discriminant -11
+found CM point at discriminant -28
+N = 179: 6 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 183
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -147
+found CM point at discriminant -75
+found CM point at discriminant -123
+  disc = -3 -> rats[5] -> (30 : 21 : 1) (CM)
+  disc = -60 -> rats[9] -> (3/2 : 1 : 1) (CM)
+  disc = -123 -> rats[10] -> (0 : -2 : 1) (CM)
+  disc = -12 -> rats[3] -> (2 : 1 : 1) (CM)
+  disc = -75 -> rats[4] -> (0 : 1 : 1) (CM)
+  disc = -15 -> rats[6] -> (1/2 : 0 : 1) (CM)
+  disc = -27 -> rats[2] -> (0 : 0 : 1) (CM)
+  disc = -48 -> rats[8] -> (0 : -1 : 1) (CM)
+  disc = -147 -> rats[1] -> (2 : 0 : 1) (CM)
+  Cusp -> rats[7]
+Labelled 10 CM+cusp, 1 exceptional
+  exceptional: rats[11] = (-20/9 : -7/3 : 1)
+analyze := false: skipping the coplanarity search
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -147
+found CM point at discriminant -75
+found CM point at discriminant -123
+N = 183: 11 rational points, 1 exceptional, labels proved
+  involution swapping (-20/9 : -7/3 : 1) and (30 : 21 : 1) (CM -3): quotient genus 1
+[cache] loaded 3000-term star forms for level 185
+found CM point at discriminant -4
+found CM point at discriminant -11
+found CM point at discriminant -16
+found CM point at discriminant -115
+found CM point at discriminant -40
+found CM point at discriminant -555
+  disc = -4 -> rats[4] -> (1 : 2 : 1) (CM)
+  disc = -11 -> rats[1] -> (2 : 1 : 1) (CM)
+  disc = -40 -> rats[5] -> (0 : 1 : 1) (CM)
+  disc = -16 -> rats[2] -> (1 : 0 : 1) (CM)
+  disc = -115 -> rats[3] -> (5/2 : 1 : 1) (CM)
+  disc = -555 -> rats[6] -> (5/2 : -1 : 1) (CM)
+  Cusp -> rats[7]
+Labelled 7 CM+cusp, 0 exceptional
+found CM point at discriminant -4
+found CM point at discriminant -11
+found CM point at discriminant -16
+found CM point at discriminant -115
+found CM point at discriminant -40
+found CM point at discriminant -555
+N = 185: 7 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 187
+found CM point at discriminant -19
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -51
+found CM point at discriminant -187
+  disc = -187 -> rats[4] -> (1 : -1/2 : 1) (CM)
+  disc = -43 -> rats[3] -> (0 : 0 : 1) (CM)
+  disc = -8 -> rats[6] -> (0 : 1 : 0) (CM)
+  disc = -19 -> rats[1] -> (1 : 1 : 0) (CM)
+  disc = -51 -> rats[2] -> (-1 : 2 : 1) (CM)
+  Cusp -> rats[5]
+Labelled 6 CM+cusp, 0 exceptional
+found CM point at discriminant -19
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -51
+found CM point at discriminant -187
+N = 187: 6 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 194
+found CM point at discriminant -4
+found CM point at discriminant -8
+found CM point at discriminant -12
+found CM point at discriminant -16
+found CM point at discriminant -88
+found CM point at discriminant -100
+found CM point at discriminant -24
+found CM point at discriminant -72
+found CM point at discriminant -36
+  disc = -24 -> rats[10] -> (0 : 1 : 0) (CM)
+  disc = -4 -> rats[4] -> (7/5 : -3/5 : 1) (CM)
+  disc = -88 -> rats[5] -> (0 : 0 : 1) (CM)
+  disc = -36 -> rats[1] -> (2 : 0 : 1) (CM)
+  disc = -12 -> rats[8] -> (1 : 0 : 1) (CM)
+  disc = -100 -> rats[3] -> (1 : 1 : 0) (CM)
+  disc = -8 -> rats[6] -> (2 : -1 : 1) (CM)
+  disc = -72 -> rats[7] -> (1/2 : 1/2 : 1) (CM)
+  disc = -16 -> rats[2] -> (1 : 1 : 1) (CM)
+  Cusp -> rats[9]
+Labelled 10 CM+cusp, 0 exceptional
+found CM point at discriminant -4
+found CM point at discriminant -8
+found CM point at discriminant -12
+found CM point at discriminant -16
+found CM point at discriminant -88
+found CM point at discriminant -100
+found CM point at discriminant -24
+found CM point at discriminant -72
+found CM point at discriminant -36
+N = 194: 10 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 203
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -91
+found CM point at discriminant -112
+found CM point at discriminant -35
+  disc = -91 -> rats[2] -> (2 : 2 : 1) (CM)
+  disc = -112 -> rats[4] -> (3 : 2 : 1) (CM)
+  disc = -35 -> rats[1] -> (3 : 1 : 1) (CM)
+  disc = -7 -> rats[3] -> (1 : 0 : 1) (CM)
+  disc = -28 -> rats[5] -> (5 : 4 : 1) (CM)
+  Cusp -> rats[6]
+Labelled 6 CM+cusp, 0 exceptional
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -91
+found CM point at discriminant -112
+found CM point at discriminant -35
+N = 203: 6 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 217
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -91
+found CM point at discriminant -427
+  disc = -3 -> rats[3] -> (7/5 : 1/5 : 1) (CM)
+  disc = -91 -> rats[6] -> (2 : 0 : 1) (CM)
+  disc = -12 -> rats[2] -> (1 : 1 : 1) (CM)
+  disc = -427 -> rats[1] -> (8/3 : 1 : 1) (CM)
+  disc = -27 -> rats[4] -> (2 : 1/2 : 1) (CM)
+  Cusp -> rats[5]
+Labelled 6 CM+cusp, 0 exceptional
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -91
+found CM point at discriminant -427
+N = 217: 6 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 239
+found CM point at discriminant -19
+found CM point at discriminant -7
+found CM point at discriminant -43
+found CM point at discriminant -28
+  disc = -7 -> rats[4] -> (0 : 1 : 1) (CM)
+  disc = -43 -> rats[1] -> (1 : 0 : 1) (CM)
+  disc = -19 -> rats[5] -> (1 : 1 : 1) (CM)
+  disc = -28 -> rats[2] -> (0 : -1 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 5 CM+cusp, 0 exceptional
+found CM point at discriminant -19
+found CM point at discriminant -7
+found CM point at discriminant -43
+found CM point at discriminant -28
+N = 239: 5 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 246
+found CM point at discriminant -8
+found CM point at discriminant -20
+found CM point at discriminant -72
+found CM point at discriminant -36
+found CM point at discriminant -408
+found CM point at discriminant -84
+found CM point at discriminant -228
+found CM point at discriminant -168
+found CM point at discriminant -312
+found CM point at discriminant -132
+  disc = -132 -> rats[4] -> (0 : 1 : 0) (CM)
+  disc = -72 -> rats[9] -> (0 : 1/2 : 1) (CM)
+  disc = -408 -> rats[6] -> (2 : 1 : 1) (CM)
+  disc = -228 -> rats[3] -> (-1 : 1 : 1) (CM)
+  disc = -168 -> rats[2] -> (1 : -1 : 1) (CM)
+  disc = -20 -> rats[10] -> (0 : 0 : 1) (CM)
+  disc = -36 -> rats[7] -> (1 : 1 : 1) (CM)
+  disc = -8 -> rats[12] -> (0 : -1 : 1) (CM)
+  disc = -84 -> rats[8] -> (1 : 1/2 : 1) (CM)
+  disc = -312 -> rats[11] -> (-2 : 2 : 1) (CM)
+  Cusp -> rats[5]
+Labelled 11 CM+cusp, 1 exceptional
+  exceptional: rats[1] = (1/4 : 1/2 : 1)
+analyze := false: skipping the coplanarity search
+found CM point at discriminant -8
+found CM point at discriminant -20
+found CM point at discriminant -72
+found CM point at discriminant -36
+found CM point at discriminant -408
+found CM point at discriminant -84
+found CM point at discriminant -228
+found CM point at discriminant -168
+found CM point at discriminant -312
+found CM point at discriminant -132
+N = 246: 12 rational points, 1 exceptional, labels proved
+  involution swapping (1/4 : 1/2 : 1) and (-2 : 2 : 1) (CM -312): quotient genus 1
+
+  ---- triple cover X_0(246)* -> 123b1 ----
+M = 246, d = 123: E^C_f = 123b1 (E_f = 123b1), delta_f = 1, factors [ <2, 3> ], expected degree 3
+[BuildTripleCover] building model of X_0(246)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 246
+done (0.010 s)
+[cache] loaded triple-cover map for (M=246, 123b1)
+found 12 small rational points on X_0(246)* (bound 1000)
+found CM point at discriminant -8
+found CM point at discriminant -20
+found CM point at discriminant -72
+found CM point at discriminant -36
+found CM point at discriminant -408
+found CM point at discriminant -84
+found CM point at discriminant -228
+found CM point at discriminant -168
+found CM point at discriminant -312
+found CM point at discriminant -132
+
+labeling the rational points:
+  disc = -132 -> rats[4] -> (0 : 1 : 0) (CM)
+  disc = -72 -> rats[9] -> (0 : 1/2 : 1) (CM)
+  disc = -408 -> rats[6] -> (2 : 1 : 1) (CM)
+  disc = -228 -> rats[3] -> (-1 : 1 : 1) (CM)
+  disc = -168 -> rats[2] -> (1 : -1 : 1) (CM)
+  disc = -20 -> rats[10] -> (0 : 0 : 1) (CM)
+  disc = -36 -> rats[7] -> (1 : 1 : 1) (CM)
+  disc = -8 -> rats[12] -> (0 : -1 : 1) (CM)
+  disc = -84 -> rats[8] -> (1 : 1/2 : 1) (CM)
+  disc = -312 -> rats[11] -> (-2 : 2 : 1) (CM)
+  Cusp -> rats[5]
+Labelled 11 CM+cusp, 1 exceptional
+Proved: all 10 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+  exceptional: rats[1] = (1/4 : 1/2 : 1)
+analyze := false: skipping the coplanarity search
+X_0(246)*: 1 exceptional point(s)
+  candidate quadratic-CM discs (known + degree-2 list): [ -32, -39, -156, -180, -264, -420, -456, -564, -660, -840, -852, -1128, -1320, -5412 ]
+  exceptional (1/4 : 1/2 : 1) |--> Q = (13/4 : 37/8 : 1); analyzing fiber...
+    CM partners proved for discs [ -228 ] of [ -228 ]
+  (1/4 : 1/2 : 1): fiber x + rational point (-1 : 1 : 1) [CM disc -228], mult 2; special_fiber true
+[cache] loaded 3000-term star forms for level 249
+found CM point at discriminant -8
+found CM point at discriminant -267
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+  disc = -267 -> rats[3] -> (2 : 2 : 1) (CM)
+  disc = -24 -> rats[6] -> (0 : 1 : 0) (CM)
+  disc = -60 -> rats[4] -> (-1 : -1 : 1) (CM)
+  disc = -8 -> rats[2] -> (0 : 0 : 1) (CM)
+  disc = -15 -> rats[1] -> (1 : 1 : 1) (CM)
+  Cusp -> rats[5]
+Labelled 6 CM+cusp, 0 exceptional
+found CM point at discriminant -8
+found CM point at discriminant -267
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+N = 249: 6 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 258
+found CM point at discriminant -8
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -20
+found CM point at discriminant -72
+found CM point at discriminant -168
+found CM point at discriminant -372
+found CM point at discriminant -708
+found CM point at discriminant -120
+found CM point at discriminant -132
+  disc = -132 -> rats[1] -> (-1 : -1 : 1) (CM)
+  disc = -72 -> rats[11] -> (0 : 1 : 1) (CM)
+  disc = -12 -> rats[5] -> (-1 : 1 : 0) (CM)
+  disc = -708 -> rats[8] -> (2 : 1 : 0) (CM)
+  disc = -120 -> rats[4] -> (0 : 0 : 1) (CM)
+  disc = -168 -> rats[7] -> (1 : 1 : 1) (CM)
+  disc = -48 -> rats[3] -> (1/2 : 1/2 : 1) (CM)
+  disc = -20 -> rats[2] -> (1 : -1 : 1) (CM)
+  disc = -8 -> rats[9] -> (0 : -1/2 : 1) (CM)
+  disc = -372 -> rats[10] -> (2 : -1 : 1) (CM)
+  Cusp -> rats[6]
+Labelled 11 CM+cusp, 0 exceptional
+found CM point at discriminant -8
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -20
+found CM point at discriminant -72
+found CM point at discriminant -168
+found CM point at discriminant -372
+found CM point at discriminant -708
+found CM point at discriminant -120
+found CM point at discriminant -132
+N = 258: 11 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 282
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -20
+found CM point at discriminant -228
+found CM point at discriminant -372
+found CM point at discriminant -312
+found CM point at discriminant -120
+found CM point at discriminant -132
+  disc = -60 -> rats[3] -> (2 : 1 : 1) (CM)
+  disc = -120 -> rats[8] -> (-1 : 0 : 1) (CM)
+  disc = -132 -> rats[1] -> (2 : 0 : 1) (CM)
+  disc = -15 -> rats[7] -> (0 : -1 : 1) (CM)
+  disc = -372 -> rats[2] -> (-1 : 2 : 1) (CM)
+  disc = -20 -> rats[5] -> (1 : 0 : 1) (CM)
+  disc = -228 -> rats[9] -> (3 : 2 : 1) (CM)
+  disc = -312 -> rats[4] -> (0 : 2 : 1) (CM)
+  Cusp -> rats[6]
+Labelled 9 CM+cusp, 0 exceptional
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -20
+found CM point at discriminant -228
+found CM point at discriminant -372
+found CM point at discriminant -312
+found CM point at discriminant -120
+found CM point at discriminant -132
+N = 282: 9 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 290
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -36
+found CM point at discriminant -760
+found CM point at discriminant -180
+found CM point at discriminant -120
+  disc = -24 -> rats[2] -> (0 : -1 : 1) (CM)
+  disc = -4 -> rats[9] -> (5/3 : 2/9 : 1) (CM)
+  disc = -180 -> rats[1] -> (2 : 0 : 1) (CM)
+  disc = -760 -> rats[6] -> (3 : 1 : 1) (CM)
+  disc = -36 -> rats[11] -> (0 : 1 : 0) (CM)
+  disc = -120 -> rats[7] -> (0 : 0 : 1) (CM)
+  disc = -100 -> rats[4] -> (0 : -2 : 1) (CM)
+  disc = -20 -> rats[3] -> (-1 : -3 : 1) (CM)
+  disc = -16 -> rats[8] -> (1 : 0 : 1) (CM)
+  Cusp -> rats[10]
+Labelled 10 CM+cusp, 1 exceptional
+  exceptional: rats[5] = (-2/9 : -5/3 : 1)
+analyze := false: skipping the coplanarity search
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -36
+found CM point at discriminant -760
+found CM point at discriminant -180
+found CM point at discriminant -120
+N = 290: 11 rational points, 1 exceptional, labels proved
+  involution swapping (-2/9 : -5/3 : 1) and (5/3 : 2/9 : 1) (CM -4): quotient genus 1
+
+  ---- triple cover X_0(290)* -> 58a1 ----
+M = 290, d = 58: E^C_f = 58a1 (E_f = 58a1), delta_f = 1, factors [ <5, 3> ], expected degree 3
+[BuildTripleCover] building model of X_0(290)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 290
+done (0.000 s)
+[cache] loaded triple-cover map for (M=290, 58a1)
+found 11 small rational points on X_0(290)* (bound 1000)
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -36
+found CM point at discriminant -760
+found CM point at discriminant -180
+found CM point at discriminant -120
+
+labeling the rational points:
+  disc = -24 -> rats[2] -> (0 : -1 : 1) (CM)
+  disc = -4 -> rats[9] -> (5/3 : 2/9 : 1) (CM)
+  disc = -180 -> rats[1] -> (2 : 0 : 1) (CM)
+  disc = -760 -> rats[6] -> (3 : 1 : 1) (CM)
+  disc = -36 -> rats[11] -> (0 : 1 : 0) (CM)
+  disc = -120 -> rats[7] -> (0 : 0 : 1) (CM)
+  disc = -100 -> rats[4] -> (0 : -2 : 1) (CM)
+  disc = -20 -> rats[3] -> (-1 : -3 : 1) (CM)
+  disc = -16 -> rats[8] -> (1 : 0 : 1) (CM)
+  Cusp -> rats[10]
+Labelled 10 CM+cusp, 1 exceptional
+Proved: all 9 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+  exceptional: rats[5] = (-2/9 : -5/3 : 1)
+analyze := false: skipping the coplanarity search
+X_0(290)*: 1 exceptional point(s)
+  candidate quadratic-CM discs (known + degree-2 list): [ -64, -80, -136, -196, -260, -580, -660, -840, -1060, -1240, -3480, -7540 ]
+  exceptional (-2/9 : -5/3 : 1) |--> Q = (1441/3249 : -171520/185193 : 1); analyzing fiber...
+  (-2/9 : -5/3 : 1): fiber x + quadratic pair over Number Field with defining polynomial $.1^2 + 328/19*$.1 - 91/19 over the Rational Field, NOT CM; special_fiber false
+[cache] loaded 3000-term star forms for level 295
+found CM point at discriminant -11
+found CM point at discriminant -235
+found CM point at discriminant -115
+found CM point at discriminant -40
+  disc = -11 -> rats[5] -> (1 : 1 : 0) (CM)
+  disc = -40 -> rats[3] -> (0 : 1 : 0) (CM)
+  disc = -115 -> rats[2] -> (0 : 0 : 1) (CM)
+  disc = -235 -> rats[1] -> (1/2 : -1/2 : 1) (CM)
+  Cusp -> rats[4]
+Labelled 5 CM+cusp, 0 exceptional
+found CM point at discriminant -11
+found CM point at discriminant -235
+found CM point at discriminant -115
+found CM point at discriminant -40
+N = 295: 5 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 303
+found CM point at discriminant -267
+found CM point at discriminant -24
+found CM point at discriminant -123
+  disc = -267 -> rats[2] -> (1 : -1 : 1) (CM)
+  disc = -24 -> rats[1] -> (0 : 0 : 1) (CM)
+  disc = -123 -> rats[4] -> (1 : 1 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 4 CM+cusp, 0 exceptional
+found CM point at discriminant -267
+found CM point at discriminant -24
+found CM point at discriminant -123
+N = 303: 4 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 310
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+found CM point at discriminant -340
+found CM point at discriminant -520
+found CM point at discriminant -120
+  disc = -60 -> rats[2] -> (0 : 0 : 1) (CM)
+  disc = -24 -> rats[4] -> (0 : 1 : 0) (CM)
+  disc = -120 -> rats[6] -> (1 : 1/2 : 1) (CM)
+  disc = -340 -> rats[8] -> (2 : 1 : 1) (CM)
+  disc = -15 -> rats[5] -> (2 : 2 : 1) (CM)
+  disc = -520 -> rats[7] -> (2 : -1/2 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 7 CM+cusp, 1 exceptional
+  exceptional: rats[1] = (6 : -2 : 1)
+analyze := false: skipping the coplanarity search
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+found CM point at discriminant -340
+found CM point at discriminant -520
+found CM point at discriminant -120
+N = 310: 8 rational points, 1 exceptional, labels proved
+
+  ---- triple cover X_0(310)* -> 155c1 ----
+M = 310, d = 155: E^C_f = 155c1 (E_f = 155c1), delta_f = 1, factors [ <2, 3> ], expected degree 3
+[BuildTripleCover] building model of X_0(310)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 310
+done (0.010 s)
+[cache] loaded triple-cover map for (M=310, 155c1)
+found 8 small rational points on X_0(310)* (bound 1000)
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+found CM point at discriminant -340
+found CM point at discriminant -520
+found CM point at discriminant -120
+
+labeling the rational points:
+  disc = -60 -> rats[2] -> (0 : 0 : 1) (CM)
+  disc = -24 -> rats[4] -> (0 : 1 : 0) (CM)
+  disc = -120 -> rats[6] -> (1 : 1/2 : 1) (CM)
+  disc = -340 -> rats[8] -> (2 : 1 : 1) (CM)
+  disc = -15 -> rats[5] -> (2 : 2 : 1) (CM)
+  disc = -520 -> rats[7] -> (2 : -1/2 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 7 CM+cusp, 1 exceptional
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+  exceptional: rats[1] = (6 : -2 : 1)
+analyze := false: skipping the coplanarity search
+X_0(310)*: 1 exceptional point(s)
+  candidate quadratic-CM discs (known + degree-2 list): [ -55, -84, -136, -184, -220, -240, -260, -420, -580, -840, -1060, -1240, -1540, -1780, -1860, -6820, -8680 ]
+  exceptional (6 : -2 : 1) |--> Q = (19 : 80 : 1); analyzing fiber...
+    CM partners proved for discs [ -520 ] of [ -520 ]
+  (6 : -2 : 1): fiber x + rational point (2 : -1/2 : 1) [CM disc -520], mult 2; special_fiber true
+[cache] loaded 3000-term star forms for level 318
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+found CM point at discriminant -36
+found CM point at discriminant -408
+found CM point at discriminant -228
+found CM point at discriminant -168
+found CM point at discriminant -372
+found CM point at discriminant -312
+  disc = -60 -> rats[4] -> (1 : 0 : 1) (CM)
+  disc = -24 -> rats[5] -> (0 : -1 : 1) (CM)
+  disc = -408 -> rats[1] -> (2 : -8 : 1) (CM)
+  disc = -36 -> rats[3] -> (0 : 0 : 1) (CM)
+  disc = -15 -> rats[7] -> (-1 : -2 : 1) (CM)
+  disc = -372 -> rats[2] -> (2 : 1 : 1) (CM)
+  disc = -228 -> rats[10] -> (0 : -2 : 1) (CM)
+  disc = -312 -> rats[6] -> (2 : 0 : 1) (CM)
+  disc = -168 -> rats[11] -> (0 : 1 : 0) (CM)
+  Cusp -> rats[8]
+Labelled 10 CM+cusp, 1 exceptional
+  exceptional: rats[9] = (8 : -2 : 1)
+analyze := false: skipping the coplanarity search
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+found CM point at discriminant -36
+found CM point at discriminant -408
+found CM point at discriminant -228
+found CM point at discriminant -168
+found CM point at discriminant -372
+found CM point at discriminant -312
+N = 318: 11 rational points, 1 exceptional, labels proved
+  involution swapping (8 : -2 : 1) and (2 : -8 : 1) (CM -408): quotient genus 1
+
+  ---- triple cover X_0(318)* -> 318c1 ----
+M = 318, d = 318: E^C_f = 318c1 (E_f = 318c1), delta_f = 3, factors [], expected degree 3
+[BuildTripleCover] building model of X_0(318)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 318
+done (0.000 s)
+[cache] loaded triple-cover map for (M=318, 318c1)
+found 11 small rational points on X_0(318)* (bound 1000)
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+found CM point at discriminant -36
+found CM point at discriminant -408
+found CM point at discriminant -228
+found CM point at discriminant -168
+found CM point at discriminant -372
+found CM point at discriminant -312
+
+labeling the rational points:
+  disc = -60 -> rats[4] -> (1 : 0 : 1) (CM)
+  disc = -24 -> rats[5] -> (0 : -1 : 1) (CM)
+  disc = -408 -> rats[1] -> (2 : -8 : 1) (CM)
+  disc = -36 -> rats[3] -> (0 : 0 : 1) (CM)
+  disc = -15 -> rats[7] -> (-1 : -2 : 1) (CM)
+  disc = -372 -> rats[2] -> (2 : 1 : 1) (CM)
+  disc = -228 -> rats[10] -> (0 : -2 : 1) (CM)
+  disc = -312 -> rats[6] -> (2 : 0 : 1) (CM)
+  disc = -168 -> rats[11] -> (0 : 1 : 0) (CM)
+  Cusp -> rats[8]
+Labelled 10 CM+cusp, 1 exceptional
+Proved: all 9 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+  exceptional: rats[9] = (8 : -2 : 1)
+analyze := false: skipping the coplanarity search
+X_0(318)*: 1 exceptional point(s)
+  candidate quadratic-CM discs (known + degree-2 list): [ -68, -96, -240, -264, -276, -420, -600, -660, -852, -1032, -1128, -1848, -4452 ]
+  exceptional (8 : -2 : 1) |--> Q = (5 : 11 : 1); analyzing fiber...
+    CM partners proved for discs [ -15 ] of [ -15 ]
+  (8 : -2 : 1): fiber x + rational point (-1 : -2 : 1) [CM disc -15], mult 2; special_fiber true
+[cache] loaded 3000-term star forms for level 329
+found CM point at discriminant -19
+found CM point at discriminant -91
+found CM point at discriminant -35
+  disc = -91 -> rats[5] -> (1 : 1 : 0) (CM)
+  disc = -35 -> rats[4] -> (0 : -1 : 1) (CM)
+  disc = -19 -> rats[2] -> (0 : 1 : 0) (CM)
+  Cusp -> rats[3]
+Labelled 4 CM+cusp, 1 exceptional
+  exceptional: rats[1] = (-1/4 : -1/2 : 1)
+analyze := false: skipping the coplanarity search
+found CM point at discriminant -19
+found CM point at discriminant -91
+found CM point at discriminant -35
+N = 329: 5 rational points, 1 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 429
+found CM point at discriminant -51
+found CM point at discriminant -627
+found CM point at discriminant -195
+found CM point at discriminant -3003
+  disc = -627 -> rats[3] -> (4 : 2 : 1) (CM)
+  disc = -3003 -> rats[2] -> (1 : -1 : 1) (CM)
+  disc = -195 -> rats[5] -> (3 : 1 : 1) (CM)
+  disc = -51 -> rats[1] -> (0 : 0 : 1) (CM)
+  Cusp -> rats[4]
+Labelled 5 CM+cusp, 0 exceptional
+found CM point at discriminant -51
+found CM point at discriminant -627
+found CM point at discriminant -195
+found CM point at discriminant -3003
+N = 429: 5 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 430
+found CM point at discriminant -20
+found CM point at discriminant -340
+found CM point at discriminant -280
+found CM point at discriminant -760
+found CM point at discriminant -180
+found CM point at discriminant -120
+  disc = -760 -> rats[3] -> (-2 : 1 : 0) (CM)
+  disc = -180 -> rats[1] -> (1 : -1/2 : 1) (CM)
+  disc = -120 -> rats[4] -> (1 : 0 : 1) (CM)
+  disc = -340 -> rats[2] -> (-3 : -2 : 1) (CM)
+  disc = -20 -> rats[6] -> (1 : 1 : 1) (CM)
+  disc = -280 -> rats[7] -> (1 : 1 : 0) (CM)
+  Cusp -> rats[5]
+Labelled 7 CM+cusp, 1 exceptional
+  exceptional: rats[8] = (3/4 : 1/2 : 1)
+analyze := false: skipping the coplanarity search
+found CM point at discriminant -20
+found CM point at discriminant -340
+found CM point at discriminant -280
+found CM point at discriminant -760
+found CM point at discriminant -180
+found CM point at discriminant -120
+N = 430: 8 rational points, 1 exceptional, labels proved
+  involution swapping (3/4 : 1/2 : 1) and (-3 : -2 : 1) (CM -340): quotient genus 1
+
+  ---- triple cover X_0(430)* -> 430a1 ----
+M = 430, d = 430: E^C_f = 430a1 (E_f = 430a1), delta_f = 3, factors [], expected degree 3
+[BuildTripleCover] building model of X_0(430)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 430
+done (0.000 s)
+[cache] loaded triple-cover map for (M=430, 430a1)
+found 8 small rational points on X_0(430)* (bound 1000)
+found CM point at discriminant -20
+found CM point at discriminant -340
+found CM point at discriminant -280
+found CM point at discriminant -760
+found CM point at discriminant -180
+found CM point at discriminant -120
+
+labeling the rational points:
+  disc = -760 -> rats[3] -> (-2 : 1 : 0) (CM)
+  disc = -180 -> rats[1] -> (1 : -1/2 : 1) (CM)
+  disc = -120 -> rats[4] -> (1 : 0 : 1) (CM)
+  disc = -340 -> rats[2] -> (-3 : -2 : 1) (CM)
+  disc = -20 -> rats[6] -> (1 : 1 : 1) (CM)
+  disc = -280 -> rats[7] -> (1 : 1 : 0) (CM)
+  Cusp -> rats[5]
+Labelled 7 CM+cusp, 1 exceptional
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+  exceptional: rats[8] = (3/4 : 1/2 : 1)
+analyze := false: skipping the coplanarity search
+X_0(430)*: 1 exceptional point(s)
+  candidate quadratic-CM discs (known + degree-2 list): [ -55, -80, -136, -184, -220, -260, -420, -820, -1060, -1204, -1320, -2020, -2580, -5160 ]
+  exceptional (3/4 : 1/2 : 1) |--> Q = (3/4 : 37/8 : 1); analyzing fiber...
+    CM partners proved for discs [ -280 ] of [ -280 ]
+  (3/4 : 1/2 : 1): fiber x + rational point (1 : 1 : 0) [CM disc -280], mult 2; special_fiber true
+[cache] loaded 3000-term star forms for level 455
+found CM point at discriminant -91
+found CM point at discriminant -35
+found CM point at discriminant -40
+found CM point at discriminant -315
+found CM point at discriminant -595
+found CM point at discriminant -195
+  disc = -91 -> rats[2] -> (-1 : 1 : 0) (CM)
+  disc = -35 -> rats[8] -> (0 : 1 : 0) (CM)
+  disc = -595 -> rats[6] -> (1 : 0 : 1) (CM)
+  disc = -40 -> rats[3] -> (1/2 : -1/2 : 1) (CM)
+  disc = -195 -> rats[1] -> (0 : -1 : 1) (CM)
+  disc = -315 -> rats[4] -> (-1 : -2/3 : 1) (CM)
+  Cusp -> rats[7]
+Labelled 7 CM+cusp, 1 exceptional
+  exceptional: rats[5] = (3/4 : 1/2 : 1)
+analyze := false: skipping the coplanarity search
+found CM point at discriminant -91
+found CM point at discriminant -35
+found CM point at discriminant -40
+found CM point at discriminant -315
+found CM point at discriminant -595
+found CM point at discriminant -195
+N = 455: 8 rational points, 1 exceptional, labels proved
+  involution swapping (3/4 : 1/2 : 1) and (-1 : -2/3 : 1) (CM -315): quotient genus 1
+
+  ---- triple cover X_0(455)* -> 91a1 ----
+M = 455, d = 91: E^C_f = 91a1 (E_f = 91a1), delta_f = 1, factors [ <5, 3> ], expected degree 3
+[BuildTripleCover] building model of X_0(455)* (eval_prec = 400, cached if available)... [cache] loaded 3000-term star forms for level 455
+done (0.000 s)
+[cache] loaded triple-cover map for (M=455, 91a1)
+found 8 small rational points on X_0(455)* (bound 1000)
+found CM point at discriminant -91
+found CM point at discriminant -35
+found CM point at discriminant -40
+found CM point at discriminant -315
+found CM point at discriminant -595
+found CM point at discriminant -195
+
+labeling the rational points:
+  disc = -91 -> rats[2] -> (-1 : 1 : 0) (CM)
+  disc = -35 -> rats[8] -> (0 : 1 : 0) (CM)
+  disc = -595 -> rats[6] -> (1 : 0 : 1) (CM)
+  disc = -40 -> rats[3] -> (1/2 : -1/2 : 1) (CM)
+  disc = -195 -> rats[1] -> (0 : -1 : 1) (CM)
+  disc = -315 -> rats[4] -> (-1 : -2/3 : 1) (CM)
+  Cusp -> rats[7]
+Labelled 7 CM+cusp, 1 exceptional
+Proved: all 6 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+  exceptional: rats[5] = (3/4 : 1/2 : 1)
+analyze := false: skipping the coplanarity search
+X_0(455)*: 1 exceptional point(s)
+  candidate quadratic-CM discs (known + degree-2 list): [ -55, -56, -75, -160, -220, -259, -355, -420, -819, -2275, -3640, -5460, -13195 ]
+  exceptional (3/4 : 1/2 : 1) |--> Q = (33/4 : 187/8 : 1); analyzing fiber...
+  (3/4 : 1/2 : 1): fiber x + quadratic pair over Number Field with defining polynomial $.1^2 + 4*$.1 - 1 over the Rational Field, NOT CM; special_fiber false
+[cache] loaded 3000-term star forms for level 462
+found CM point at discriminant -24
+found CM point at discriminant -84
+found CM point at discriminant -132
+found CM point at discriminant -420
+found CM point at discriminant -1848
+  disc = -24 -> rats[4] -> (1 : 0 : 1) (CM)
+  disc = -1848 -> rats[6] -> (51/11 : 24/11 : 1) (CM)
+  disc = -420 -> rats[1] -> (1 : -1 : 1) (CM)
+  disc = -132 -> rats[3] -> (-2 : 1 : 0) (CM)
+  disc = -84 -> rats[2] -> (2 : 1 : 0) (CM)
+  Cusp -> rats[5]
+Labelled 6 CM+cusp, 0 exceptional
+found CM point at discriminant -24
+found CM point at discriminant -84
+found CM point at discriminant -132
+found CM point at discriminant -420
+found CM point at discriminant -1848
+N = 462: 6 rational points, 0 exceptional, labels proved
+[cache] loaded 9000-term star forms for level 510
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -36
+found CM point at discriminant -84
+found CM point at discriminant -240
+found CM point at discriminant -120
+  disc = -60 -> rats[1] -> (4/3 : 5/3 : 1) (CM)
+  disc = -36 -> rats[8] -> (0 : 1 : 1) (CM)
+  disc = -120 -> rats[7] -> (2 : -1 : 1) (CM)
+  disc = -240 -> rats[2] -> (0 : 1/3 : 1) (CM)
+  disc = -15 -> rats[6] -> (4 : -1 : 1) (CM)
+  disc = -84 -> rats[4] -> (0 : 0 : 1) (CM)
+  Cusp -> rats[5]
+Labelled 7 CM+cusp, 1 exceptional
+  exceptional: rats[3] = (8 : 3 : 1)
+analyze := false: skipping the coplanarity search
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -36
+found CM point at discriminant -84
+found CM point at discriminant -240
+found CM point at discriminant -120
+N = 510: 8 rational points, 1 exceptional, labels proved
+  involution swapping (8 : 3 : 1) and (4/3 : 5/3 : 1) (CM -60): quotient genus 1
+
+==================== genus 4: 36 levels, height bound 1000 ====================
+[cache] loaded 3000-term star forms for level 137
+found CM point at discriminant -19
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -11
+found CM point at discriminant -28
+found CM point at discriminant -16
+  disc = -4 -> rats[5] -> (3 : 2 : 2 : 1) (CM)
+  disc = -11 -> rats[7] -> (1 : 1 : 0 : 1) (CM)
+  disc = -7 -> rats[9] -> (2 : 1 : 1 : 0) (CM)
+  disc = -8 -> rats[1] -> (0 : 1 : 0 : 0) (CM)
+  disc = -19 -> rats[2] -> (3 : 2 : 1 : 1) (CM)
+  disc = -16 -> rats[4] -> (1 : 2 : 0 : 1) (CM)
+  disc = -28 -> rats[3] -> (0 : 1 : 1 : 0) (CM)
+  Cusp -> rats[6]
+Labelled 8 CM+cusp, 1 exceptional
+  exceptional: rats[8] = (-1/8 : 3/4 : -1/2 : 1)
+analyze := false: skipping the coplanarity search
+found CM point at discriminant -19
+found CM point at discriminant -4
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -11
+found CM point at discriminant -28
+found CM point at discriminant -16
+N = 137: 9 rational points, 1 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 173
+found CM point at discriminant -4
+found CM point at discriminant -43
+found CM point at discriminant -163
+found CM point at discriminant -16
+found CM point at discriminant -67
+  disc = -4 -> rats[1] -> (0 : 3 : -1 : 1) (CM)
+  disc = -67 -> rats[3] -> (3 : 4 : 1 : 1) (CM)
+  disc = -43 -> rats[6] -> (0 : 0 : 1 : 0) (CM)
+  disc = -163 -> rats[5] -> (6 : 6 : 3/2 : 1) (CM)
+  disc = -16 -> rats[2] -> (2 : 3 : 1 : 1) (CM)
+  Cusp -> rats[4]
+Labelled 6 CM+cusp, 0 exceptional
+found CM point at discriminant -4
+found CM point at discriminant -43
+found CM point at discriminant -163
+found CM point at discriminant -16
+found CM point at discriminant -67
+N = 173: 6 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 199
+found CM point at discriminant -19
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -163
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -67
+  disc = -3 -> rats[7] -> (0 : 4 : -1 : 1) (CM)
+  disc = -67 -> rats[4] -> (4 : 3 : 2 : 1) (CM)
+  disc = -11 -> rats[3] -> (0 : 0 : 1 : 0) (CM)
+  disc = -12 -> rats[5] -> (2 : 2 : 1 : 1) (CM)
+  disc = -163 -> rats[8] -> (-2 : 3 : -1 : 1) (CM)
+  disc = -19 -> rats[6] -> (1 : 1 : 0 : 1) (CM)
+  disc = -27 -> rats[1] -> (0 : 1 : -1 : 1) (CM)
+  Cusp -> rats[2]
+Labelled 8 CM+cusp, 0 exceptional
+found CM point at discriminant -19
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -163
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -67
+N = 199: 8 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 201
+found CM point at discriminant -3
+found CM point at discriminant -8
+found CM point at discriminant -27
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -51
+found CM point at discriminant -267
+found CM point at discriminant -147
+found CM point at discriminant -75
+  disc = -267 -> rats[11] -> (6 : -2 : 1 : 1) (CM)
+  disc = -11 -> rats[2] -> (1 : 1 : 1 : 0) (CM)
+  disc = -147 -> rats[8] -> (1 : -1 : 1 : 0) (CM)
+  disc = -12 -> rats[7] -> (2 : 1 : 0 : 1) (CM)
+  disc = -27 -> rats[9] -> (0 : 0 : 1 : 0) (CM)
+  disc = -75 -> rats[4] -> (2 : 2 : 1 : 1) (CM)
+  disc = -48 -> rats[1] -> (0 : 1 : -2 : 1) (CM)
+  disc = -3 -> rats[6] -> (-6/7 : -1/7 : -4/21 : 1) (CM)
+  disc = -51 -> rats[3] -> (0 : 1 : 1 : 1) (CM)
+  disc = -8 -> rats[10] -> (1 : 1 : 0 : 1) (CM)
+  Cusp -> rats[5]
+Labelled 11 CM+cusp, 0 exceptional
+found CM point at discriminant -3
+found CM point at discriminant -8
+found CM point at discriminant -27
+found CM point at discriminant -11
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -51
+found CM point at discriminant -267
+found CM point at discriminant -147
+found CM point at discriminant -75
+N = 201: 11 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 202
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -88
+found CM point at discriminant -52
+found CM point at discriminant -100
+found CM point at discriminant -232
+found CM point at discriminant -148
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -36
+  disc = -148 -> rats[7] -> (2 : -1 : 1 : 0) (CM)
+  disc = -88 -> rats[10] -> (1 : 1 : 1 : 1) (CM)
+  disc = -16 -> rats[3] -> (4 : 1 : 2 : 1) (CM)
+  disc = -4 -> rats[4] -> (-2 : 3 : -2 : 1) (CM)
+  disc = -232 -> rats[11] -> (10 : 4 : 4 : 1) (CM)
+  disc = -20 -> rats[1] -> (3 : 1 : 1 : 1) (CM)
+  disc = -36 -> rats[8] -> (1 : 0 : 1 : 1) (CM)
+  disc = -52 -> rats[9] -> (3 : 0 : 1 : 1) (CM)
+  disc = -24 -> rats[2] -> (2 : 1 : 1 : 0) (CM)
+  disc = -100 -> rats[5] -> (3 : 1/2 : 1/2 : 1) (CM)
+  Cusp -> rats[6]
+Labelled 11 CM+cusp, 0 exceptional
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -88
+found CM point at discriminant -52
+found CM point at discriminant -100
+found CM point at discriminant -232
+found CM point at discriminant -148
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -36
+N = 202: 11 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 214
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -28
+found CM point at discriminant -88
+found CM point at discriminant -232
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -72
+  disc = -24 -> rats[6] -> (1 : 1 : 0 : 1) (CM)
+  disc = -232 -> rats[7] -> (-2 : 2 : -1 : 1) (CM)
+  disc = -88 -> rats[5] -> (1 : -1 : 0 : 1) (CM)
+  disc = -7 -> rats[9] -> (1 : 1 : 1 : 1) (CM)
+  disc = -8 -> rats[3] -> (0 : 0 : -1 : 1) (CM)
+  disc = -20 -> rats[1] -> (0 : 1 : 0 : 0) (CM)
+  disc = -72 -> rats[8] -> (3 : 3 : 2 : 1) (CM)
+  disc = -28 -> rats[2] -> (-1 : 1 : -1 : 1) (CM)
+  Cusp -> rats[4]
+Labelled 9 CM+cusp, 0 exceptional
+found CM point at discriminant -7
+found CM point at discriminant -8
+found CM point at discriminant -28
+found CM point at discriminant -88
+found CM point at discriminant -232
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -72
+N = 214: 9 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 219
+found CM point at discriminant -3
+found CM point at discriminant -8
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -267
+found CM point at discriminant -147
+found CM point at discriminant -24
+found CM point at discriminant -75
+found CM point at discriminant -123
+  disc = -267 -> rats[10] -> (2 : 0 : 0 : 1) (CM)
+  disc = -147 -> rats[11] -> (6 : 4 : 4 : 1) (CM)
+  disc = -12 -> rats[4] -> (1/2 : 3/2 : 0 : 1) (CM)
+  disc = -27 -> rats[6] -> (0 : 0 : 1 : 0) (CM)
+  disc = -75 -> rats[9] -> (1 : 0 : 1 : 0) (CM)
+  disc = -123 -> rats[1] -> (3/2 : 1 : -1/2 : 1) (CM)
+  disc = -48 -> rats[8] -> (1 : 1 : 0 : 0) (CM)
+  disc = -3 -> rats[7] -> (11/10 : 1/2 : 4/15 : 1) (CM)
+  disc = -8 -> rats[2] -> (1 : 1 : 0 : 1) (CM)
+  disc = -24 -> rats[5] -> (0 : 1 : 1 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 11 CM+cusp, 0 exceptional
+found CM point at discriminant -3
+found CM point at discriminant -8
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -267
+found CM point at discriminant -147
+found CM point at discriminant -24
+found CM point at discriminant -75
+found CM point at discriminant -123
+N = 219: 11 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 247
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -91
+  disc = -3 -> rats[5] -> (2 : 0 : -3/2 : 1) (CM)
+  disc = -91 -> rats[3] -> (3 : -1 : 0 : 1) (CM)
+  disc = -12 -> rats[2] -> (0 : 0 : 1 : 0) (CM)
+  disc = -27 -> rats[1] -> (-1 : 0 : 0 : 1) (CM)
+  Cusp -> rats[4]
+Labelled 5 CM+cusp, 0 exceptional
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -91
+N = 247: 5 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 251
+found CM point at discriminant -19
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -163
+found CM point at discriminant -11
+  disc = -11 -> rats[4] -> (0 : 0 : 1 : 0) (CM)
+  disc = -43 -> rats[2] -> (1 : 1 : 1 : 0) (CM)
+  disc = -8 -> rats[5] -> (1 : 1 : 1 : 1) (CM)
+  disc = -163 -> rats[1] -> (11 : 8 : 7 : 1) (CM)
+  disc = -19 -> rats[6] -> (1 : 0 : 1 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 6 CM+cusp, 0 exceptional
+found CM point at discriminant -19
+found CM point at discriminant -8
+found CM point at discriminant -43
+found CM point at discriminant -163
+found CM point at discriminant -11
+N = 251: 6 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 254
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -232
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -40
+  disc = -24 -> rats[5] -> (0 : 1 : 0 : 0) (CM)
+  disc = -232 -> rats[2] -> (3 : 2 : 3/2 : 1) (CM)
+  disc = -7 -> rats[8] -> (2 : 1 : 2 : 1) (CM)
+  disc = -12 -> rats[7] -> (1 : 1 : 1 : 1) (CM)
+  disc = -40 -> rats[4] -> (1 : 0 : 1 : 0) (CM)
+  disc = -20 -> rats[6] -> (0 : 0 : 1 : 0) (CM)
+  disc = -28 -> rats[3] -> (0 : -1 : 0 : 1) (CM)
+  Cusp -> rats[1]
+Labelled 8 CM+cusp, 0 exceptional
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -232
+found CM point at discriminant -20
+found CM point at discriminant -24
+found CM point at discriminant -40
+N = 254: 8 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 259
+found CM point at discriminant -3
+found CM point at discriminant -7
+found CM point at discriminant -27
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -112
+  disc = -3 -> rats[3] -> (10/3 : 0 : 8/3 : 1) (CM)
+  disc = -112 -> rats[5] -> (2 : 3/2 : -1/2 : 1) (CM)
+  disc = -7 -> rats[7] -> (2 : 1 : 1 : 0) (CM)
+  disc = -12 -> rats[1] -> (2 : 2 : 0 : 1) (CM)
+  disc = -27 -> rats[6] -> (2 : 0 : 1 : 0) (CM)
+  disc = -28 -> rats[4] -> (3/2 : 5/4 : 5/4 : 1) (CM)
+  Cusp -> rats[2]
+Labelled 7 CM+cusp, 0 exceptional
+found CM point at discriminant -3
+found CM point at discriminant -7
+found CM point at discriminant -27
+found CM point at discriminant -28
+found CM point at discriminant -12
+found CM point at discriminant -112
+N = 259: 7 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 262
+found CM point at discriminant -8
+found CM point at discriminant -88
+found CM point at discriminant -148
+found CM point at discriminant -24
+found CM point at discriminant -72
+found CM point at discriminant -40
+  disc = -148 -> rats[4] -> (5 : 2 : 2 : 1) (CM)
+  disc = -24 -> rats[5] -> (3 : 1 : 1 : 1) (CM)
+  disc = -88 -> rats[6] -> (1 : 1 : 1 : 1) (CM)
+  disc = -8 -> rats[7] -> (3 : 1 : 2 : 1) (CM)
+  disc = -40 -> rats[3] -> (1 : 0 : 1 : 0) (CM)
+  disc = -72 -> rats[2] -> (3/2 : 1 : 1/2 : 1) (CM)
+  Cusp -> rats[1]
+Labelled 7 CM+cusp, 0 exceptional
+found CM point at discriminant -8
+found CM point at discriminant -88
+found CM point at discriminant -148
+found CM point at discriminant -24
+found CM point at discriminant -72
+found CM point at discriminant -40
+N = 262: 7 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 267
+found CM point at discriminant -8
+found CM point at discriminant -11
+found CM point at discriminant -267
+found CM point at discriminant -123
+  disc = -267 -> rats[3] -> (-1/2 : 19/14 : -3/14 : 1) (CM)
+  disc = -123 -> rats[4] -> (0 : 1 : 0 : 1) (CM)
+  disc = -11 -> rats[5] -> (0 : 0 : 0 : 1) (CM)
+  disc = -8 -> rats[1] -> (1 : 1 : 1 : 0) (CM)
+  Cusp -> rats[2]
+Labelled 5 CM+cusp, 0 exceptional
+found CM point at discriminant -8
+found CM point at discriminant -11
+found CM point at discriminant -267
+found CM point at discriminant -123
+N = 267: 5 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 273
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -147
+found CM point at discriminant -75
+found CM point at discriminant -35
+found CM point at discriminant -168
+found CM point at discriminant -195
+found CM point at discriminant -3003
+  disc = -3 -> rats[11] -> (7/3 : 46/39 : 10/39 : 1) (CM)
+  disc = -35 -> rats[6] -> (-1 : 1 : -2 : 1) (CM)
+  disc = -3003 -> rats[7] -> (-9/2 : 31/10 : -13/10 : 1) (CM)
+  disc = -12 -> rats[9] -> (1 : 2 : 2 : 1) (CM)
+  disc = -75 -> rats[4] -> (-1 : -1 : 0 : 1) (CM)
+  disc = -195 -> rats[10] -> (2 : 1/2 : 0 : 1) (CM)
+  disc = -27 -> rats[2] -> (1 : 1 : 1 : 0) (CM)
+  disc = -48 -> rats[8] -> (-1 : 2 : 0 : 1) (CM)
+  disc = -147 -> rats[1] -> (0 : 1 : -1 : 1) (CM)
+  disc = -168 -> rats[5] -> (0 : -1/2 : 1/2 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 11 CM+cusp, 0 exceptional
+N = 273: labels not proved with 3000 terms; retrying with 10000
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -147
+found CM point at discriminant -75
+found CM point at discriminant -35
+found CM point at discriminant -168
+found CM point at discriminant -195
+found CM point at discriminant -3003
+  disc = -3 -> rats[11] -> (7/3 : 46/39 : 10/39 : 1) (CM)
+  disc = -35 -> rats[6] -> (-1 : 1 : -2 : 1) (CM)
+  disc = -3003 -> rats[7] -> (-9/2 : 31/10 : -13/10 : 1) (CM)
+  disc = -12 -> rats[9] -> (1 : 2 : 2 : 1) (CM)
+  disc = -75 -> rats[4] -> (-1 : -1 : 0 : 1) (CM)
+  disc = -195 -> rats[10] -> (2 : 1/2 : 0 : 1) (CM)
+  disc = -27 -> rats[2] -> (1 : 1 : 1 : 0) (CM)
+  disc = -48 -> rats[8] -> (-1 : 2 : 0 : 1) (CM)
+  disc = -147 -> rats[1] -> (0 : 1 : -1 : 1) (CM)
+  disc = -168 -> rats[5] -> (0 : -1/2 : 1/2 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 11 CM+cusp, 0 exceptional
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -147
+found CM point at discriminant -75
+found CM point at discriminant -35
+found CM point at discriminant -168
+found CM point at discriminant -195
+found CM point at discriminant -3003
+N = 273: 11 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 305
+found CM point at discriminant -19
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -235
+  disc = -60 -> rats[3] -> (2 : 2 : 1 : 1) (CM)
+  disc = -4 -> rats[2] -> (2/3 : -1 : -2/3 : 1) (CM)
+  disc = -19 -> rats[1] -> (0 : 1 : 0 : 0) (CM)
+  disc = -15 -> rats[4] -> (0 : 0 : -1 : 1) (CM)
+  disc = -16 -> rats[7] -> (0 : 1 : 0 : 1) (CM)
+  disc = -235 -> rats[6] -> (0 : -1/2 : 0 : 1) (CM)
+  Cusp -> rats[5]
+Labelled 7 CM+cusp, 0 exceptional
+found CM point at discriminant -19
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -235
+N = 305: 7 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 311
+found CM point at discriminant -19
+found CM point at discriminant -43
+found CM point at discriminant -11
+  disc = -11 -> rats[4] -> (1 : 1 : 0 : 1) (CM)
+  disc = -43 -> rats[2] -> (0 : 0 : 0 : 1) (CM)
+  disc = -19 -> rats[1] -> (1 : 0 : 1 : 0) (CM)
+  Cusp -> rats[5]
+Labelled 4 CM+cusp, 1 exceptional
+  exceptional: rats[3] = (8 : 4 : 2 : 1)
+analyze := false: skipping the coplanarity search
+found CM point at discriminant -19
+found CM point at discriminant -43
+found CM point at discriminant -11
+N = 311: 5 rational points, 1 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 319
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -88
+found CM point at discriminant -187
+  disc = -88 -> rats[4] -> (1 : 0 : 0 : 1) (CM)
+  disc = -187 -> rats[2] -> (2 : 2 : 1 : 1) (CM)
+  disc = -7 -> rats[1] -> (0 : 1 : 0 : 1) (CM)
+  disc = -28 -> rats[5] -> (-2 : 3 : -2 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 5 CM+cusp, 0 exceptional
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -88
+found CM point at discriminant -187
+N = 319: 5 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 321
+found CM point at discriminant -8
+found CM point at discriminant -51
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+  disc = -60 -> rats[1] -> (0 : -1 : -1 : 1) (CM)
+  disc = -24 -> rats[5] -> (0 : 0 : 1 : 0) (CM)
+  disc = -8 -> rats[6] -> (1 : 1 : 1 : 0) (CM)
+  disc = -51 -> rats[2] -> (0 : 0 : 1 : 1) (CM)
+  disc = -15 -> rats[4] -> (0 : 1 : 1 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 6 CM+cusp, 0 exceptional
+found CM point at discriminant -8
+found CM point at discriminant -51
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -24
+N = 321: 6 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 322
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -20
+found CM point at discriminant -112
+found CM point at discriminant -40
+found CM point at discriminant -84
+found CM point at discriminant -168
+  disc = -112 -> rats[7] -> (2 : 1 : 4 : 1) (CM)
+  disc = -7 -> rats[5] -> (0 : -1 : 0 : 1) (CM)
+  disc = -40 -> rats[3] -> (1 : 0 : 1 : 0) (CM)
+  disc = -20 -> rats[2] -> (1 : 1 : 0 : 1) (CM)
+  disc = -84 -> rats[6] -> (1/2 : 0 : -1/2 : 1) (CM)
+  disc = -28 -> rats[1] -> (4/3 : 1/3 : 0 : 1) (CM)
+  disc = -168 -> rats[4] -> (-1/3 : 1 : -2/3 : 1) (CM)
+  Cusp -> rats[8]
+Labelled 8 CM+cusp, 0 exceptional
+found CM point at discriminant -7
+found CM point at discriminant -28
+found CM point at discriminant -20
+found CM point at discriminant -112
+found CM point at discriminant -40
+found CM point at discriminant -84
+found CM point at discriminant -168
+N = 322: 8 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 334
+found CM point at discriminant -52
+found CM point at discriminant -148
+found CM point at discriminant -20
+found CM point at discriminant -40
+  disc = -148 -> rats[5] -> (1 : -1 : -1 : 1) (CM)
+  disc = -40 -> rats[4] -> (1 : 1 : 1 : 1) (CM)
+  disc = -20 -> rats[2] -> (0 : 0 : 1 : 0) (CM)
+  disc = -52 -> rats[3] -> (0 : 1 : 0 : 1) (CM)
+  Cusp -> rats[1]
+Labelled 5 CM+cusp, 0 exceptional
+found CM point at discriminant -52
+found CM point at discriminant -148
+found CM point at discriminant -20
+found CM point at discriminant -40
+N = 334: 5 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 335
+found CM point at discriminant -11
+found CM point at discriminant -235
+found CM point at discriminant -115
+  disc = -11 -> rats[3] -> (0 : 1 : 1 : 0) (CM)
+  disc = -115 -> rats[1] -> (1/2 : 1/2 : 0 : 1) (CM)
+  disc = -235 -> rats[2] -> (-2 : 3 : 0 : 1) (CM)
+  Cusp -> rats[4]
+Labelled 4 CM+cusp, 0 exceptional
+found CM point at discriminant -11
+found CM point at discriminant -235
+found CM point at discriminant -115
+N = 335: 4 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 341
+found CM point at discriminant -43
+found CM point at discriminant -11
+found CM point at discriminant -88
+found CM point at discriminant -99
+found CM point at discriminant -403
+  disc = -88 -> rats[3] -> (0 : 1 : 1/2 : 1) (CM)
+  disc = -11 -> rats[2] -> (0 : -2 : 1 : 1) (CM)
+  disc = -99 -> rats[4] -> (0 : 1 : 1 : 1) (CM)
+  disc = -43 -> rats[1] -> (-1 : -1 : 1 : 0) (CM)
+  disc = -403 -> rats[5] -> (2 : 2 : 1 : 0) (CM)
+  Cusp -> rats[6]
+Labelled 6 CM+cusp, 0 exceptional
+found CM point at discriminant -43
+found CM point at discriminant -11
+found CM point at discriminant -88
+found CM point at discriminant -99
+found CM point at discriminant -403
+N = 341: 6 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 345
+found CM point at discriminant -11
+found CM point at discriminant -51
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -435
+found CM point at discriminant -240
+found CM point at discriminant -120
+found CM point at discriminant -195
+  disc = -60 -> rats[1] -> (0 : -3 : 1 : 1) (CM)
+  disc = -11 -> rats[5] -> (1 : 1 : 0 : 0) (CM)
+  disc = -120 -> rats[6] -> (0 : -1 : 1 : 0) (CM)
+  disc = -240 -> rats[7] -> (0 : 3/5 : -3/5 : 1) (CM)
+  disc = -195 -> rats[4] -> (-1 : 1 : 0 : 1) (CM)
+  disc = -51 -> rats[3] -> (0 : 0 : 0 : 1) (CM)
+  disc = -15 -> rats[8] -> (0 : 1 : 1 : 1) (CM)
+  disc = -435 -> rats[9] -> (3/2 : -3/2 : 0 : 1) (CM)
+  Cusp -> rats[2]
+Labelled 9 CM+cusp, 0 exceptional
+found CM point at discriminant -11
+found CM point at discriminant -51
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -435
+found CM point at discriminant -240
+found CM point at discriminant -120
+found CM point at discriminant -195
+N = 345: 9 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 354
+found CM point at discriminant -8
+found CM point at discriminant -24
+found CM point at discriminant -72
+found CM point at discriminant -408
+found CM point at discriminant -168
+found CM point at discriminant -372
+found CM point at discriminant -708
+found CM point at discriminant -120
+found CM point at discriminant -132
+  disc = -132 -> rats[9] -> (-1 : 1 : -1 : 1) (CM)
+  disc = -72 -> rats[4] -> (-1 : -1 : 0 : 1) (CM)
+  disc = -708 -> rats[5] -> (-7/3 : 74/39 : -40/39 : 1) (CM)
+  disc = -120 -> rats[2] -> (1 : 1 : 0 : 1) (CM)
+  disc = -408 -> rats[6] -> (1/2 : -1/2 : 1/2 : 1) (CM)
+  disc = -168 -> rats[8] -> (-1 : 1 : 2 : 1) (CM)
+  disc = -8 -> rats[1] -> (-1 : 2 : 0 : 1) (CM)
+  disc = -24 -> rats[10] -> (1 : 1 : 1 : 0) (CM)
+  disc = -372 -> rats[7] -> (1 : 0 : 0 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 10 CM+cusp, 0 exceptional
+found CM point at discriminant -8
+found CM point at discriminant -24
+found CM point at discriminant -72
+found CM point at discriminant -408
+found CM point at discriminant -168
+found CM point at discriminant -372
+found CM point at discriminant -708
+found CM point at discriminant -120
+found CM point at discriminant -132
+N = 354: 10 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 355
+found CM point at discriminant -11
+found CM point at discriminant -235
+found CM point at discriminant -115
+found CM point at discriminant -35
+  disc = -35 -> rats[3] -> (1 : 1 : 0 : 1) (CM)
+  disc = -11 -> rats[5] -> (0 : 0 : 1 : 0) (CM)
+  disc = -115 -> rats[2] -> (0 : 0 : 0 : 1) (CM)
+  disc = -235 -> rats[1] -> (-1 : 0 : 1 : 1) (CM)
+  Cusp -> rats[4]
+Labelled 5 CM+cusp, 0 exceptional
+found CM point at discriminant -11
+found CM point at discriminant -235
+found CM point at discriminant -115
+found CM point at discriminant -35
+N = 355: 5 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 366
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -20
+found CM point at discriminant -36
+found CM point at discriminant -408
+found CM point at discriminant -228
+found CM point at discriminant -168
+  disc = -60 -> rats[7] -> (-1 : 2 : -1 : 1) (CM)
+  disc = -408 -> rats[9] -> (2 : -1 : 1 : 0) (CM)
+  disc = -36 -> rats[8] -> (0 : 0 : 1 : 0) (CM)
+  disc = -12 -> rats[1] -> (2 : 1 : 2 : 1) (CM)
+  disc = -15 -> rats[5] -> (1 : 0 : -1 : 1) (CM)
+  disc = -20 -> rats[2] -> (0 : 1 : 1 : 0) (CM)
+  disc = -228 -> rats[4] -> (0 : 0 : 0 : 1) (CM)
+  disc = -48 -> rats[10] -> (0 : 1 : 0 : 1) (CM)
+  disc = -168 -> rats[6] -> (2 : 2 : 2 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 10 CM+cusp, 0 exceptional
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -20
+found CM point at discriminant -36
+found CM point at discriminant -408
+found CM point at discriminant -228
+found CM point at discriminant -168
+N = 366: 10 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 370
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -36
+found CM point at discriminant -40
+found CM point at discriminant -340
+found CM point at discriminant -280
+found CM point at discriminant -120
+  disc = -4 -> rats[10] -> (-16/15 : -7/3 : -2/5 : 1) (CM)
+  disc = -36 -> rats[2] -> (2/3 : 1/3 : 0 : 1) (CM)
+  disc = -120 -> rats[3] -> (0 : -1 : 0 : 1) (CM)
+  disc = -100 -> rats[6] -> (1 : 0 : 1 : 0) (CM)
+  disc = -40 -> rats[5] -> (0 : 0 : -1 : 1) (CM)
+  disc = -340 -> rats[4] -> (-2 : 3 : 0 : 1) (CM)
+  disc = -16 -> rats[1] -> (0 : -1 : -2 : 1) (CM)
+  disc = -280 -> rats[7] -> (-2 : 1 : -2 : 1) (CM)
+  Cusp -> rats[8]
+Labelled 9 CM+cusp, 1 exceptional
+  exceptional: rats[9] = (25 : 9 : 3 : 1)
+analyze := false: skipping the coplanarity search
+found CM point at discriminant -4
+found CM point at discriminant -16
+found CM point at discriminant -100
+found CM point at discriminant -36
+found CM point at discriminant -40
+found CM point at discriminant -340
+found CM point at discriminant -280
+found CM point at discriminant -120
+N = 370: 10 rational points, 1 exceptional, labels proved
+  involution swapping (25 : 9 : 3 : 1) and (-16/15 : -7/3 : -2/5 : 1) (CM -4): quotient genus 1
+[cache] loaded 3000-term star forms for level 374
+found CM point at discriminant -8
+found CM point at discriminant -52
+found CM point at discriminant -72
+found CM point at discriminant -340
+found CM point at discriminant -1012
+found CM point at discriminant -132
+  disc = -8 -> rats[5] -> (0 : -1/2 : 1 : 0) (CM)
+  disc = -132 -> rats[3] -> (1 : 1 : 1 : 1) (CM)
+  disc = -1012 -> rats[7] -> (5 : 19/7 : 15/7 : 1) (CM)
+  disc = -340 -> rats[4] -> (4 : 2 : 5/2 : 1) (CM)
+  disc = -72 -> rats[6] -> (0 : -2 : 1 : 0) (CM)
+  disc = -52 -> rats[2] -> (1 : 0 : 1 : 0) (CM)
+  Cusp -> rats[1]
+Labelled 7 CM+cusp, 0 exceptional
+found CM point at discriminant -8
+found CM point at discriminant -52
+found CM point at discriminant -72
+found CM point at discriminant -340
+found CM point at discriminant -1012
+found CM point at discriminant -132
+N = 374: 7 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 385
+found CM point at discriminant -19
+found CM point at discriminant -35
+found CM point at discriminant -40
+found CM point at discriminant -315
+found CM point at discriminant -1155
+  disc = -35 -> rats[3] -> (0 : 0 : 0 : 1) (CM)
+  disc = -1155 -> rats[4] -> (-1 : 4/3 : -1/3 : 1) (CM)
+  disc = -19 -> rats[5] -> (1 : 1 : 0 : 1) (CM)
+  disc = -40 -> rats[2] -> (1/2 : 1/2 : 1 : 0) (CM)
+  disc = -315 -> rats[6] -> (9/5 : 9/5 : 3/5 : 1) (CM)
+  Cusp -> rats[1]
+Labelled 6 CM+cusp, 0 exceptional
+found CM point at discriminant -19
+found CM point at discriminant -35
+found CM point at discriminant -40
+found CM point at discriminant -315
+found CM point at discriminant -1155
+N = 385: 6 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 395
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -235
+found CM point at discriminant -35
+  disc = -60 -> rats[5] -> (1 : 1 : 1/2 : 1) (CM)
+  disc = -35 -> rats[1] -> (1 : 1 : 1 : 1) (CM)
+  disc = -15 -> rats[2] -> (0 : 0 : 1 : 0) (CM)
+  disc = -235 -> rats[4] -> (-1 : 2 : -1 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 5 CM+cusp, 0 exceptional
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -235
+found CM point at discriminant -35
+N = 395: 5 rational points, 0 exceptional, labels proved
+[cache] loaded 7000-term star forms for level 399
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -147
+found CM point at discriminant -75
+found CM point at discriminant -483
+found CM point at discriminant -1995
+  disc = -147 -> rats[10] -> (0 : 1 : 1/2 : 1) (CM)
+  disc = -12 -> rats[4] -> (1/2 : 1 : -1/2 : 1) (CM)
+  disc = -27 -> rats[5] -> (0 : 1 : 1 : 1) (CM)
+  disc = -483 -> rats[8] -> (-2 : 2 : 1 : 0) (CM)
+  disc = -75 -> rats[7] -> (1 : 3/2 : 1 : 1) (CM)
+  disc = -1995 -> rats[6] -> (3 : 1 : 2 : 1) (CM)
+  disc = -48 -> rats[1] -> (-1 : 0 : 1 : 0) (CM)
+  disc = -3 -> rats[2] -> (21/166 : 167/83 : -29/166 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 9 CM+cusp, 1 exceptional
+  exceptional: rats[9] = (5 : -3/2 : 1 : 0)
+analyze := false: skipping the coplanarity search
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -147
+found CM point at discriminant -75
+found CM point at discriminant -483
+found CM point at discriminant -1995
+N = 399: 10 rational points, 1 exceptional, labels proved
+
+  ---- triple cover X_0(399)* -> 57a1 ----
+M = 399, d = 57: E^C_f = 57a1 (E_f = 57a1), delta_f = 1, factors [ <7, 3> ], expected degree 3
+[BuildTripleCover] building model of X_0(399)* (eval_prec = 400, cached if available)... [cache] loaded 7000-term star forms for level 399
+done (0.010 s)
+[cache] loaded triple-cover map for (M=399, 57a1)
+found 10 small rational points on X_0(399)* (bound 1000)
+found CM point at discriminant -3
+found CM point at discriminant -27
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -147
+found CM point at discriminant -75
+found CM point at discriminant -483
+found CM point at discriminant -1995
+
+labeling the rational points:
+  disc = -147 -> rats[10] -> (0 : 1 : 1/2 : 1) (CM)
+  disc = -12 -> rats[4] -> (1/2 : 1 : -1/2 : 1) (CM)
+  disc = -27 -> rats[5] -> (0 : 1 : 1 : 1) (CM)
+  disc = -483 -> rats[8] -> (-2 : 2 : 1 : 0) (CM)
+  disc = -75 -> rats[7] -> (1 : 3/2 : 1 : 1) (CM)
+  disc = -1995 -> rats[6] -> (3 : 1 : 2 : 1) (CM)
+  disc = -48 -> rats[1] -> (-1 : 0 : 1 : 0) (CM)
+  disc = -3 -> rats[2] -> (21/166 : 167/83 : -29/166 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 9 CM+cusp, 1 exceptional
+Proved: all 8 CM labels and the cusp label; the 1 exceptional point(s) are neither cusp nor CM
+  exceptional: rats[9] = (5 : -3/2 : 1 : 0)
+analyze := false: skipping the coplanarity search
+X_0(399)*: 1 exceptional point(s)
+  candidate quadratic-CM discs (known + degree-2 list): [ -56, -84, -132, -171, -192, -203, -336, -363, -420, -507, -987, -1155, -1428, -3192, -5187, -14763 ]
+  exceptional (5 : -3/2 : 1 : 0) |--> Q = (4 : 6 : 1); analyzing fiber...
+    CM partners proved for discs [ -75, -483 ] of [ -75, -483 ]
+  (5 : -3/2 : 1 : 0): fiber x + rational point (1 : 3/2 : 1 : 1) [CM disc -75]; rational point (-2 : 2 : 1 : 0) [CM disc -483]; special_fiber true
+[cache] loaded 3000-term star forms for level 426
+found CM point at discriminant -408
+found CM point at discriminant -84
+found CM point at discriminant -168
+found CM point at discriminant -372
+found CM point at discriminant -708
+found CM point at discriminant -312
+found CM point at discriminant -132
+  disc = -408 -> rats[6] -> (3 : 3 : 2 : 1) (CM)
+  disc = -708 -> rats[8] -> (-2 : 4/3 : -4/3 : 1) (CM)
+  disc = -132 -> rats[7] -> (0 : -1 : 1 : 0) (CM)
+  disc = -372 -> rats[5] -> (1/3 : -1/3 : 0 : 1) (CM)
+  disc = -84 -> rats[3] -> (1 : 1 : 0 : 1) (CM)
+  disc = -312 -> rats[1] -> (1 : 1/3 : -1/3 : 1) (CM)
+  disc = -168 -> rats[2] -> (0 : 0 : 0 : 1) (CM)
+  Cusp -> rats[4]
+Labelled 8 CM+cusp, 0 exceptional
+found CM point at discriminant -408
+found CM point at discriminant -84
+found CM point at discriminant -168
+found CM point at discriminant -372
+found CM point at discriminant -708
+found CM point at discriminant -312
+found CM point at discriminant -132
+N = 426: 8 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 434
+found CM point at discriminant -12
+found CM point at discriminant -52
+found CM point at discriminant -24
+found CM point at discriminant -84
+found CM point at discriminant -168
+  disc = -24 -> rats[3] -> (0 : 0 : -1 : 1) (CM)
+  disc = -12 -> rats[2] -> (0 : 0 : 0 : 1) (CM)
+  disc = -52 -> rats[1] -> (-1 : -1 : -1 : 1) (CM)
+  disc = -84 -> rats[4] -> (0 : 1 : 1 : 0) (CM)
+  disc = -168 -> rats[6] -> (0 : 0 : 1 : 0) (CM)
+  Cusp -> rats[5]
+Labelled 6 CM+cusp, 0 exceptional
+found CM point at discriminant -12
+found CM point at discriminant -52
+found CM point at discriminant -24
+found CM point at discriminant -84
+found CM point at discriminant -168
+N = 434: 6 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 483
+found CM point at discriminant -483
+found CM point at discriminant -168
+  disc = -483 -> rats[1] -> (5/2 : 0 : 3/2 : 1) (CM)
+  disc = -168 -> rats[3] -> (2 : 1 : 2 : 1) (CM)
+  Cusp -> rats[2]
+Labelled 3 CM+cusp, 0 exceptional
+found CM point at discriminant -483
+found CM point at discriminant -168
+N = 483: 3 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 546
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -168
+found CM point at discriminant -420
+found CM point at discriminant -1092
+found CM point at discriminant -5460
+  disc = -5460 -> rats[2] -> (-3/2 : 5/4 : -1/2 : 1) (CM)
+  disc = -1092 -> rats[4] -> (-1/2 : 3/4 : -1/4 : 1) (CM)
+  disc = -420 -> rats[1] -> (2 : 3 : 3 : 1) (CM)
+  disc = -12 -> rats[7] -> (1 : 0 : 2 : 1) (CM)
+  disc = -48 -> rats[3] -> (-1 : 0 : 0 : 1) (CM)
+  disc = -168 -> rats[5] -> (2 : 1 : 1 : 0) (CM)
+  Cusp -> rats[6]
+Labelled 7 CM+cusp, 0 exceptional
+found CM point at discriminant -12
+found CM point at discriminant -48
+found CM point at discriminant -168
+found CM point at discriminant -420
+found CM point at discriminant -1092
+found CM point at discriminant -5460
+N = 546: 7 rational points, 0 exceptional, labels proved
+[cache] loaded 3000-term star forms for level 570
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -84
+found CM point at discriminant -240
+found CM point at discriminant -420
+found CM point at discriminant -1380
+found CM point at discriminant -660
+  disc = -60 -> rats[6] -> (-3/2 : 1/2 : 1 : 1) (CM)
+  disc = -1380 -> rats[4] -> (3 : 2 : 1 : 1) (CM)
+  disc = -420 -> rats[2] -> (-1/3 : 1/3 : -2/3 : 1) (CM)
+  disc = -240 -> rats[8] -> (1/2 : -1/2 : 1 : 0) (CM)
+  disc = -660 -> rats[1] -> (1/3 : -1/3 : -1/3 : 1) (CM)
+  disc = -15 -> rats[5] -> (-1/2 : -1/2 : -1 : 1) (CM)
+  disc = -84 -> rats[7] -> (-1 : -1 : -1 : 1) (CM)
+  Cusp -> rats[3]
+Labelled 8 CM+cusp, 0 exceptional
+found CM point at discriminant -15
+found CM point at discriminant -60
+found CM point at discriminant -84
+found CM point at discriminant -240
+found CM point at discriminant -420
+found CM point at discriminant -1380
+found CM point at discriminant -660
+N = 570: 8 rational points, 0 exceptional, labels proved
+
+
+==================== exceptional points and their elliptic covers ====================
+(degree 2: a bielliptic involution swaps the point with a special point;
+ degree 3: the fiber of the triple cover is x + D with D special)
+
+---- genus 2 ----
+N = 73   (3 : 5 : 2)              not explained                labels proved
+N = 85   (3 : 17 : 2)             not explained                labels proved
+N = 85   (-4 : -425 : 3)          not explained                labels proved
+N = 93   (3 : 9 : 2)              not explained                labels proved
+N = 93   (1 : 143 : 4)            not explained                labels proved
+N = 103  (3 : -19 : 1)            not explained                labels proved
+N = 106  (1 : -5 : 2)             explained, degree 2          labels proved
+      degree 2: swaps with (2 : -5 : 1) CM -100
+      degree 2: swaps with (2 : 5 : 1) CM -4
+N = 115  (1 : -5 : 2)             not explained                labels proved
+N = 115  (4 : 35 : 3)             not explained                labels proved
+N = 122  (3 : 37 : 2)             explained, degree 2          labels proved
+      degree 2: swaps with (2 : -37 : 3) CM -4
+N = 122  (2 : 37 : 3)             explained, degree 2          labels proved
+      degree 2: swaps with (3 : -37 : 2) CM -232
+N = 129  (1 : 3 : 2)              explained, degree 2          labels proved
+      degree 2: swaps with (-1 : -3 : 1) CM -123
+      degree 2: swaps with (-1 : 3 : 1) CM -48
+N = 129  (-7 : 383 : 5)           not explained                labels proved
+N = 129  (7 : -383 : 12)          explained, degree 2          labels proved
+      degree 2: swaps with (-7 : -383 : 5) CM -3
+N = 129  (7 : 383 : 12)           explained, degree 2          labels proved
+      degree 2: swaps with (-7 : -383 : 5) CM -3
+N = 133  (1 : 1 : 0)              not explained                labels proved
+N = 133  (3 : 83 : 5)             not explained                labels proved
+N = 134  (-1 : -7 : 2)            not explained                labels proved
+N = 154  (-3 : -77 : 2)           explained, degree 3          labels proved
+      degree 3: 77a1: quadratic CM pair of disc -63 over Number Field with defining polynomial x^2 + x - 5 over the Rational Field (proved)
+N = 154  (-1 : -56 : 3)           explained, degree 3          labels proved
+      degree 3: 154a1: rational point (1 : 4 : 1) [CM disc -28], mult 2 (proved)
+N = 158  (1 : -1 : 2)             explained, degree 2          labels proved
+      degree 2: swaps with (2 : -1 : 1) CM -232
+      degree 2: swaps with (2 : 1 : 1) CM -148
+N = 161  (-1 : -35 : 2)           not explained                labels proved
+N = 161  (-1 : 209 : 4)           not explained                labels proved
+N = 165  (-1 : -15 : 2)           not explained                labels proved
+N = 165  (2 : 55 : 3)             not explained                labels proved
+N = 165  (5 : 99 : 2)             not explained                labels proved
+N = 166  (-3 : 10 : 1)            explained, degree 2          labels proved
+      degree 2: swaps with (-1 : -10 : 3) CM -72
+N = 166  (-1 : 10 : 3)            explained, degree 2          labels proved
+      degree 2: swaps with (-3 : -10 : 1) CM -232
+N = 170  (-1 : 5 : 2)             not explained                labels proved
+N = 170  (5 : -38 : 3)            not explained                labels proved
+N = 177  (3 : 17 : 2)             not explained                labels proved
+N = 186  (-1/2 : -3/16 : 1)       not explained                labels proved
+N = 186  (-4/3 : -143/54 : 1)     not explained                labels proved
+N = 191  (2 : -11 : 1)            not explained                labels proved
+N = 206  (1 : 19 : 2)             not explained                labels proved
+N = 209  (-1 : -19 : 2)           not explained                labels proved
+N = 215  (1 : 1 : 0)              explained, degree 2          labels proved
+      degree 2: swaps with (1 : 1 : 1) CM -19
+      degree 2: swaps with (1 : -1 : 1) CM -235
+N = 215  (2 : -10 : 1)            explained, degree 2          labels proved
+      degree 2: swaps with (2 : 10 : 1) CM -115
+N = 221  (1 : -9 : 2)             not explained                labels proved
+N = 230  (3 : -35/2 : 1)          not explained                labels proved
+N = 255  (1 : -5 : 2)             not explained                labels proved
+N = 255  (3 : 38 : 5)             not explained                labels proved
+N = 266  (-5 : -83 : 2)           not explained                labels proved
+N = 285  (3 : -12 : 1)            explained, degree 3          labels proved
+      degree 3: 285b1: rational point (-1 : -2 : 1) [CM disc -15], mult 2 (proved)
+N = 285  (-3/2 : -57/16 : 1)      explained, degree 3          labels proved
+      degree 3: 57a1: quadratic CM pair of disc -219 over Number Field with defining polynomial x^2 + x + 1 over the Rational Field (proved)
+N = 286  (5/2 : -143/16 : 1)      explained, degree 3          labels proved
+      degree 3: 143a1: quadratic CM pair of disc -39 over Number Field with defining polynomial x^2 - 3*x - 1 over the Rational Field (proved)
+N = 286  (5/2 : 143/16 : 1)       explained, degree 3          labels proved
+      degree 3: 286c1: quadratic CM pair of disc -220 over Number Field with defining polynomial x^2 - 1/3*x + 1/3 over the Rational Field (proved)
+N = 287  (-2 : 9 : 1)             not explained                labels proved
+N = 299  (-1 : 1 : 2)             not explained                labels proved
+N = 330  (7/8 : 3497/1024 : 1)    not explained                labels proved
+N = 357  (2 : -14 : 1)            not explained                labels proved
+genus 2: 51 exceptional points; bielliptic involution: 11; triple cover: 6 (proved 6), of which not bielliptic: 6; explained: 17 (proved 17, not proved 0); not explained: 34
+genus 2: levels with unproved labels: 0 []
+
+---- genus 3 ----
+N = 178  (9/4 : 1/2 : 1)          explained, degree 2          labels proved
+      degree 2: swaps with (1/2 : -5/4 : 1) CM -4
+N = 183  (-20/9 : -7/3 : 1)       explained, degree 2          labels proved
+      degree 2: swaps with (30 : 21 : 1) CM -3
+N = 246  (1/4 : 1/2 : 1)          explained, degree 2 and 3    labels proved
+      degree 2: swaps with (-2 : 2 : 1) CM -312
+      degree 3: 123b1: rational point (-1 : 1 : 1) [CM disc -228], mult 2 (proved)
+N = 290  (-2/9 : -5/3 : 1)        explained, degree 2          labels proved
+      degree 2: swaps with (5/3 : 2/9 : 1) CM -4
+N = 310  (6 : -2 : 1)             explained, degree 3          labels proved
+      degree 3: 155c1: rational point (2 : -1/2 : 1) [CM disc -520], mult 2 (proved)
+N = 318  (8 : -2 : 1)             explained, degree 2 and 3    labels proved
+      degree 2: swaps with (2 : -8 : 1) CM -408
+      degree 3: 318c1: rational point (-1 : -2 : 1) [CM disc -15], mult 2 (proved)
+N = 329  (-1/4 : -1/2 : 1)        not explained                labels proved
+N = 430  (3/4 : 1/2 : 1)          explained, degree 2 and 3    labels proved
+      degree 2: swaps with (-3 : -2 : 1) CM -340
+      degree 3: 430a1: rational point (1 : 1 : 0) [CM disc -280], mult 2 (proved)
+N = 455  (3/4 : 1/2 : 1)          explained, degree 2          labels proved
+      degree 2: swaps with (-1 : -2/3 : 1) CM -315
+N = 510  (8 : 3 : 1)              explained, degree 2          labels proved
+      degree 2: swaps with (4/3 : 5/3 : 1) CM -60
+genus 3: 10 exceptional points; bielliptic involution: 8; triple cover: 4 (proved 4), of which not bielliptic: 1; explained: 9 (proved 9, not proved 0); not explained: 1
+genus 3: levels with unproved labels: 0 []
+
+---- genus 4 ----
+N = 137  (-1/8 : 3/4 : -1/2 : 1)  not explained                labels proved
+N = 311  (8 : 4 : 2 : 1)          not explained                labels proved
+N = 370  (25 : 9 : 3 : 1)         explained, degree 2          labels proved
+      degree 2: swaps with (-16/15 : -7/3 : -2/5 : 1) CM -4
+N = 399  (5 : -3/2 : 1 : 0)       explained, degree 3          labels proved
+      degree 3: 57a1: rational point (1 : 3/2 : 1 : 1) [CM disc -75]; rational point (-2 : 2 : 1 : 0) [CM disc -483] (proved)
+genus 4: 4 exceptional points; bielliptic involution: 1; triple cover: 1 (proved 1), of which not bielliptic: 1; explained: 2 (proved 2, not proved 0); not explained: 2
+genus 4: levels with unproved labels: 0 []
+
+TOTAL: 65 exceptional points, 28 explained by an elliptic cover of degree 2 or 3 (proved 28, not proved 0); 0 level(s) with unproved labels
+(B2 = 10000, B = 1000; 821.510 s)
