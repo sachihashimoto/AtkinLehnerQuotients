@@ -75,7 +75,13 @@ The output distinguishes numerical evidence from proof. "Confirmed" lines report
 floating-point matches. Lines starting with `Proved:`, and
 `All exceptional points on a plane with a proved CM pair: true`, report
 identifications of CM points that were proved in exact rational arithmetic by
-`src/cm_certify.m`; the mathematics is in `notes/cm_integrality.tex`.
+`src/cm_certify.m`. The proofs rest on the appendix of the paper. For
+squarefree N and h in M_k(Gamma_0(N)) such that h and h|_k W_N have integral
+q-expansions, (N^(k/2) h(tau))^12 / Delta(tau)^k is an algebraic integer at
+every CM point tau (Proposition prop:algebraic). The certificates bound the
+product of these values over the Atkin-Lehner orbit of tau, an algebraic
+integer in the field of the point, through its 12th root Psi (Theorem
+thm:cmpoints, and Remark rem:ellipticpoints at elliptic points).
 
 **3. Sweep through a whole genus.**
 
