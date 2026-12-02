@@ -14,6 +14,10 @@
 //                PlaceIsProvedCM(plc, X, fs_cm, Cs, M, D, ell_pts)   exact
 //                    proof that a place of X is CM of discriminant D; the
 //                    fiber functions call it on every numerical match
+//                CertifyTripleCoverMap(pi, X, E, fs, M, c)   exact proof that
+//                    pi is the degree-3 cover with pullback differential c*h
+//                    that sends the cusp to O; run over every cached map by
+//                    scripts/certify_triple_cover_maps.m
 //
 // Load this file directly; it loads src/AtkinLehner.m itself.
 
@@ -187,6 +191,87 @@ procedure SaveTripleCoverMap(M, lab, E, c, pi)
     WriteCacheFileAtomic(MapCachePath(M, lab), body,
         Sprintf("[cache] saved triple-cover map for (M=%o, %o)\n", M, lab));
 end procedure;
+
+// ---------------------------------------------------------------------------
+// Exact check that pi : X -> E is the triple cover with pullback differential
+// pi^* omega_E = c * h dq/q, h = sum_(e | M/d) e f(q^e), f the newform of E.
+// The search finds pi by fitting q-expansions, and a cached map is only checked
+// for its target label on load, so this is what makes a map trustworthy.
+//
+//   1. pi lands on E: E's equation, evaluated at the defining polynomials of
+//      pi, lies in the ideal of X.
+//   2. deg pi = expected_deg.
+//   3. The pullback differential is c * h dq/q.  Pulled back to X_0(M) it is a
+//      holomorphic differential (pi is a morphism, since X is smooth), so both
+//      sides are weight 2 cusp forms on Gamma_0(M), and agreement through the
+//      Sturm bound proves them equal.
+//   4. pi(cusp) = O.  The coordinate series below are expansions in q, a local
+//      parameter at the cusp of X_0(M), and at q = 0 they give the cusp of X
+//      ((a_1(f_1) : ... : a_1(f_g)) on a canonical model).  So pi(cusp) is the
+//      vector of leading coefficients of pi's polynomials evaluated at those
+//      series, an exact computation even when every polynomial vanishes at
+//      the cusp.
+//
+// Two maps with the same pullback differential differ by a translation of E,
+// so 3 fixes pi up to translation and 4 fixes the translation.  CuspFiber and
+// the fiber tables take the fiber over O to be the cusp fiber, so they need 4.
+// The q-expansions of the coordinates are those of fs (x = f_(g-1)/f_g and
+// y = D(x)/f_g on a hyperelliptic model), so the check relies on X being the
+// model those forms satisfy, which StarModelWithForms certifies by its own
+// Sturm-bound check.
+//
+// Returns ok and, when ok is false, a reason naming the failed step.
+// ---------------------------------------------------------------------------
+function CertifyTripleCoverMap(pi, X, E, fs, M, c : expected_deg := 3)
+    polys := DefiningPolynomials(pi);
+    if not Evaluate(DefiningPolynomial(E), polys) in Ideal(X) then
+        return false, Sprintf("M = %o: the image of pi does not lie on %o", M, CremonaReference(E));
+    end if;
+    deg := Degree(pi);
+    if deg ne expected_deg then
+        return false, Sprintf("M = %o: pi has degree %o, expected %o", M, deg, expected_deg);
+    end if;
+
+    L<q> := LaurentSeriesRing(Rationals());
+    g := #fs;
+    if IsHyperellipticX0Nstar(M) then
+        fg1 := L ! fs[g - 1];
+        fgg := L ! fs[g];
+        subs := [fg1 / fgg, (q*Derivative(fg1)*fgg - fg1*q*Derivative(fgg)) / fgg^3, L ! 1];
+    else
+        subs := [L ! f : f in fs];
+    end if;
+    vals := [Evaluate(p, subs) : p in polys];
+    xq := vals[1] / vals[3];
+    yq := vals[2] / vals[3];
+    a1, _, a3 := Explode(aInvariants(E));
+    pullback := q*Derivative(xq) / (2*yq + a1*xq + a3);
+
+    B := ModularSturmBound(M, 2);
+    fE := L ! qExpansion(ModularForm(E), B + 2);
+    d := Conductor(E);
+    h := &+[L | e * Evaluate(fE, q^e) : e in Divisors(ExactQuotient(M, d))];
+    delta := pullback - c*h;
+    if AbsolutePrecision(delta) le B then
+        return false, Sprintf("M = %o: pullback known to q^%o, below the Sturm bound %o; use more terms",
+            M, AbsolutePrecision(delta), B);
+    end if;
+    if Valuation(delta) le B then
+        return false, Sprintf("M = %o: pullback differs from c*h at q^%o (Sturm bound %o)",
+            M, Valuation(delta), B);
+    end if;
+
+    v := Min([Valuation(s) : s in vals]);
+    if exists{s : s in vals | AbsolutePrecision(s) le v} then
+        return false, Sprintf("M = %o: the image of the cusp is not determined by the known terms", M);
+    end if;
+    cusp_image := [Coefficient(s, v) : s in vals];
+    if cusp_image[1] ne 0 or cusp_image[3] ne 0 then
+        return false, Sprintf("M = %o: pi maps the cusp to %o, not to O; pi is off by a translation of %o",
+            M, E ! cusp_image, CremonaReference(E));
+    end if;
+    return true, "";
+end function;
 
 // ---------------------------------------------------------------------------
 // Extend(pi) cache.  Extend resolves pi's base locus so it can be evaluated
@@ -1319,8 +1404,10 @@ function IdentifyPlaceCMDisc(plc, X, fs_cm, M, ell_pts, disc_ell_pts, candidates
         // skips discriminants with more than 16 orbits.  This only ever costs
         // a *skip*: a discriminant here is not offered as an explanation for
         // an exceptional point, which is a missed positive, never a wrong
-        // one.  No test in the repo currently exercises this function (only
-        // scripts/make_exceptional_table.m's ExceptionalFiberRows reaches it).
+        // one.  Reached through ExceptionalFiberRows, which
+        // scripts/make_exceptional_table.m,
+        // scripts/count_elliptic_cover_explanations.m and
+        // tests/test_triple_covers.m call.
         if #htaus eq 0 or #htaus gt 16 then continue; end if;
         ell_order := 1;
         for ell in [2,3,4,6] do
@@ -1345,13 +1432,39 @@ function IdentifyPlaceCMDisc(plc, X, fs_cm, M, ell_pts, disc_ell_pts, candidates
     return false, 0, false;
 end function;
 
+// Exact test that the rational point pt of X is the cusp. fs are the
+// expansions whose ratios are the coordinates of X. On a canonical model the
+// cusp is the vector of q^1 coefficients. On a genus 2 model it is the point
+// at infinity with Y/X^3 = -c2/c1^2, from the leading coefficients of the
+// echelon basis (as in LabelAndAnalyze_hyperelliptic).
+function IsCuspExactly(X, fs, pt)
+    c := [Rationals()!a : a in Eltseq(pt)];
+    if Type(X) eq CrvHyp then
+        error if Genus(X) ne 2,
+            Sprintf("IsCuspExactly: hyperelliptic genus %o is not supported", Genus(X));
+        return c[3] eq 0 and c[1] ne 0 and
+            c[2]/c[1]^3 eq -Coefficient(fs[2], 2)/Coefficient(fs[1], 1)^2;
+    end if;
+    a1 := [Rationals()!Coefficient(f, 1) : f in fs];
+    return Rank(Matrix(Rationals(), [c, a1])) eq 1;
+end function;
+
 // Rows of the exceptional-fiber table for one triple cover X_0(M)* -> E.
 // Each row is <M, genus, cond, cofactor, exc_point, partner_string, cm_discs,
-// has_cm, Elabel, proved_discs>, where proved_discs lists the entries of
-// cm_discs whose fiber partner was proved to be CM of that discriminant
-// (PlaceIsProvedCM), and cond = Conductor(E) is the newform level and
-// cofactor = M/cond.  An own-level cover has cond = M and cofactor = 1, which
-// is the "new" row marker scripts/make_exceptional_table.m keys on.
+// has_cm, Elabel, proved_discs, special_fiber, special_fiber_proved>, where
+// proved_discs lists the entries of cm_discs whose fiber partner was proved to
+// be CM of that discriminant (PlaceIsProvedCM), and cond = Conductor(E) is the
+// newform level and cofactor = M/cond.  An own-level cover has cond = M and
+// cofactor = 1, which is the "new" row marker scripts/make_exceptional_table.m
+// keys on.
+// has_cm says only that some point of the fiber other than P is CM.
+// special_fiber is the divisor statement: pi^*(pi(P)) = P + D with D
+// effective and every point of D a cusp or a CM point. So it is false when P
+// itself is a ramification point (D then contains P), and when D has a point
+// that is neither. special_fiber_proved adds that every point of D was proved
+// special (PlaceIsProvedCM, or IsCuspExactly for the cusp).  A quadratic
+// point is tested only against the candidate discriminants below, so a
+// false special_fiber can be a missed CM pair, never a wrong positive.
 // known_discs: discriminants expected for the quadratic fiber partners; these
 // are tried first.  discover := true additionally tries every disc whose CM
 // points are degree-2 points of X_0(M)* (Degree2Points); with discover :=
@@ -1404,13 +1517,18 @@ function ExceptionalFiberRows(M, Elabel : B := 100000, cm_terms := 3000, cache_p
         discs := [];
         proved_discs := [];
         has_cm := false;
+        special_fiber := true;
+        all_proved := true;
         for i in [1..#plcs] do
             plc := plcs[i];
             d := Degree(plc);
             RP := RepresentativePoint(plc);
             m := mults[i];
             if d eq 1 and Sprint(RP) eq Sprint(P) then
-                if m gt 1 then Append(~partners, Sprintf("exceptional point doubled (mult %o)", m)); end if;
+                if m gt 1 then
+                    Append(~partners, Sprintf("exceptional point doubled (mult %o)", m));
+                    special_fiber := false;
+                end if;
                 continue;
             end if;
             if d eq 1 then
@@ -1421,7 +1539,13 @@ function ExceptionalFiberRows(M, Elabel : B := 100000, cm_terms := 3000, cache_p
                     Append(~discs, idx_to_disc[idx]);
                     if PlaceIsProvedCM(plc, X, fs_cm, DeligneConstants(fs_cm, M), M, idx_to_disc[idx], ell_pts) then
                         Append(~proved_discs, idx_to_disc[idx]);
+                    else
+                        all_proved := false;
                     end if;
+                elif idx gt 0 and IsDefined(idx_to_disc, idx) then
+                    all_proved and:= IsCuspExactly(X, fs_cm, RP);
+                else
+                    special_fiber := false;
                 end if;
                 Append(~partners, Sprintf("rational point %o [%o]%o", RP, lbl,
                     m gt 1 select Sprintf(", mult %o", m) else ""));
@@ -1430,9 +1554,10 @@ function ExceptionalFiberRows(M, Elabel : B := 100000, cm_terms := 3000, cache_p
                 if okD then
                     has_cm := true;
                     Append(~discs, D);
-                    if pfD then Append(~proved_discs, D); end if;
+                    if pfD then Append(~proved_discs, D); else all_proved := false; end if;
                     Append(~partners, Sprintf("quadratic CM pair of disc %o over %o", D, ResidueClassField(plc)));
                 else
+                    special_fiber := false;
                     Append(~partners, Sprintf("quadratic pair over %o, NOT CM",
                         ResidueClassField(plc)));
                 end if;
@@ -1442,7 +1567,7 @@ function ExceptionalFiberRows(M, Elabel : B := 100000, cm_terms := 3000, cache_p
             printf "    CM partners proved for discs %o of %o\n", proved_discs, discs;
         end if;
         Append(~rows, <M, g, cond, cofactor, Sprint(P), Join(partners, "; "), discs, has_cm,
-            CremonaReference(E), proved_discs>);
+            CremonaReference(E), proved_discs, special_fiber, special_fiber and all_proved>);
     end for;
     return rows;
 end function;

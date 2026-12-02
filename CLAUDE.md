@@ -81,7 +81,10 @@ casually: `--slow` is ~43 min, dominated by `test_311_jmap`.
   hyperplane (`CertifyNoCommonHyperplane`); out-of-chain `triple_covers.m` and
   `hnf_canonical.m`.
 - `scripts/` — `gen_genus_models.m` (regenerates `data/genus<g>_models.m`),
-  `certify_committed_models.m`, `classify_triple_covers.m` (writes
+  `certify_committed_models.m`, `certify_triple_cover_maps.m` (exact check of
+  every cached triple-cover map), `certify_special_points.m` (proves which
+  points of the height-10^6 search in genus 3 to 7 are special),
+  `classify_triple_covers.m` (writes
   `data/triple_cover_classification.txt`), `run_triple_covers.m`,
   `make_exceptional_table.m`, `make_plane_multiplicity_table.m`,
   `pointsearch_examples.m`, `pointsearch_g8.m` + `run_pointsearch_g8.sh`,
@@ -89,23 +92,27 @@ casually: `--slow` is ~43 min, dominated by `test_311_jmap`.
   `check_fiber_table.m` (regenerates the paper's CM-fiber table),
   `certify_plane_completeness.m` (proves the complete list of special planes
   through each exceptional point, writes `data/plane_completeness_table.tex`),
-  `cm_small_class_numbers.m` (writes `data/cm_class_numbers.m`), and the
-  one-off `automorphisms_<N|genus g>.m` automorphism checks.
-  `cm_terms_overrides.m` is a lookup table `load`ed by two scripts, not a script.
+  `cm_small_class_numbers.m` (writes `data/cm_class_numbers.m`),
+  `count_elliptic_cover_explanations.m` (which exceptional points of genus 2
+  to 4 an elliptic cover of degree 2 or 3 explains), and the one-off
+  `automorphisms_<N|genus g>.m` automorphism checks.
+  `cm_terms_overrides.m` is a lookup table `load`ed by three scripts, not a script.
 - `tests/` — one `test_*.m` per topic, `assertions.m` (shared), `run.sh`,
   and `logs/` (transcripts, git-ignored).
 - `data/` — `genus3_models.m`..`genus8_models.m` (one `models[N]` record per
   squarefree level, HNF basis, all curves in one shared `P`),
   `triple_cover_classification.txt`, `cm_class_numbers.m` (every imaginary
-  quadratic order of class number at most 48), and `starmodels/` (cache; all 151 files are
-  git-tracked).
+  quadratic order of class number at most 48), `starmodels/` (cache; all 151
+  files are git-tracked), and `certificates/` (saved runs the paper cites,
+  listed in its README).
 
 Paper artifacts: `scripts/make_exceptional_table.m` reproduces the paper's
 exceptional-points table (~20 min; `fast:=1` for the ~1 min subset).
-`scripts/make_plane_multiplicity_table.m` emits the supplementary
-collinearity-plane table as LaTeX, from the planes through a CM pair;
-`scripts/certify_plane_completeness.m` proves the complete list (~2.5 h),
-which also has planes through orbits of degree 3 to 5 and through two pairs. `data/triple_cover_classification.txt`
+`scripts/make_plane_multiplicity_table.m` emits the genus-3 and genus-4
+exceptional-point tables and the supplementary collinearity-plane table as
+LaTeX, each special point marked with its intersection multiplicity.
+`scripts/certify_plane_completeness.m` proves the complete list of special
+planes through each exceptional point (~2.5 h). `data/triple_cover_classification.txt`
 matches the paper's triple-cover table; `tests/test_triple_cover_table.m` pins
 the two against each other.
 

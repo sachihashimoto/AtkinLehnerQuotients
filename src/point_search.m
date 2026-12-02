@@ -172,13 +172,14 @@ end function;
 // fail_reason: "" on success, or a string describing the first CM disc that blocked analysis.
 // confirm_deg2: passed through to LabelAndAnalyze; set false to skip the slow field-of-definition
 //   build and the confirmatory AlgebraicDeg2Matches check.
+// divisors: passed through to LabelAndAnalyze; true fills each plane's field 14 (PlaneDivisor).
 // One rc_cache (FieldsOfDefinitionOfCMPoint's disc-keyed ring-class-field cache) is shared across
 // every N in this loop's non-hyperelliptic branch, so a discriminant that is degree-2 at more than
 // one level in `interesting` (they are drawn from the same fixed CMClassListsDeg2 disc pool) has
 // its ring class field built at most once for the whole call, not once per level.
 // LabelAndAnalyze_hyperelliptic never touches Degree2Points / FieldsOfDefinitionOfCMPoint, so the
 // hyperelliptic branch has no cache to thread.
-function analyze_exceptional(interesting : max_class_num := 0, confirm_deg2 := true)
+function analyze_exceptional(interesting : max_class_num := 0, confirm_deg2 := true, divisors := false)
   results := [* *];
   rc_cache := AssociativeArray();
   for entry in interesting do
@@ -192,7 +193,7 @@ function analyze_exceptional(interesting : max_class_num := 0, confirm_deg2 := t
       continue;
     end if;
     printf "\n=== LabelAndAnalyze for N=%o ===\n", N;
-    exc, planes, all_matched, fail_reason, _, rc_cache := LabelAndAnalyze(N, X, fs, rats, Keys(cm_pts) : max_class_num := max_class_num, confirm_deg2 := confirm_deg2, rc_cache := rc_cache);
+    exc, planes, all_matched, fail_reason, _, rc_cache := LabelAndAnalyze(N, X, fs, rats, Keys(cm_pts) : max_class_num := max_class_num, confirm_deg2 := confirm_deg2, divisors := divisors, rc_cache := rc_cache);
     Append(~results, <N, exc, planes, all_matched, fail_reason>);
   end for;
   return results;
