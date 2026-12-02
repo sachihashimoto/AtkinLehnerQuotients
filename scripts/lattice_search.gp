@@ -2,12 +2,12 @@
 \\ Globals set by the driver: F (vector of homogeneous integer polynomials), vars, g.
 \\ Height = sup-norm of the primitive integer representative.
 \\
-\\ Completeness argument (see notes): if at every F_p-solution of F = 0 the Jacobian has rank g-2, then
+\\ Completeness argument (the paper's appendix, proof of the height-bound proposition): if at every F_p-solution of F = 0 the Jacobian has rank g-2, then
 \\ every solution mod p^n has exactly p lifts to each next level, the solutions mod p^(2n) lying over a
 \\ given solution P0 mod p^n are  A + s*(Bq - A),  s mod p^n  (first-order Taylor), and so every primitive
 \\ integer solution v reducing to P0 lies in  L = Z*A + Z*(Bq-A) + p^(2n) Z^g.
-\\ All v in L with |v|_2^2 <= g*B^2 are found by an exact box enumeration:  v = sum x_i b_i  with
-\\ |x_i| <= |v| * |b_i^dual|  (Cauchy-Schwarz), using exact rational arithmetic only.
+\\ All v in L with |v|_2^2 <= g*B^2 are found by a Fincke-Pohst enumeration of v = sum x_i b_i over an
+\\ LLL-reduced basis b_i of L, in exact rational arithmetic (fpenum below).
 
 setupcurve() =
 {

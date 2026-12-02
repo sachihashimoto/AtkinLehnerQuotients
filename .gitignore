@@ -29,3 +29,6 @@ docs/superpowers/
 
 # Python bytecode.
 __pycache__/
+
+# Local copy of the manuscript; the repository is public.
+Paper/
