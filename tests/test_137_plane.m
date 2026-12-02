@@ -437,6 +437,10 @@ error if not IsDefined(deg2pts, target_degree2_disc),
         N
     );
 
+// One component list for AlgebraicDeg2Matches and the PlaneDivisor check at
+// the end of this file, so the component indices of comp_status refer to it.
+comps_plane := PlaneComponents(X, plane_eqn);
+
 matches, inconclusive, records, comp_status :=
     AlgebraicDeg2Matches(
         X,
@@ -449,7 +453,8 @@ matches, inconclusive, records, comp_status :=
         prec_lo := prec_lo,
         prec_hi := prec_hi,
         resid_C := resid_C,
-        error_max_match := error_max
+        error_max_match := error_max,
+        comps := comps_plane
     );
 
 // Per-(component,disc) records status is one of {"confirmed","rejected","inconclusive"}
@@ -576,8 +581,8 @@ for c in divisor_cases do
     AssertEqual(~results, ok, true, Sprintf("N=137: plane through exc and %o exists", span));
     if not ok then continue; end if;
     plane := &+[vi[l]*CoordinateRing(AmbientSpace(X)).l : l in [1..g]];
-    dv := PlaneDivisor(X, plane, rats, exc_idx, idx_to_disc, [* *]);
-    expected := Sort(c[2] cat [<"exc", 0, 1, 1>, <"unlabelled", 0, 2, 1>]);
+    dv := PlaneDivisor(N, X, plane, rats, [exc_idx], idx_to_disc, [* *]);
+    expected := Sort(c[2] cat [<"exc", exc_idx, 1, 1>, <"unlabelled", 0, 2, 1>]);
     AssertEqual(~results, Sort(dv), expected,
         Sprintf("N=137: divisor of the plane through exc and %o", span));
     for e in expected do
@@ -586,7 +591,25 @@ for c in divisor_cases do
             Sprintf("N=137: plane through exc and %o, tangency at %o agrees with multiplicity %o",
                     span, e[2] eq 0 select "cusp" else Sprint(e[2]), e[4]));
     end for;
+    // Every index in exc_idxs is labelled "exc", not only the plane's own
+    // exceptional point: listing the cusp there relabels it.
+    if span eq [-11, -4] then
+        dv2 := PlaneDivisor(N, X, plane, rats, [exc_idx, cusp_idx], idx_to_disc, [* *]);
+        AssertEqual(~results, <"exc", cusp_idx, 1, 1> in dv2 and <"cusp", 0, 1, 1> notin dv2, true,
+            Sprintf("N=137: with exc_idxs = [%o, %o] the cusp on the plane through exc and %o is labelled exc",
+                    exc_idx, cusp_idx, span));
+    end if;
 end for;
+
+// The plane through {-11, -4, cusp} built above: its degree-2 component is
+// labelled from comp_status, whose indices refer to comps_plane.
+dv32 := PlaneDivisor(N, X, plane_eqn, rats, [exc_idx], idx_to_disc,
+                     ComponentStatusPairs(comp_status, {"confirmed"}) : comps := comps_plane);
+AssertEqual(~results, Sort(dv32),
+    Sort([<"exc", exc_idx, 1, 1>, <"cm", -11, 1, 1>, <"cm", -4, 1, 1>, <"cusp", 0, 1, 1>,
+          <"cm", target_degree2_disc, 2, 1>]),
+    Sprintf("N=137: divisor of the plane through exc, -11, -4 and the cusp labels the D=%o pair",
+            target_degree2_disc));
 
 
 Report(~results, "test_137_plane");
