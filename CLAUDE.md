@@ -76,7 +76,9 @@ casually: `--slow` is ~43 min, dominated by `test_311_jmap`.
   resting on the integrality of (N^(k/2) h(tau))^12 / Delta(tau)^k at CM points
   for h in M_k(Gamma_0(N)) with h and h|_k W_N integral, multiplied over the
   Atkin-Lehner orbit of tau (paper appendix: Proposition prop:algebraic, Theorem
-  thm:cmpoints, Remark rem:ellipticpoints); out-of-chain `triple_covers.m` and
+  thm:cmpoints, Remark rem:ellipticpoints), that a CM point lies off a
+  hypersurface (`CertifyNonvanishingAtCM`), and that points lie on no common
+  hyperplane (`CertifyNoCommonHyperplane`); out-of-chain `triple_covers.m` and
   `hnf_canonical.m`.
 - `scripts/` — `gen_genus_models.m` (regenerates `data/genus<g>_models.m`),
   `certify_committed_models.m`, `certify_triple_cover_maps.m` (exact check of
