@@ -23,6 +23,7 @@ magma -b g:=7 scripts/gen_genus_models.m              # also eval_prec:=; defaul
 magma -b caseidx:=5 scripts/run_triple_covers.m       # also bigB:= fibersearch:= ramified:= cuspfiber:=
 magma -b fast:=1 scripts/make_exceptional_table.m     # also discover:=1, only_cm:=0
 magma -b levels:=286 scripts/certify_deg2_cm_fibers.m # also log:=; no levels:= runs all 49 covers
+magma -b levels:=285 scripts/certify_rational_special_fibers.m # likewise
 magma -b B:=100000 shard:=1 nshards:=8 scripts/pointsearch_g8.m
 bash scripts/run_pointsearch_g8.sh                    # 8 shards in parallel, then concatenates
 ```
@@ -78,14 +79,16 @@ casually: `--slow` is ~43 min, dominated by `test_311_jmap`.
   mathematics is in `notes/cm_integrality.tex`); out-of-chain `triple_covers.m`,
   `cm_fiber_certify.m` (proof, for each degree-2 CM pair {P, P'} and triple cover
   pi, that pi(P) != pi(P') or that the pair lies in an exactly computed fiber
-  over a rational point) and `hnf_canonical.m`.
+  over a rational point; and, for each rational special point y, the exact
+  fiber pi^*(pi(y)) with its other points classified) and `hnf_canonical.m`.
 - `scripts/` — `gen_genus_models.m` (regenerates `data/genus<g>_models.m`),
   `certify_committed_models.m`, `certify_triple_cover_maps.m` (exact check of
   every cached triple-cover map), `certify_special_points.m` (proves which
   points of the height-10^6 search in genus 3 to 7 are special),
-  `certify_deg2_cm_fibers.m` (runs
-  `cm_fiber_certify.m` over all 49 covers, writes
-  `data/certificates/deg2_cm_fibers.log`), `classify_triple_covers.m` (writes
+  `certify_deg2_cm_fibers.m` and `certify_rational_special_fibers.m` (run
+  `cm_fiber_certify.m` over all 49 covers, write
+  `data/certificates/deg2_cm_fibers.log` and
+  `data/certificates/rational_special_fibers.log`), `classify_triple_covers.m` (writes
   `data/triple_cover_classification.txt`), `run_triple_covers.m`,
   `make_exceptional_table.m`, `make_plane_multiplicity_table.m`,
   `pointsearch_examples.m`, `pointsearch_g8.m` + `run_pointsearch_g8.sh`,

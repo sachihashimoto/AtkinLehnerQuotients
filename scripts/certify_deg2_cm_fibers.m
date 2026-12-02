@@ -22,16 +22,7 @@
 load "src/cm_fiber_certify.m";
 SetQuitOnError(true);
 
-// The covers, read from the classification table: rows whose first field is
-// the top level N and whose third field is the Cremona label of E.
-rows := [];
-for line in Split(Read("data/triple_cover_classification.txt"), "\n") do
-    toks := [t : t in Split(line, " ") | t ne ""];
-    if #toks ge 8 and Regexp("^[0-9]+$", toks[1]) and Regexp("^[0-9]+[a-z]+[0-9]+$", toks[3]) then
-        Append(~rows, <StringToInteger(toks[1]), toks[3]>);
-    end if;
-end for;
-error if #rows ne 49, Sprintf("expected 49 covers in the classification, read %o", #rows);
+rows := ClassifiedTripleCovers();
 
 if not assigned levels then levels := ""; end if;
 if not assigned log then log := ""; end if;

@@ -9,6 +9,9 @@
 //   (b) pi(P) = pi(P') = Q in E(Q).  Then pi^*(Q) = P + P' + x for a rational
 //       point x of X_0(N)*, the third point.
 // For each such D this file proves one of the two, or says it could not.
+// It also computes exactly the fiber pi^*(pi(y)) through each rational
+// special point y (the cusp and the rational CM points) and classifies its
+// other points; see "Fibers over the rational special points" below.
 //
 // Entry points:  Deg2FiberLevelData(N, Elabel)     everything one cover needs:
 //                    the cached map (re-proved by CertifyTripleCoverMap),
@@ -23,9 +26,20 @@
 //                    representation of pi that does not vanish at a CM point
 //                Deg2FiberResultLine(r)            one log line for a result of
 //                    CertifyDegree2CMFiber
+//                SpecialFiberLevelData(N, Elabel)  Deg2FiberLevelData plus the
+//                    rational special points, exact and proved
+//                    (RationalSpecialPoints)
+//                CertifyRationalSpecialFiber(lev, i)   the fiber through the
+//                    i-th special point, every other point classified
+//                CertifyRationalSpecialFibers(N, Elabel)   all of them
+//                SpecialFiberResultLine(r)         one log line for a result of
+//                    CertifyRationalSpecialFiber
+//                ClassifiedTripleCovers()          the 49 covers [<N, Elabel>]
+//                    of data/triple_cover_classification.txt
 //
 // Load this file directly; it loads src/triple_covers.m (and so
-// src/AtkinLehner.m) itself.  Scripts: scripts/certify_deg2_cm_fibers.m.
+// src/AtkinLehner.m) itself.  Scripts: scripts/certify_deg2_cm_fibers.m and
+// scripts/certify_rational_special_fibers.m.
 //
 // Words used below.  pi is given by a representation: three polynomials
 // (F1 : F2 : F3) in the coordinates of X whose values at a point are the
@@ -81,7 +95,25 @@
 // 0 (on a genus 2 model, the analogous test for the weights (1, 3, 1)).
 //
 // Everything fails closed: a case that is neither proved (a) nor proved (b)
-// is reported NOT PROVED with the reason, never as cleared.
+// is reported NOT PROVED with the reason, never as cleared.  So is a fiber
+// over a special point with a point that is not classified, and a rational
+// CM point that is not found on the model or not proved is an error.
+//
+// Fibers over the rational special points.  The CM point of a rational
+// discriminant d is found by recognizing the centres of its enclosure as a
+// rational point of X (floating point, so only a candidate) and proved to be
+// the disc-d CM point by the certificates of src/cm_certify.m.  The cusp is
+// exact (CuspOfModel).  The image pi(y) = Q is the value of a representation
+// that does not vanish at y; or O at the cusp, which the map certificate
+// proves; or, at a base point, the value at y of the coordinate functions of
+// pi in the function field of X.  All three are exact, and y is also found in
+// the exact fiber pi^*(Q).  A rational point z of the fiber is classified
+// exactly: z equal to a proved special point has its label, and any other z
+// must be proved exceptional by ClassifyRationalPointExactly.  A degree-2
+// place is a CM pair proved by PlaceIsProvedCM, or not special: both of its
+// points are proved different from every CM point of degree 2, by enclosures
+// of its exact coordinates against those of the CM points.  The only special
+// points of degree 2 are CM points, since the cusp is rational.
 //
 // The list of discriminants is Degree2Points (src/fields_of_definition.m),
 // the rational CM discriminants come from RationalCMDiscs; their completeness
@@ -174,6 +206,21 @@ end function;
 // Level data
 // ---------------------------------------------------------------------------
 
+// The 49 covers [<N, Elabel>], read from the classification table: rows whose
+// first field is the top level N and whose third field is the Cremona label
+// of E.
+function ClassifiedTripleCovers()
+    rows := [];
+    for line in Split(Read("data/triple_cover_classification.txt"), "\n") do
+        toks := [t : t in Split(line, " ") | t ne ""];
+        if #toks ge 8 and Regexp("^[0-9]+$", toks[1]) and Regexp("^[0-9]+[a-z]+[0-9]+$", toks[3]) then
+            Append(~rows, <StringToInteger(toks[1]), toks[3]>);
+        end if;
+    end for;
+    error if #rows ne 49, Sprintf("expected 49 covers in the classification, read %o", #rows);
+    return rows;
+end function;
+
 Deg2FiberLevel := recformat<
     N, Elabel, X, E, pi, c, hyp,
     fs,          // the forms whose values are the coordinates of X
@@ -185,7 +232,14 @@ Deg2FiberLevel := recformat<
     extended,    // whether reps already holds those of Extend(pi)
     cusp,        // the cusp, an exact point of X
     rat_cm,      // [<d, form>] for the rational CM points
-    map_ok, map_reason >;
+    map_ok, map_reason,
+    // filled by SpecialFiberLevelData, for the fibers over the rational
+    // special points
+    special,     // [<d, form, P>]: the cusp (d = 0) and the proved rational CM points
+    special_note,  // how the CM points were proved, for the log
+    deg2_discs,  // Degree2CMDiscs(N)
+    deg2_enc,    // enclosures of the degree-2 CM points, keyed by <D, bits>
+    pullbacks >; // the fibers computed so far, keyed by the image point
 
 // Clear denominators across one representation (a common scalar, so the
 // projective image is unchanged).  Values at rescaled coordinates give the
@@ -769,4 +823,377 @@ function Deg2FiberResultLine(r)
             r`Q, r`third, r`third_label, r`third_proved select ", proved" else ", NOT PROVED", bp);
     end if;
     return head cat "NOT PROVED: " cat r`reason;
+end function;
+
+// ---------------------------------------------------------------------------
+// Fibers over the rational special points
+// ---------------------------------------------------------------------------
+
+// A rational within tol of the real number t, with denominator at most some
+// hb for which 2 tol hb^2 < 1, so that no other such rational is that close;
+// or false.
+function NearbyRational(t, tol)
+    hb := 10;
+    while 2*tol*hb^2 lt 1 do
+        r := BestApproximation(t, hb);
+        if Abs(t - r) le tol then return true, r; end if;
+        hb *:= 10;
+    end while;
+    return false, _;
+end function;
+
+// The rational point of X whose coordinates the discs coords (from
+// CMPointEnclosure at the given bits) enclose, recognized from the centres of
+// the coordinate ratios.  Floating point, so the point is only a candidate.
+// Each ratio a/b of discs with radii r_a, r_b is read to within 2^-(bits/2),
+// or four times the bound (r_a + |a| r_b / |b|)/|b| on the error of the ratio
+// of the centres when that is larger: when the cached terms are few for the
+// point the discs are wide.  Canonical model: ratios to the
+// largest coordinate.  Genus 2 model: (X/Z : Y/Z^3 : 1), or
+// (1 : Y/X^3 : Z/X) when |Z| < |X|.
+function RationalPointFromDiscs(lev, coords, bits, p)
+    cube := func<z | CBMul(CBMul(z, z, p), z, p)>;
+    if lev`hyp then
+        X, Y, Z := Explode(coords);
+        if CBAbsUpper(Z, p) ge CBAbsUpper(X, p) then
+            pairs := [<X, Z>, <Y, cube(Z)>, <Z, Z>];
+        else
+            pairs := [<X, X>, <Y, cube(X)>, <Z, X>];
+        end if;
+    else
+        _, j := Maximum([CBAbsUpper(z, p) : z in coords]);
+        pairs := [<z, coords[j]> : z in coords];
+    end if;
+    CC := ComplexField(Maximum(60, p div 3));
+    pt := [Rationals() | ];
+    for ab in pairs do
+        a, b := Explode(ab);
+        lb := CBAbsLower(b, p);
+        if lb eq 0 then return false, _; end if;
+        err := (a[3] + CBAbsUpper(a, p)*b[3]/lb)/lb;
+        tol := Maximum(2^(-(bits div 2)), 4*err);
+        r := (CC!a[1] + CC.1*a[2])/(CC!b[1] + CC.1*b[2]);
+        if Abs(Imaginary(r)) gt tol then return false, _; end if;
+        ok, q := NearbyRational(Real(r), tol);
+        if not ok then return false, _; end if;
+        Append(~pt, q);
+    end for;
+    ok, P := IsCoercible(lev`X, pt);
+    if not ok then return false, _; end if;
+    return true, P;
+end function;
+
+// The forms lev`fs to prec terms, built in memory: the cache entry is not
+// rewritten (see StarModelWithForms).  Fresh star forms are put in the basis
+// of lev`fs by solving on the cached coefficients, which is exact since a
+// cusp form is determined by its coefficients up to the Sturm bound.
+function LongForms(lev, prec)
+    N := lev`N;
+    if lev`hyp then
+        _, _, Sstar := XZeroNstarWithForms_hyperelliptic(N, 30);
+        fresh := BoostFsPrec_hyperelliptic(Sstar, prec);
+    else
+        _, _, Sstar := XZeroNstarWithForms(N, 30);
+        fresh := BoostFsPrec(Sstar, prec);
+    end if;
+    error if #fresh ne #lev`fs, Sprintf("LongForms: N = %o, no %o-term forms", N, prec);
+    m := Minimum([AbsolutePrecision(f) : f in lev`fs]) - 1;
+    A := Matrix(Rationals(), [[Coefficient(f, n) : n in [1..m]] : f in fresh]);
+    B := Matrix(Rationals(), [[Coefficient(f, n) : n in [1..m]] : f in lev`fs]);
+    ok, T := IsConsistent(A, B);
+    error if not ok, Sprintf("LongForms: N = %o, the cached forms are not in the span of fresh star forms", N);
+    return [&+[T[i, j]*fresh[j] : j in [1..#fresh]] : i in [1..#lev`fs]];
+end function;
+
+// Terms of the in-memory rebuild used when a rational CM point is not proved
+// with the cached forms: an elliptic point of order e is certified at weight
+// 2e, and the constant N^(k/2) then needs a tail of roughly N^(-e sigma_0(N)).
+SPECIAL_LONG_PREC := 10000;
+
+function ProveRationalCMPointWith(lev, fs, Cs, P, form)
+    co := [Rationals() | c : c in Eltseq(P)];
+    e := CMStabilizerOrder(form, lev`N);
+    return lev`hyp select CertifyHyperellipticCMPoint(lev`N, fs, Cs, co, form, e)
+                     else CertifyRationalCMPoint(lev`N, fs, Cs, co, form, e);
+end function;
+
+// The rational special points of X_0(N)*, as tuples <d, form, P>: the cusp
+// (d = 0, empty form), then for each rational CM disc d and each of its orbits
+// (lev`rat_cm) the exact point P of X, recognized from an enclosure and proved
+// to be that CM point by src/cm_certify.m.  A point not proved with the cached
+// forms is tried once more with SPECIAL_LONG_PREC terms.  Errors, naming N
+// and d, when a point is not found or not proved.  Also returns a note for
+// the log naming the discs proved with the longer forms.
+function RationalSpecialPoints(lev)
+    N := lev`N;
+    out := [<0, [Integers() | ], lev`cusp>];
+    long := [];
+    fs_long := [];
+    for t in lev`rat_cm do
+        d, form := Explode(t);
+        found := false;
+        for bits in [128, 256, 512] do
+            ok, coords, p := CMPointEnclosure(lev, form, bits);
+            if not ok then continue; end if;
+            found, P := RationalPointFromDiscs(lev, coords, bits, p);
+            if found then break; end if;
+        end for;
+        error if not found, Sprintf("RationalSpecialPoints: N = %o, the rational CM point of disc %o (form %o) was not recognized as a rational point of the model",
+            N, d, form);
+        proved := ProveRationalCMPointWith(lev, lev`fs, lev`Cs, P, form);
+        if not proved then
+            if #fs_long eq 0 then
+                fs_long := LongForms(lev, SPECIAL_LONG_PREC);
+                Cs_long := DeligneConstants(fs_long, N);
+            end if;
+            proved := ProveRationalCMPointWith(lev, fs_long, Cs_long, P, form);
+            if proved then Append(~long, d); end if;
+        end if;
+        error if not proved, Sprintf("RationalSpecialPoints: N = %o, the rational CM point of disc %o (form %o) is not proved to be %o",
+            N, d, form, P);
+        error if exists{s : s in out | s[3] eq P},
+            Sprintf("RationalSpecialPoints: N = %o, the CM point of disc %o is the same point %o as another special point", N, d, P);
+        Append(~out, <d, form, P>);
+    end for;
+    note := #long eq 0 select "" else Sprintf("discs %o proved with %o-term forms built in memory", long, SPECIAL_LONG_PREC);
+    return out, note;
+end function;
+
+// Deg2FiberLevelData, with the rational special points found and proved and
+// the degree-2 CM discs listed, for the fibers below.
+function SpecialFiberLevelData(N, Elabel)
+    lev := Deg2FiberLevelData(N, Elabel);
+    lev`special, lev`special_note := RationalSpecialPoints(lev);
+    lev`deg2_discs := Degree2CMDiscs(N);
+    lev`deg2_enc := AssociativeArray();
+    lev`pullbacks := AssociativeArray();
+    return lev;
+end function;
+
+// Discs around the two complex points of a degree-2 place of X.  Its
+// coordinates lie in Q(r), r a root of the monic t^2 + a t + b, and the two
+// roots (-a +- sqrt(a^2 - 4b))/2 are enclosed exactly.
+function QuadraticPlaceDiscs(plc, p)
+    co := Eltseq(RepresentativePoint(plc));
+    K := Universe(co);
+    error if Type(K) in {FldRat, RngInt} or Degree(K) ne 2, "QuadraticPlaceDiscs: not a degree-2 place";
+    f := DefiningPolynomial(K);
+    f := f/LeadingCoefficient(f);
+    a := Rationals()!Coefficient(f, 1); b := Rationals()!Coefficient(f, 0);
+    dsc := a^2 - 4*b;
+    lo, up := SqrtBounds(Abs(dsc), p);
+    s := dsc gt 0 select <(lo + up)/4, 0/1, (up - lo)/4> else <0/1, (lo + up)/4, (up - lo)/4>;
+    out := [];
+    for sg in [1, -1] do
+        r := CBAdd(<-a/2, 0/1, 0/1>, CBScale(sg, s));
+        Append(~out, [CBAdd(<Eltseq(c)[1], 0/1, 0/1>, CBMul(<Eltseq(c)[2], 0/1, 0/1>, r, p)) : c in co]);
+    end for;
+    return out;
+end function;
+
+// Enclosures of the CM points of the degree-2 disc D at the given bits, one
+// per orbit, kept in lev`deg2_enc.  Returns lev and the enclosures, with
+// false in place of one whose series is too short.
+function Deg2CMEnclosures(lev, D, bits)
+    key := <D, bits>;
+    if not IsDefined(lev`deg2_enc, key) then
+        encs := [* *];
+        for form in CMOrbitForms(D, lev`N) do
+            ok, coords := CMPointEnclosure(lev, form, bits);
+            Append(~encs, ok select coords else false);
+        end for;
+        lev`deg2_enc[key] := encs;
+    end if;
+    return lev, lev`deg2_enc[key];
+end function;
+
+// Status of a degree-2 place of X: "CM pair disc D" when PlaceIsProvedCM
+// proves it, "not special" when both of its points are proved different from
+// every CM point of degree 2, and unproved otherwise.  A special point of
+// degree 2 is a CM point (the cusp is rational) of a disc in Degree2CMDiscs.
+// Returns the label, whether it is proved, and lev.
+function QuadraticPlaceLabel(lev, plc)
+    unsep := lev`deg2_discs;
+    for bits in [64, 160] do
+        p := bits + 64;
+        pts := QuadraticPlaceDiscs(plc, p);
+        left := [];
+        for D in unsep do
+            lev, encs := Deg2CMEnclosures(lev, D, bits);
+            if exists{c : c in encs | Type(c) eq BoolElt} or
+               exists{1 : u in pts, c in encs | not PointsProvedDistinct(lev, u, c, p)} then
+                Append(~left, D);
+            end if;
+        end for;
+        unsep := left;
+        if #unsep eq 0 then return "not special", true, lev; end if;
+    end for;
+    for D in unsep do
+        if PlaceIsProvedCM(plc, lev`X, lev`fs, lev`Cs, lev`N, D, lev`ell_pts) then
+            return Sprintf("CM pair disc %o", D), true, lev;
+        end if;
+    end for;
+    return Sprintf("unresolved (not separated from the CM points of discs %o)", unsep), false, lev;
+end function;
+
+// Status of a rational point z of a fiber.  When z is one of the proved
+// special points it has that label, exactly.  Otherwise
+// ClassifyRationalPointExactly must prove it exceptional; it is also run on
+// a special z, and a proved label that disagrees leaves z unproved.
+function RationalFiberPointLabel(lev, z)
+    lab, pf := ClassifyRationalPointExactly(lev, z);
+    zz := lev`X ! Eltseq(z);
+    exact := "";
+    for s in lev`special do
+        if zz eq s[3] then exact := s[1] eq 0 select "cusp" else Sprintf("CM disc %o", s[1]); break; end if;
+    end for;
+    if exact ne "" then
+        if pf and lab ne exact then
+            return Sprintf("%o by ClassifyRationalPointExactly, but %o exactly", lab, exact), false;
+        end if;
+        return exact, true;
+    end if;
+    if pf and lab ne "exceptional" then
+        return Sprintf("%o by ClassifyRationalPointExactly, but none of the special points", lab), false;
+    end if;
+    return lab, pf;
+end function;
+
+// pi(P) for the special point s = <d, form, P>: the value of a
+// representation that does not vanish at P; else O at the cusp, which the map
+// certificate proves; else the values at the place of P of the functions
+// x o pi and y o pi of the function field of X (exact; O when x o pi has a
+// pole there).  The caller also finds P in the exact fiber over Q.  Returns
+// ok, Q and a note.
+function ImageOfSpecialPoint(lev, s)
+    d := s[1]; P := s[3];
+    co := Eltseq(P);
+    for i in [1..#lev`reps] do
+        v := [Evaluate(F, co) : F in lev`reps[i]];
+        if exists{c : c in v | c ne 0} then return true, lev`E ! v, lev`rep_notes[i]; end if;
+    end for;
+    if d eq 0 then return true, lev`E ! 0, "pi(cusp) = O by the map certificate"; end if;
+    note := "image from the function field at a base point";
+    try
+        FF := FunctionField(lev`X);
+        F := lev`reps[1];
+        pl := Place(P);
+        vx := Evaluate(FF!(F[1]/F[3]), pl);
+        if Type(vx) eq Infty then return true, lev`E ! 0, note; end if;
+        return true, lev`E ! [vx, Evaluate(FF!(F[2]/F[3]), pl), 1], note;
+    catch err
+        return false, _, "no representation of pi is nonzero at the point, and its function field value failed";
+    end try;
+end function;
+
+SpecialFiberResult := recformat< N, Elabel, d, y, Q, how, mult, rest, proved, reason >;
+// rest: [* <degree, multiplicity, point, label, proved> *] for the places of
+// the fiber other than y; point is the representative point of the place.
+
+// The fiber of pi through the i-th special point y of lev`special: pi(y) = Q,
+// the exact fiber pi^*(Q), y found in it with its multiplicity, and every
+// other place classified (RationalFiberPointLabel, QuadraticPlaceLabel).
+// Returns the result and lev.
+function CertifyRationalSpecialFiber(lev, i)
+    d, form, P := Explode(lev`special[i]);
+    res := rec< SpecialFiberResult | N := lev`N, Elabel := lev`Elabel, d := d, y := P,
+        how := "", mult := 0, rest := [* *], proved := false, reason := "" >;
+    if not lev`map_ok then
+        res`reason := "the triple-cover map is not proved: " cat lev`map_reason;
+        return res, lev;
+    end if;
+    okq, Q, how := ImageOfSpecialPoint(lev, lev`special[i]);
+    if not okq then res`reason := how; return res, lev; end if;
+    res`Q := Q; res`how := how;
+    key := Sprint(Q);
+    if not IsDefined(lev`pullbacks, key) then
+        try
+            lev`pullbacks[key] := Pullback(lev`pi, Divisor(Q));
+        catch err
+            res`reason := Sprintf("pullback of %o failed", Q);
+            return res, lev;
+        end try;
+    end if;
+    plcs, mults := Support(lev`pullbacks[key]);
+    if &+[Degree(plcs[k])*mults[k] : k in [1..#plcs]] ne 3 then
+        res`reason := Sprintf("the fiber over %o does not have degree 3", Q);
+        return res, lev;
+    end if;
+    self := [k : k in [1..#plcs] | Degree(plcs[k]) eq 1 and lev`X ! Eltseq(RepresentativePoint(plcs[k])) eq P];
+    if #self ne 1 then
+        res`reason := Sprintf("the point is not in the fiber over %o", Q);
+        return res, lev;
+    end if;
+    res`mult := mults[self[1]];
+    for k in [1..#plcs] do
+        if k eq self[1] then continue; end if;
+        z := RepresentativePoint(plcs[k]);
+        if Degree(plcs[k]) eq 1 then
+            lab, pf := RationalFiberPointLabel(lev, z);
+        else
+            lab, pf, lev := QuadraticPlaceLabel(lev, plcs[k]);
+        end if;
+        Append(~res`rest, <Degree(plcs[k]), mults[k], z, lab, pf>);
+    end for;
+    res`proved := forall{t : t in res`rest | t[5]};
+    if not res`proved then res`reason := "a point of the fiber is not classified"; end if;
+    return res, lev;
+end function;
+
+// Every rational special point of X_0(N)* for the cover X_0(N)* -> Elabel.
+// Returns the results and the level data.
+function CertifyRationalSpecialFibers(N, Elabel : lev := false)
+    if Type(lev) eq BoolElt then lev := SpecialFiberLevelData(N, Elabel); end if;
+    out := [];
+    for i in [1..#lev`special] do
+        res, lev := CertifyRationalSpecialFiber(lev, i);
+        Append(~out, res);
+    end for;
+    return out, lev;
+end function;
+
+function SpecialPointName(d)
+    return d eq 0 select "cusp" else Sprintf("CM disc %o", d);
+end function;
+
+// "r^2 + a*r + b" for the monic f = t^2 + a t + b over Q.
+function MonicQuadraticString(f)
+    s := "r^2";
+    for k in [1, 0] do
+        c := Coefficient(f, k);
+        if c eq 0 then continue; end if;
+        mag := k eq 1 select (Abs(c) eq 1 select "r" else Sprintf("%o*r", Abs(c))) else Sprint(Abs(c));
+        s cat:= (c gt 0 select " + " else " - ") cat mag;
+    end for;
+    return s;
+end function;
+
+// The fiber of a result as a divisor, with y written as ysym and each other
+// place followed by its label.  A degree-2 place is printed as one of its
+// points, with coordinates in Q(r).
+function SpecialFiberDivisor(r, ysym)
+    parts := [r`mult eq 1 select ysym else Sprintf("%o %o", r`mult, ysym)];
+    for t in r`rest do
+        deg, m, z, lab, pf := Explode(t);
+        if deg eq 1 then
+            pt := Sprint(z);
+        else
+            K := Universe(Eltseq(z));
+            AssignNames(~K, ["r"]);
+            f := DefiningPolynomial(K);
+            pt := Sprintf("degree-2 place %o with %o = 0", z, MonicQuadraticString(f/LeadingCoefficient(f)));
+        end if;
+        Append(~parts, Sprintf("%o%o [%o%o]", m eq 1 select "" else Sprintf("%o ", m), pt, lab,
+            pf select "" else ", NOT PROVED"));
+    end for;
+    return Join(parts, " + ");
+end function;
+
+// One log line for a result.
+function SpecialFiberResultLine(r)
+    head := Sprintf("N = %-4o E = %-7o y = %-14o %-22o ", r`N, r`Elabel, SpecialPointName(r`d), Sprint(r`y));
+    if r`mult eq 0 then return head cat "NOT PROVED: " cat r`reason; end if;
+    how := r`how eq "" select "" else Sprintf("  [%o]", r`how);
+    return head cat Sprintf("%o: pi(y) = %o; fiber = %o%o",
+        r`proved select "proved" else "NOT PROVED", r`Q, SpecialFiberDivisor(r, "y"), how);
 end function;
