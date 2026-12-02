@@ -22,7 +22,10 @@
 // or inside a session:
 //     load "scripts/make_plane_multiplicity_table.m";
 //
-// Output: a progress line per level, then three LaTeX tables on stdout.
+// Output: a progress line per level, then three LaTeX tables on stdout.  A
+// problem found while building the tables (an unexpected divisor, a missing
+// published plane) is printed where it occurs, and the run ends with an
+// error once everything is printed.
 //
 // Runtime: a fresh build at eval_prec 7000 with confirm_deg2 for all 14
 // levels takes about 10 minutes (measured: 583 s wall, 371 MB peak).  Each
@@ -68,61 +71,82 @@ PUBLISHED[399] := {Integers()| -1995, -483, -147, -84};
 // The special points of a plane's divisor as LaTeX, cusp rendered as the word.
 // Sorted most negative first, cusp last, so the rows read like the paper's.
 // A point meeting the plane with multiplicity m > 1 gets a "(x m)" suffix.
-// The exceptional point is left out: the searches only keep planes meeting X
-// transversally there.
+// The plane's own exceptional point rats[exc_idx] is left out: ConfirmedPlanes
+// checks that it meets the plane once, transversally.  Another exceptional
+// point on the plane shows as "exc", an unlabelled point as "?".
 // ---------------------------------------------------------------------------
 function MultTeX(m)
     return m gt 1 select Sprintf(" ($\\times %o$)", m) else "";
 end function;
 
-function DivisorToTeX(divisor)
+function DivisorToTeX(divisor, exc_idx)
     cm   := Sort([e : e in divisor | e[1] eq "cm"], func<a, b | a[2] - b[2]>);
     cusp := [e : e in divisor | e[1] eq "cusp"];
+    exc  := [e : e in divisor | e[1] eq "exc" and e[2] ne exc_idx];
     unl  := [e : e in divisor | e[1] eq "unlabelled"];
     parts := [Sprintf("$%o$%o", e[2], MultTeX(e[4])) : e in cm]
          cat [Sprintf("cusp%o", MultTeX(e[4])) : e in cusp]
+         cat [Sprintf("exc%o", MultTeX(e[4])) : e in exc]
          cat [Sprintf("?%o", MultTeX(e[4])) : e in unl];
     return Join(parts, ", ");
 end function;
 
 // ---------------------------------------------------------------------------
 // All confirmed planes for one level.  Field 5 of a plane tuple is the
-// "matched" flag printed by LabelAndAnalyze; field 4 is the confirmed
-// discriminant set; field 3 the component degrees; field 14 the divisor.
+// "matched" flag printed by LabelAndAnalyze; field 1 is the exceptional
+// point's index; field 4 the confirmed discriminant set; field 3 the
+// component degrees; field 14 the divisor.  Problems come back as messages
+// rather than errors, so one bad level does not cost the tables.
 // ---------------------------------------------------------------------------
 function ConfirmedPlanes(N)
-    fresh := check_exceptional_example(N : eval_prec := EVAL_PREC, UseCache := false);
-    error if #fresh eq 0, Sprintf("N = %o: no exceptional point found", N);
-    res := analyze_exceptional(fresh : max_class_num := MAX_CLASS_NUM,
-                                       confirm_deg2 := true);
-    planes := res[1][3];
     out := [* *];
-    for p in planes do
+    problems := [];
+    fresh := check_exceptional_example(N : eval_prec := EVAL_PREC, UseCache := false);
+    if #fresh eq 0 then
+        return out, [Sprintf("N = %o: no exceptional point found", N)];
+    end if;
+    res := analyze_exceptional(fresh : max_class_num := MAX_CLASS_NUM,
+                                       confirm_deg2 := true, divisors := true);
+    if res[1][5] ne "" then
+        Append(~problems, Sprintf("N = %o: labelling failed: %o", N, res[1][5]));
+    end if;
+    for p in res[1][3] do
         if not p[5] then continue; end if;
         dv := p[14];
         labelled := {Integers()| e[2] : e in dv | e[1] in {"cm", "cusp"}};
-        error if labelled ne p[4],
-            Sprintf("N = %o: plane %o has confirmed discs %o but its divisor %o labels %o",
-                    N, p[2], p[4], dv, labelled);
-        error if exists{e : e in dv | e[1] eq "exc" and e[4] ne 1},
-            Sprintf("N = %o: plane %o is tangent at the exceptional point: %o", N, p[2], dv);
-        // discs, comp degrees, inconclusive, divisor
-        Append(~out, <p[4], p[3], p[6], dv>);
+        own := [e : e in dv | e[1] eq "exc" and e[2] eq p[1]];
+        if #dv eq 0 then
+            Append(~problems, Sprintf("N = %o: plane %o has no divisor (field 14 is empty unless analyze_exceptional is called with divisors := true)",
+                                      N, p[2]));
+        elif labelled ne p[4] then
+            Append(~problems, Sprintf("N = %o: plane %o has confirmed discs %o but its divisor %o labels %o; " cat
+                                      "any PlaneDivisor warning above gives the cause",
+                                      N, p[2], p[4], dv, labelled));
+        end if;
+        if #dv gt 0 and (#own ne 1 or own[1][4] ne 1) then
+            Append(~problems, Sprintf("N = %o: plane %o does not meet the exceptional point rats[%o] " cat
+                                      "exactly once with multiplicity 1: %o", N, p[2], p[1], dv));
+        end if;
+        // discs, comp degrees, inconclusive, divisor, exc_idx
+        Append(~out, <p[4], p[3], p[6], dv, p[1]>);
     end for;
-    return out;
+    return out, problems;
 end function;
 
 // ---------------------------------------------------------------------------
 rows := [* *];
+problems := [];
 for N in LEVELS do
     printf "=== N = %o (genus %o) ===\n", N, GENUS[N];
     t0 := Cputime();
-    cp := ConfirmedPlanes(N);
+    cp, level_problems := ConfirmedPlanes(N);
     printf "  %o confirmed plane(s)  (%o s)\n", #cp, Cputime(t0);
+    for msg in level_problems do printf "  PROBLEM: %o\n", msg; end for;
+    problems cat:= level_problems;
     for e in cp do
         tag := (e[1] eq PUBLISHED[N]) select "  <- published row" else "";
         printf "    %o   comps = %o%o\n", e[1], e[2], tag;
-        printf "      divisor <kind, disc, degree, multiplicity>: %o\n", e[4];
+        printf "      divisor <kind, label, degree, multiplicity>: %o\n", e[4];
         if exists{x : x in e[4] | x[1] eq "unlabelled"} then
             printf "      WARNING: unlabelled point(s) on this plane, shown as ? in the table\n";
         end if;
@@ -152,11 +176,19 @@ for g in [3, 4] do
         N, gN, cp := Explode(r);
         if gN ne g then continue; end if;
         pub := [e : e in cp | e[1] eq PUBLISHED[N]];
-        error if #pub ne 1,
-            Sprintf("N = %o: the published plane %o is not among the confirmed planes", N, PUBLISHED[N]);
-        if exists{x : x in pub[1][4] | x[4] gt 1} then all_transversal := false; end if;
+        if #pub eq 1 then
+            if exists{x : x in pub[1][4] | x[4] gt 1} then all_transversal := false; end if;
+            cell := DivisorToTeX(pub[1][4], pub[1][5]);
+        else
+            // A LaTeX comment, so the output stays pasteable.
+            msg := Sprintf("N = %o: the published plane %o occurs %o times among the confirmed planes; its cell is left empty",
+                           N, PUBLISHED[N], #pub);
+            printf "%%%% PROBLEM: %o\n", msg;
+            Append(~problems, msg);
+            cell := "";
+        end if;
         printf "$%o$ & $%o$ & %o & %o \\\\\n", N, FactorizationTeX(N),
-               DivisorToTeX(pub[1][4]), AUTOMORPHISM[N] select "yes" else "no";
+               cell, AUTOMORPHISM[N] select "yes" else "no";
     end for;
     printf "\\bottomrule\n\\end{tabular}\n";
     printf "\\caption{Exceptional points for genus $%o$.  The Collinearity column records the\n", g;
@@ -195,7 +227,7 @@ for r in rows do
     for i in [1..#cp] do
         e    := cp[i];
         star := (e[1] eq PUBLISHED[N]) select "$^{\\dagger}$" else "";
-        cell := Sprintf("%o%o", DivisorToTeX(e[4]), star);
+        cell := Sprintf("%o%o", DivisorToTeX(e[4], e[5]), star);
         if i eq 1 then
             Append(~lines, <Sprintf("$%o$", N), Sprintf("$%o$", g), cell>);
         else
@@ -240,3 +272,6 @@ printf "$m$, and every other point with multiplicity $1$.  A dagger marks the pl
 printf "Tables~\\ref{tab:exceptional_points_genus_3}\n";
 printf "and~\\ref{tab:exceptional_points_genus_4}.}\n";
 printf "\\label{tab:all_planes}\n\\end{table}\n";
+
+error if #problems gt 0,
+    Sprintf("%o problem(s) while building the tables: %o", #problems, problems);
