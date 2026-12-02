@@ -38,7 +38,7 @@
 // nonvanishing certificate.  Anything not settled either way is reported as
 // UNRESOLVED and the script exits with status 1.
 //
-// Reads the cache and never writes it.  Uses LONG_PREC-term forms, rebuilt in
+// Does not use the cache: the model and LONG_PREC-term forms are rebuilt in
 // memory, so that elliptic points of high order can be certified.
 
 load "src/AtkinLehner.m";
