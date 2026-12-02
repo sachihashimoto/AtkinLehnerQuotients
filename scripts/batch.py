@@ -1,3 +1,19 @@
+#!/usr/bin/env python3
+"""
+Runs the certified point search of scripts/run_search.py over every level of a
+committed models file (or a chosen list of levels), in a pool of NPROC processes.
+
+For each level it tries the primes 7, 11, 13, 5, 17, 19, 23 not dividing N in
+turn, moving on when the model is singular mod p, with n chosen so that p^n is
+close to N0.  Prints one JSON object per level to stdout, in order of
+completion: N, p, n, B, special (the committed special_points count), npts, pts,
+classes, tested, depth, secs; or N and error.
+
+Needs: cypari.
+Usage, from the repo root:
+    python3 scripts/batch.py MODELS_FILE B N0 NPROC [N1,N2,...]
+    python3 scripts/batch.py data/genus5_models.m 1000000 100000 8
+"""
 import sys, json, time
 from multiprocessing import Pool
 from run_search import load_models

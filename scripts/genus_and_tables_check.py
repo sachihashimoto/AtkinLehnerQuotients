@@ -9,7 +9,7 @@ Independent checks of the counting statements in the paper (no elliptic-curve da
  3. the CM points of Table [tab:exceptional_cm_fibers] have the degree the fibre type requires
  4. star curves of genus 2..16 with no rational CM point      (paper: N = 923, 1007)
 
-Needs: cypari (pip install cypari).     Usage: python3 genus_and_tables_check.py
+Needs: cypari.     Usage, from the repo root: python3 scripts/genus_and_tables_check.py
 """
 from math import isqrt
 from collections import Counter

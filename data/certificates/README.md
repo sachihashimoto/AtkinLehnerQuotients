@@ -15,10 +15,12 @@ with that constant, so they are regenerated once #30 is merged here.
 | File | Command | What it proves |
 | --- | --- | --- |
 | `special_points.log` | `magma -b scripts/certify_special_points.m` | At all 166 squarefree levels of genus 3 to 7, which points found by the height-10^6 search are special. Every found point is the cusp or a proved CM point, except one exceptional point at each of the 14 levels 178, 183, 246, 290, 310, 318, 329, 430, 455, 510 (genus 3) and 137, 311, 370, 399 (genus 4). With the completeness of the search: in genus 5 to 7 every rational point of height at most 10^6 is special, and in genus 3 and 4 these 14 are the only exceptional points of height at most 10^6. |
-| `pointsearch_g<g>_B1e6.jsonl` | `scripts/batch.py <models file> 1000000 <p^n target> <processes>`, for example `python3 batch.py ../data/genus5_models.m 1000000 100000 8` from `scripts/` | The input of the line above: for each level, every rational point of height at most 10^6 on the committed model (`scripts/run_search.py` and `scripts/lattice_search.gp`; the completeness argument is in the header of `lattice_search.gp` and in the paper's appendix). One JSON object per level; the PARI start-up line is part of the output. |
+| `pointsearch_g<g>_B1e6.jsonl` | `scripts/batch.py <models file> 1000000 <p^n target> <processes>`, for example `python3 scripts/batch.py data/genus5_models.m 1000000 100000 8` | The input of the line above: for each level, every rational point of height at most 10^6 on the committed model (`scripts/run_search.py` and `scripts/lattice_search.gp`; the completeness argument is in the header of `lattice_search.gp` and in the paper's appendix). One JSON object per level. The committed genus 3, 4, 6 and 7 files also hold PARI's stack-size lines, which `certify_special_points.m` skips; the search now silences them. |
 | `triple_cover_maps.log` | `magma -b scripts/certify_triple_cover_maps.m` | Every cached map `data/starmodels/map_<M>_<label>.m` (49 maps) lands on its curve, has degree 3, has pullback differential `c*h` through the Sturm bound, and sends the cusp to O. The pullback differential fixes a map up to a translation of E and the image of the cusp fixes the translation, so this fixes the fibers used in `exceptional_table.log`. Made before the script checked the image of the cusp; a rerun with that check prints the same lines apart from timings. |
 | `exceptional_table.log` | `magma -b scripts/make_exceptional_table.m` | For the 11 covers of the triple-cover fiber table: the CM labels on each top curve, and that the CM partners in each exceptional point's fiber are CM of the stated discriminants ("CM partners proved for discs ... of ..."). |
 | `plane_table.log` | `magma -b scripts/make_plane_multiplicity_table.m` | At the 14 levels with an exceptional point: every CM label and the cusp label, that the exceptional point is neither cusp nor CM, and that it lies on a plane through a proved CM pair. Made with the script before #35, so it does not yet list the two planes at N = 246 and 318 whose sections are all rational. |
+| `fibers_555.log` | `magma -b scripts/fibers_555.m` (about 16 min) | The fibres of the triple cover pi_f' : X_0(555)\* -> 185c1 = E_f (d = 185, \|C\| = 2). The point search (height up to 10^5) finds 7 rational points on X_0(555)\*: the cusp and CM points of discriminants -11, -75, -120, -195, -435, -555, all proved ("Proved:" line). No exceptional point; the cusp fibre, the rational-point fibres, the degree-2 CM discriminants and the ramified fibres give only cusp and CM partners. |
+| `period_certificates.csv`, `period_certificates.log` | `python3 scripts/star_period_certificates.py ECDATA_DIR > period_certificates.csv 2> period_certificates.log`, the last step of `sh scripts/run_all.sh` | The period-map certificates of `star_period_certificates.py` (its header gives the argument): one row per triple (N, d, f) with d != N and 3 \| deg(pi_f'). 216 rows are `SURJECTIVE`, with the two cusps r1, r2 whose period vectors have determinant +-1; the other 31 have deg(pi_f') = 3 (`DEGREE3`, no certificate needed); none is `INDEX`. The log holds the counts. |
 
 Notes.
 
@@ -42,3 +44,16 @@ Notes.
 - Not covered here: that the list of special planes in `plane_table.log` is
   complete (no other plane through the exceptional point cuts out only special
   points).
+- `fibers_555.log` and the period certificates are not covered by the
+  paragraph at the top: `fibers_555.log` comes from commit 3040fdc, run on
+  2026-12-01; the script differs from that commit only in comments, so it
+  prints the same output. Its line "M = 555, d = 185: E^C_f = 185c1 ...
+  expected degree 6" is printed by `BuildTripleCover` before it divides by
+  |C|: 6 is deg(pi_f) = delta_f F, and the cover checked is pi_f' onto
+  E_f = 185c1, of degree 6 / |C| = 3, as the cusp fibre of degrees [1, 1, 1]
+  shows.
+- `period_certificates.csv` is the run's stdout with PARI's stack-size message
+  removed from the top; the script silences that message, so a rerun prints
+  the same format. `run_all.sh` fetches commit `6fedd3a` of
+  JohnCremona/ecdata, and a rerun with it reproduces the committed csv byte
+  for byte. Rerunning needs python3 with cypari and network access.

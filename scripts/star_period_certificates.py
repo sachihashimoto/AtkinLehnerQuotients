@@ -15,9 +15,12 @@ Output (CSV on stdout): N, d, Cremona class, deg(pi_f'), status, r1, r2
   status = INDEX>=k   : no certificate found; sampled lattice has index k (needs a closer look).
 A cusp a/c' lies in (w_n Gamma_0(N))(oo) iff c' = (N/n)*c with gcd(a,c') = gcd(c,n) = 1.
 
-Needs: cypari (pip install cypari) and three files from https://github.com/JohnCremona/ecdata
-       (aplist/aplist.00000-09999, degphi/degphi.00000-09999, allcurves/allcurves.00000-09999)
-Usage: python3 star_period_certificates.py ECDATA_DIR [--all]     (--all: do not require 3 | degree)
+Needs: cypari and three files from https://github.com/JohnCremona/ecdata
+       (aplist/aplist.00000-09999, degphi/degphi.00000-09999, allcurves/allcurves.00000-09999);
+       scripts/run_all.sh fetches them from a fixed commit into outputs/revision/ecdata.
+Usage, from the repo root:
+       python3 scripts/star_period_certificates.py ECDATA_DIR [--all]     (--all: do not require 3 | degree)
+A saved run is data/certificates/period_certificates.csv (stderr: period_certificates.log).
 Coordinates on H_1(E_f,Z) are those of PARI's msfromell (third component); cross-check in Magma.
 """
 import sys, random
@@ -25,7 +28,7 @@ from fractions import Fraction as Fr
 from math import gcd, isqrt
 from itertools import combinations
 from cypari import pari
-pari.allocatemem(2 * 10**9)
+pari.allocatemem(2 * 10**9, silent=True)     # silent: the size message would go to stdout
 pari("ev(r)= [mseval(M,LE[,1],[oo,r]), mseval(M,LE[,2],[oo,r])]~;")
 pari("PP(r,ms)= my(s=[0,0]~); for(i=1,#ms, s+=ev(ms[i]*r)); s;")
 

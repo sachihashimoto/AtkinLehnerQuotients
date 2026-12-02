@@ -32,9 +32,10 @@ SetSeed(1);
 results := NewResults();
 
 // ---------------------------------------------------------------------------
-// Table "triple covers": (N, d, E) with d the level of the associated newform
-// and E = E^C_f the curve carrying the cover.  E differs from E_f exactly when
-// c != 0, which happens only at N = d = 185, where E_f = 185c1.
+// Table "triple covers": (N, d, T) with d the level of the associated newform
+// and T the curve carrying the cover: E^C_f = E_f/C when d = N, and E_f when
+// d != N.  T differs from E_f only at N = d = 185 (T = 185c2, E_f = 185c1);
+// the row (555, 185) has c != 0 but d != N, so its target is E_f = 185c1.
 // ---------------------------------------------------------------------------
 expected := [
     <154, 77,  "77a1">,   <274, 274, "274c1">, <429, 143, "143a1">,
@@ -89,12 +90,12 @@ AssertEqual(~results, computed, wanted,
 // ---------------------------------------------------------------------------
 printf "\n=== 2. each row satisfies the degree formula ===\n";
 // ---------------------------------------------------------------------------
-// deg = delta_f * prod (l + 1 + a_l) = 3, checked row by row rather than taken
-// on faith from the sweep that produced the rows.
+// d = N: deg pi_f = delta_f = 3.  d != N: deg pi_f' = delta_f * F / |C| = 3,
+// with F = prod (l + 1 + a_l).  Checked row by row rather than taken on faith
+// from the sweep that produced the rows.
 allthree := true;
 for r in rows do
     F := &*[Integers() | t[2] : t in r[8]];
-    // d = N or |C| = 1: delta_f * F = 3.  d != N with |C| > 1: delta_f * F = 3|C|.
     want := (r[2] eq r[3]) select 3 else 3 * r[6];
     if r[7] * F ne want then
         allthree := false;
@@ -102,7 +103,7 @@ for r in rows do
     end if;
 end for;
 AssertEqual(~results, allthree, true,
-    "every row satisfies 3 = delta_f * prod_{l | N/d} (l + 1 + a_l)");
+    "every row has degree 3: delta_f = 3 if d = N, delta_f * prod_{l | N/d} (l + 1 + a_l) = 3|C| if d != N");
 
 // Every cover is of a curve of genus >= 2 star quotient (the theorem's
 // hypothesis), a genus-1 X_0(N)* would make the map an isogeny, not a cover.
@@ -110,14 +111,14 @@ AssertEqual(~results, &and[r[1] ge 2 : r in rows], true,
     "every N has g(X_0(N)*) >= 2");
 
 // ---------------------------------------------------------------------------
-printf "\n=== 3. E^C_f differs from E_f only at 185 ===\n";
+printf "\n=== 3. the target differs from E_f only at 185 ===\n";
 // ---------------------------------------------------------------------------
-// The caption's claim: the label is that of E = E^C_f, which differs from E_f
-// exactly when c != 0, and that happens only at N = d = 185.
+// The caption's claim: the label is that of the target, which differs from E_f
+// exactly when d = N and c != 0, and that happens only at N = d = 185.
 twisted := {<r[2], r[3], r[4], r[5]> : r in rows | r[4] ne r[5]};
 AssertEqual(~results,
     twisted, {<185, 185, "185c2", "185c1">},
-    "E^C_f != E_f exactly at N = d = 185 (185c2 vs 185c1)");
+    "target != E_f exactly at N = d = 185 (185c2 vs 185c1)");
 
 // The target differs from E_f only when d = N and |C| > 1; for d != N the
 // target is E_f even when |C| > 1 (the row N = 555, d = 185).

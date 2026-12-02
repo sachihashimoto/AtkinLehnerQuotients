@@ -1,6 +1,6 @@
 // scripts/verify_classification.m
 //
-// Magma cross-check of the two finite facts used in the corrected proof of the
+// Magma cross-check of the two finite facts used in the proof of the
 // triple-cover classification (paper, Proposition "triple cover classification"):
 //
 //  (1) the obstruction c is nonzero only for 65a1, 185c1, 265a1, 481a1;
@@ -14,12 +14,16 @@
 //        T = E^C_f : only  area(E') / area(T)  in  { m / u^2 : u | m }  is known.
 //      The script reports every triple for which such an area ratio occurs.
 //
-// Expected: 668 triples, 325 with 3 | D and D > 3, NONE flagged.
-// (Counts as found with PARI on Cremona's tables; a different count of triples
-//  means the candidate lists differ and is worth a look in itself.)
+// Expected output: 677 triples, 327 with 3 | D and D > 3, 0 flagged, and c != 0
+// at 65a1, 185c1, 265a1, 481a1, each with |C| = 2.  The levels are those of
+// TripleCoverCandidateLevels, which applies the branch bound at the smallest
+// prime not dividing N only; scripts/isogeny_height_check.py applies it at every
+// such prime and so checks fewer triples.
 //
+// Entry point: the script itself.  Depends on src/triple_covers.m (which loads
+// src/AtkinLehner.m, hence classify_covers.m and star_degree.m).
 // Run from the repo root:   magma -b scripts/verify_classification.m
-// Untested: written without access to Magma.
+// Runtime: about 8 minutes.
 
 load "src/triple_covers.m";      // loads src/AtkinLehner.m (classify_covers.m, star_degree.m)
 
@@ -65,8 +69,14 @@ for N in levels do
                 T := E;
                 bad := [m];
             end if;
+            // T itself is left out: its only degree-m self-isogeny is [k] with
+            // k^2 = m, and pi_f cannot factor through [k] while |C| < m, the
+            // condition checked here.
+            error if d eq N and IsSquare(m) and nC ge m,
+                Sprintf("N = %o, %o: |C| = %o >= m = %o, so T cannot be left out of the area check",
+                    N, lab, nC, m);
             a0 := NeronArea(T);
-            ratios := [NeronArea(Fc) / a0 : Fc in IsogenousCurves(E)];
+            ratios := [NeronArea(Fc) / a0 : Fc in IsogenousCurves(E) | not IsIsomorphic(Fc, T)];
             if exists{<r, b> : r in ratios, b in bad | Abs(r - b) lt 10^-10} then
                 Append(~flagged, <N, d, lab, D, ratios>);
                 printf "FLAGGED: N = %o, %o, D = %o, area ratios %o\n", N, lab, D, ratios;
