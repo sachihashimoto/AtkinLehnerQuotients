@@ -15,14 +15,14 @@ paper's appendix. The first four ran on commit c573c4d and the last on
 a929d76, which differs from c573c4d only in
 `scripts/count_elliptic_cover_explanations.m`.
 
-`deg2_cm_fibers.log` was made later, with Magma V2.29-4 on 2026-12-01, from the
-repository root, on a7fa7e5 with `src/cm_fiber_certify.m` and
-`scripts/certify_deg2_cm_fibers.m` added. It took 971 s. A rerun on 3907d42, where the map check also proves that the cusp maps to O, wrote the same file (982 s).
-
-`rational_special_fibers.log` was made with Magma V2.29-4 on 2026-12-01, from
-the repository root, on 2a2c26f with `scripts/certify_rational_special_fibers.m`
-and the functions for the fibers over the rational special points added to
-`src/cm_fiber_certify.m`. It took 1414 s.
+`deg2_cm_fibers.log` and `rational_special_fibers.log` were made with Magma
+V2.30-1 on 2026-12-03, from the repository root, on a58a0a3 (this branch merged
+with main). The two ran in parallel and took 726 s and 828 s. They give the
+same results as the earlier runs with Magma V2.29-4 on this branch before the
+merge. A degree-2 place in
+`rational_special_fibers.log` is printed as one of its points, with
+coordinates in Q(r) for a generator r that Magma chooses afresh on each run,
+so 11 of its lines print differently from run to run; the place is the same.
 
 | File | Command | What it proves |
 | --- | --- | --- |
