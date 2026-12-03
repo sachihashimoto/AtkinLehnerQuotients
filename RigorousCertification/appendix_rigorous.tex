@@ -1,0 +1,861 @@
+\documentclass[12pt]{amsart}
+
+\usepackage{amsmath,amsfonts,amssymb,amsthm,mathtools,tikz-cd,tikz,xspace}
+\usepackage{colonequals} % := alignment is off
+\usepackage{graphicx}
+\usepackage[ruled,vlined,linesnumbered]{algorithm2e}
+
+\usepackage[dvipsnames]{xcolor}
+\definecolor{amethyst}{rgb}{0.6, 0.4, 0.8}
+
+\usepackage[pagebackref=true, colorlinks, allcolors=amethyst]{hyperref}
+\renewcommand*{\backreflastsep}{, }
+\renewcommand*{\backreftwosep}{, }
+\renewcommand*{\backref}[1]{}
+\renewcommand*{\backrefalt}[4]{%
+  \ifcase #1 %
+    \relax
+  \or
+    $\uparrow$#2.%
+  \else
+    $\uparrow$#2.%
+  \fi%
+}
+
+\usepackage{fullpage,url,amssymb,colonequals,algorithm2e}
+\usepackage[shortlabels]{enumitem}
+% \usepackage{breakurl}
+\usepackage{mathrsfs} % for \mathscr (script letters)
+\usepackage{tabularx} %for x column type
+\usepackage{booktabs} % for tables
+% Graphs
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.13}
+\usetikzlibrary{arrows.meta,shapes.geometric, patterns}
+
+% Figures
+\usepackage{subcaption}
+\renewcommand{\thesubfigure}{\Alph{subfigure}}
+
+%if using CFSG :)
+%\newcommand*{\TakeFourierOrnament}[1]{{%
+%   \fontencoding{U}\fontfamily{futs}\selectfont\char#1}}
+%\newcommand*{\danger}{\TakeFourierOrnament{66}} %danger sign
+
+\usepackage[T1]{fontenc}
+
+\usepackage{cleveref}
+
+% Emphasis
+
+\newcommand{\slantsf}[1]{\textsl{\textsf{#1}}}
+
+
+% Characters
+\newcommand{\A}{\mathbb{A}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\G}{\mathbb{G}}
+\newcommand{\bbH}{\mathbb{H}}
+\newcommand{\N}{\mathbb{N}}
+\renewcommand{\P}{\mathbb{P}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+
+\newcommand{\bA}{\mathbb{A}}
+\newcommand{\bC}{\mathbb{C}}
+\newcommand{\bF}{\mathbb{F}}
+\newcommand{\bG}{\mathbb{G}}
+\newcommand{\bH}{\mathbb{H}}
+\newcommand{\bN}{\mathbb{N}}
+\newcommand{\bP}{\mathbb{P}}
+\newcommand{\bQ}{\mathbb{Q}}
+\newcommand{\bR}{\mathbb{R}}
+\newcommand{\bZ}{\mathbb{Z}}
+
+%bf chars
+
+\newcommand{\Adeles}{\mathbf{A}}
+\newcommand{\kk}{\mathbf{k}}
+
+
+% mathcal characters
+\newcommand{\calA}{\mathcal{A}}
+\newcommand{\calB}{\mathcal{B}}
+\newcommand{\calC}{\mathcal{C}}
+\newcommand{\calD}{\mathcal{D}}
+\newcommand{\calE}{\mathcal{E}}
+\newcommand{\calF}{\mathcal{F}}
+\newcommand{\calG}{\mathcal{G}}
+\newcommand{\calH}{\mathcal{H}}
+\newcommand{\calI}{\mathcal{I}}
+\newcommand{\calJ}{\mathcal{J}}
+\newcommand{\calK}{\mathcal{K}}
+\newcommand{\calL}{\mathcal{L}}
+\newcommand{\calM}{\mathcal{M}}
+\newcommand{\calN}{\mathcal{N}}
+\newcommand{\calO}{\mathcal{O}}
+\newcommand{\calP}{\mathcal{P}}
+\newcommand{\calQ}{\mathcal{Q}}
+\newcommand{\calR}{\mathcal{R}}
+\newcommand{\calS}{\mathcal{S}}
+\newcommand{\calT}{\mathcal{T}}
+\newcommand{\calU}{\mathcal{U}}
+\newcommand{\calV}{\mathcal{V}}
+\newcommand{\calW}{\mathcal{W}}
+\newcommand{\calX}{\mathcal{X}}
+\newcommand{\calY}{\mathcal{Y}}
+\newcommand{\calZ}{\mathcal{Z}}
+
+\newcommand{\dC}{\mathcal{C}}
+\newcommand{\dD}{\mathcal{D}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\dH}{\mathcal{H}}
+\newcommand{\dM}{\mathcal{M}}
+\newcommand{\dP}{\mathcal{P}}
+\newcommand{\dX}{\mathcal{X}}
+\newcommand{\dY}{\mathcal{Y}}
+\newcommand{\dU}{\mathcal{U}}
+\newcommand{\dZ}{\mathcal{Z}}
+
+%mathrm
+
+\newcommand{\rB}{\mathrm{B}}
+\newcommand{\rC}{\mathrm{C}}
+\newcommand{\rd}{\mathrm{d}}
+\newcommand{\rH}{\mathrm{H}}
+\newcommand{\rM}{\mathrm{M}}
+\newcommand{\rZ}{\mathrm{Z}}
+
+%math frak
+
+\newcommand{\pp}{\mathfrak{p}}
+\newcommand{\mm}{\mathfrak{m}}
+\renewcommand{\tt}{\mathfrak{t}}
+
+\renewcommand{\ss}{\mathfrak{s}}
+
+\newcommand{\fm}{\mathfrak{m}}
+\newcommand{\fs}{\mathfrak{s}}
+\newcommand{\fS}{\mathfrak{S}}
+\newcommand{\fU}{\mathfrak{U}}
+
+%math scr
+
+\newcommand{\FF}{\mathscr{F}}
+\newcommand{\GG}{\mathscr{G}}
+\newcommand{\JJ}{\mathscr{J}}
+\newcommand{\LL}{\mathscr{L}}
+\newcommand{\OO}{\mathscr{O}}
+\newcommand{\XX}{\mathscr{X}}
+\newcommand{\ZZ}{\mathscr{Z}}
+
+
+%bar, sep, etc.
+
+\newcommand{\Qbar}{{\overline{\Q}}}
+\newcommand{\Zhat}{{\hat{\Z}}}
+\newcommand{\Zbar}{{\overline{\Z}}}
+\newcommand{\kbar}{{\overline{k}}}
+\newcommand{\Kbar}{{\overline{K}}}
+\newcommand{\ksep}{{k^{\operatorname{sep}}}}
+\newcommand{\Fbar}{{\overline{\F}}}
+\newcommand{\fbar}{{\bar{f}}}
+
+% Math operators
+\DeclareMathOperator{\Ann}{Ann}
+\DeclareMathOperator{\argmin}{argmin}
+\DeclareMathOperator{\Aut}{Aut}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\Br}{Br}
+\DeclareMathOperator{\cd}{cd}
+\DeclareMathOperator{\Char}{char}
+\DeclareMathOperator{\Cl}{Cl}
+\DeclareMathOperator{\codim}{codim}
+\DeclareMathOperator{\coker}{coker}
+\DeclareMathOperator{\Cor}{Cor}
+\DeclareMathOperator{\divv}{div}
+\renewcommand{\div}{\operatorname{Div}}
+\DeclareMathOperator{\Div}{Div}
+\DeclareMathOperator{\End}{End}
+\newcommand{\END}{{\EE}\!nd}
+\DeclareMathOperator{\Ext}{Ext}
+\newcommand{\EXT}{{\E}\!xt}
+\DeclareMathOperator{\Frac}{Frac}
+\DeclareMathOperator{\Frob}{Frob}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Gr}{Gr}
+\DeclareMathOperator{\Hom}{Hom}
+\newcommand{\HOM}{{\HH}\!om}
+\DeclareMathOperator{\id}{id}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\Ind}{Ind}
+\DeclareMathOperator{\inv}{inv}
+\DeclareMathOperator{\Jac}{Jac}
+\DeclareMathOperator{\lcm}{lcm}
+\DeclareMathOperator{\Lie}{Lie}
+\DeclareMathOperator{\nil}{nil}
+\DeclareMathOperator{\Norm}{Norm}
+\DeclareMathOperator{\Num}{Num}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\Pic}{Pic}
+\DeclareMathOperator{\PIC}{\textbf{Pic}}
+\DeclareMathOperator{\PSL}{PSL}
+\DeclareMathOperator{\SL}{SL}
+\renewcommand{\Im}{\operatorname{Im}}
+\renewcommand{\Re}{\operatorname{Re}}
+
+\renewcommand{\Pr}{\operatorname{Pr}}
+\DeclareMathOperator{\pr}{pr}
+\DeclareMathOperator{\PGL}{PGL}
+
+\DeclareMathOperator{\Prob}{Prob}
+\DeclareMathOperator{\Proj}{Proj}
+\DeclareMathOperator{\PROJ}{\textbf{Proj}}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\red}{red}
+\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\rk}{rk}
+\DeclareMathOperator{\scd}{scd}
+\DeclareMathOperator{\Sel}{Sel}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\Sp}{Sp}
+\DeclareMathOperator{\Spf}{Spf}
+\DeclareMathOperator{\Span}{Span}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\CM}{CM}
+
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\trdeg}{tr deg}
+\renewcommand{\div}{\operatorname{\mathrm{div}}}
+
+% Categories
+%\newcommand{\Ab}{\operatorname{\mathbf{Ab}}}
+\newcommand{\Cov}{\operatorname{\mathbf{Cov}}}
+%\newcommand{\Groups}{\operatorname{\mathbf{Groups}}}
+%\newcommand{\Schemes}{\operatorname{\mathbf{Schemes}}}
+%\newcommand{\Sets}{\operatorname{\mathbf{Sets}}}
+\newcommand{\fSets}{\operatorname{\mathbf{fSets}}}
+
+
+%various shorter names for operators
+\newcommand{\del}{\partial}
+\newcommand{\directsum}{\oplus} % binary direct sum
+\newcommand{\Directsum}{\bigoplus} % direct sum of a collection
+\newcommand{\injects}{\hookrightarrow}
+\newcommand{\intersect}{\cap} % binary intersection
+\newcommand{\Intersection}{\bigcap} % intersection of a collection
+\newcommand{\isom}{\simeq}
+\newcommand{\notdiv}{\nmid}
+\newcommand{\surjects}{\twoheadrightarrow}
+\newcommand{\tensor}{\otimes} % binary tensor product
+\newcommand{\Tensor}{\bigotimes} % tensor product of a collection
+\newcommand{\union}{\cup} % binary union
+\newcommand{\Union}{\bigcup} % union of a collection
+
+\newcommand{\isomto}{\overset{\sim}{\rightarrow}}
+\newcommand{\isomfrom}{\overset{\sim}{\leftarrow}}
+\newcommand{\leftexp}[2]{{\vphantom{#2}}^{#1}{#2}}
+
+%brackets
+
+\newcommand{\llbrack}{[\![}
+\newcommand{\rrbrack}{]\!]}
+
+%superscripts, subscripts
+
+
+\newcommand{\ari}[1]{{\color{blue} \sf $\clubsuit\clubsuit\clubsuit$ Ari: [#1]}}
+\newcommand{\eran}[1]{{\color{magenta} \sf $\clubsuit\clubsuit\clubsuit$ Eran: [#1]}}
+\newcommand{\sachi}[1]{{\color{red} \sf $\clubsuit\clubsuit\clubsuit$ Sachi: [#1]}}
+
+\newcommand{\an}{\mathrm{an}}
+\newcommand{\rg}{\mathrm{rg}}
+\newcommand{\cl}{\mathrm{cl}}
+\newcommand{\deR}{\mathrm{dR}}
+\newcommand{\dR}{\mathrm{dR}}
+\newcommand{\et}{\mathrm{\acute{e}t}}
+\newcommand{\gr}{\mathrm{gr}}
+\newcommand{\I}{\ensuremath{\mathrm{I}}\xspace}
+\newcommand{\II}{\ensuremath{\mathrm{II}}\xspace}
+\newcommand{\III}{\ensuremath{\mathrm{III}}\xspace}
+\newcommand{\IV}{\ensuremath{\mathrm{IV}}\xspace}
+\newcommand{\rig}{\mathrm{rig}}
+\newcommand{\sep}{\mathrm{sep}}
+\newcommand{\sm}{\mathrm{sm}}
+\newcommand{\secondkind}{\mathrm{2nd}}
+\newcommand{\tame}{\mathrm{tame}}
+\newcommand{\Roverp}{ \left( \frac{R}{p} \right)}
+
+%miscellany for this paper
+\newcommand{\ear}{\!\vec{\,e}}
+%\newcommand{\earp}{\!\vec{\,e}'}
+\newcommand{\Ear}{\!{\vec{\,E}}}
+\newcommand{\sk}{\mathrm{sk}}
+
+
+%for definitions
+
+\newcommand{\defi}[1]{\textsf{#1}} % for defined terms
+
+\theoremstyle{plain}\newtheorem{ithm}{Theorem}
+\theoremstyle{plain}\newtheorem{iprop}[ithm]{Proposition}
+\theoremstyle{plain}\newtheorem{icor}[ithm]{Corollary}
+
+
+
+\counterwithin{equation}{section}
+
+%\newcounter{theorem}[Section]
+\newtheorem{theorem}[equation]{Theorem}
+\newtheorem{lemma}[equation]{Lemma}
+\newtheorem{proposition}[equation]{Proposition}
+\newtheorem{corollary}[equation]{Corollary}
+\newtheorem{conjecture}[equation]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[equation]{Definition}
+\newtheorem{example}[equation]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[equation]{Remark}
+
+\theoremstyle{remark}\newtheorem{irem}[ithm]{Remark}
+
+\newcommand{\LMFDBbase}{https://www.lmfdb.org}
+\DeclareRobustCommand{\ecc}[1]{%
+  \href{\LMFDBbase/EllipticCurve/Q/#1}{\texttt{#1}}}
+ 
+%% Isogeny class, by Cremona label:  \ecclass{65a} -> 65a
+\DeclareRobustCommand{\ecclass}[1]{%
+  \href{\LMFDBbase/EllipticCurve/Q/#1/}{\texttt{#1}}}
+
+\makeatletter
+\DeclareRobustCommand{\ecl}[1]{\lmfdb@ecl#1\@nil}
+\def\lmfdb@ecl#1.#2.#3\@nil{%
+  \href{\LMFDBbase/EllipticCurve/Q/#1/#2/#3}{\texttt{#1.#2#3}}}
+\makeatother
+
+\makeatletter
+\DeclareRobustCommand{\mf}[1]{\lmfdb@mf#1\@nil}
+\def\lmfdb@mf#1.#2.#3.#4\@nil{%
+  \href{\LMFDBbase/ModularForm/GL2/Q/holomorphic/#1/#2/#3/#4/}{\texttt{#1.#2.#3.#4}}}
+\makeatother
+
+%% --- Optional: suppress the links for a print/preprint build ----------------
+%% Uncomment to typeset the labels without hyperlinks (e.g. if a journal's
+%% production system chokes on hyperref, or for a black-and-white proof).
+%
+% \renewcommand{\ecc}[1]{\texttt{#1}}
+% \renewcommand{\ecclass}[1]{\texttt{#1}}
+% \makeatletter
+% \renewcommand{\ecl}[1]{\lmfdb@ecltext#1\@nil}
+% \def\lmfdb@ecltext#1.#2.#3\@nil{\texttt{#1.#2#3}}
+% \renewcommand{\mf}[1]{\texttt{#1}}
+% \makeatother
+ 
+%% --- Link appearance --------------------------------------------------------
+%% Coloured links read badly in print.  A common compromise for a journal
+%% submission is to leave them black but keep them clickable:
+%
+% \hypersetup{colorlinks=true, allcolors=black}
+%
+%% or, for the arXiv version,
+%
+\hypersetup{colorlinks=true, urlcolor=blue, citecolor=blue, linkcolor=blue}
+
+
+
+\begin{document}
+
+
+\section{Rigorous evaluation of the canonical embedding at CM points}
+
+In this section we discuss how to give rigorous results for evaluating modular forms at CM points, and matching the values with points on $X_0^*(N)$.
+
+Throughout, let $N$ be a squarefree integer and $s=\sigma_0(N)$ the number of divisors of $N$.
+Assume the genus $g$ of $X_0^*(N)$ is at least $2$, and write $f=(f_1,\dots, f_g)$ for a basis of $S_2(\Gamma_0^*(N))$ with $f_i \in \Z[[q]]$.
+Then $f$ defines a canonical map
+\[ \phi: X_0^*(N) \to \P^{g-1}.\] % as in Section \ref{subsec:ellipticpts}.
+If $g \geq 3$ then $X_0^*(N)$ is not hyperelliptic \cite{HasegawaHyperelliptic}  and $\phi$ is an embedding. If $g=2$ then $\phi$ is the hyperelliptic double cover $X_0^*(N)\to\P^1$, and Section~\ref{subsec:genus2} explains how to recover the points of a plane model.
+Theorem~\ref{thm:cmpoints} and Corollary~\ref{cor:cmeval} below hold for every $g\geq2$: their proofs only evaluate polynomials in $f_1,\dots,f_g$, and do not use that $\phi$ is an embedding.
+
+We denote by $x$ a CM point of $X_0^*(N)$ and $\tau$ a value in the complex upper half plane above $x$.
+Let $e$ be the order of the stabilizer of $\tau$ in $\Gamma_0^*(N)/ \{ \pm 1\}$, which is $1$ if $x$ is not an elliptic point.
+For $h \in M_k(\Gamma_0(N))$, and $\gamma = \begin{bmatrix}  a & b \\ c & d\end{bmatrix}$, we write \[ h|_k \gamma (\tau) \colonequals \det(\gamma)^{k/2} j(\gamma, \tau)^{-k} h(\gamma \tau), \]
+for the weight-$k$ slash operator, where $j(\gamma, \tau) \colonequals c\tau+d$.
+
+
+We first recall an integrality property of modular forms at CM points.
+% \begin{proposition}\label{prop:algebraic}
+% Define  $c_{N,k} \colonequals \prod_{p \mid N } p ^{\lceil k p / (p-1) \rceil}$.
+% Let $h \in M_k(\Gamma_0(N))$ with   $q$-expansion at $\infty$ in $\Z[[q]]$. For every CM point $\tau$ in the upper half plane, the value
+% $ \frac{(c_{N,k}  h(\tau))^{12}}{\Delta(\tau)^k}$ is an algebraic integer.
+% \end{proposition}
+
+% \begin{proof}
+% Let $\omega$ be the Hodge bundle on  the moduli  stack $\calX_0(N)$ over $\Z$, whose fiber at a point
+% $(E,C_N)$ is the one-dimensional space of invariant differentials on $E$.
+% Write $\tilde{h} = c_{N,k} h$.
+% By \cite[Thm.~B.3.2.1, (B.1.2.2)]{BDP},  the form $\tilde{h}$ is a section of
+% $\omega^{\otimes k}$ over $\Z$.
+% Let $(E,C_N)$ be a CM point on $X_0(N)$ corresponding to $\tau$. 
+% After a finite extension $K$ of a field of definition of $(E, C_N)$ and its endomorphisms, $E$ has everywhere good reduction \cite{SerreTate}.
+% Let $\pp$ be a prime of $K$.
+% Write $\tilde{E}$ for the model of $E$ over $\calO_{K,\pp}$. Then $C_N$ extends uniquely to a $\Gamma_0(N)$-structure $\tilde{C}$ on $\tilde{E}$  \cite[Theorem 6.6.1]{KatzMazur}.
+% The form $\tilde{h}$ pulls back to a section of
+% $\omega_{\tilde{E}/\calO_{K,\pp}}^{\otimes k}$, which is generated by
+% $\omega_\pp^{\otimes k}$ for a local N\'eron differential $\omega_\pp$ of
+% $\tilde{E}$, so
+% $\tilde{h}(\tilde{E}, \tilde{C}) = \tilde{h}(E,C_N,\omega_\pp)\,\omega_\pp^{\otimes k}$.
+% By good reduction, the minimal discriminant
+% $\Delta(E,\omega_\pp)$ is a unit in $\calO_{K,\pp}$.
+% Thus $\tilde{h}(E,C_N,\omega_\pp)^{12}/\Delta(E,\omega_\pp)^{k} \in \calO_{K,\pp}$.
+% Since the numerator and denominator have weight $12k$, the quotient does not depend on the differential.
+% This holds for every finite prime $\pp$, so it belongs to $\calO_K$. Evaluating on $(\C/(\Z+\Z\tau), \langle 1/N\rangle)$ with $2\pi i \, dz$ gives
+% $(c_{N,k}h(\tau))^{12}/\Delta(\tau)^k$ \cite[\S A1]{Katz}.\end{proof}
+
+% \eran{It seems that the proof above is reproving that $\Delta$ is a nowhere vanishing section of $\omega^{\otimes 12}$, can we not cite it from somewhere? Maybe Deligne? Also, I think that for a form fixed by $w_p$ for all $ p \mid N$, it is actually enough to use $c_{N,k} = N^{k/2}$ (look at the Katz $q$-expansion at $w_p(\infty)$, get $p^{-k/2}$.}
+% \sachi{I don't have a reference, but if you find one then please put it in and remove the unnecessary text. Regarding the constant, I'm not sure I see it exactly? Do you want to write out what you are thinking? I guess it's in your claude's proof?}
+% \eran{How about the proposition and the proof below? These give the better bound and the proof is slightly simpler, I think. I did not remove the original one, since I want someone else to take a look at this first. One could also state a more general claim about forms that are not necessarily eigenforms, but I don't think we care. Deligne's non-vanishing claim is roughly Prop. 5.1, but one needs to combine several things stated in that paper to get the accurate statement. I replaced $c_{N,k}$ by $N^{k/2}$, we may define it this way if we don't want to change the rest.}
+
+\begin{proposition}\label{prop:algebraic}
+Let $N$ be squarefree and let $h \in M_k(\Gamma_0(N))$ have $q$-expansion at $\infty$ in
+$\Z[[q]]$, such that $h|_k w_N$ also has $q$-expansion in $\Z[[q]]$ (for example $h|_k w_N = \pm h$). 
+Then for every $\tau$ in the upper half plane, 
+$\tfrac{(N^{k/2}\,h(\tau))^{12}}{\Delta(\tau)^{k}}$
+is integral over $\Z[j(\tau)]$. In particular, it is an algebraic integer if $\tau$ is a CM point.
+\end{proposition}
+
+\begin{proof}
+Let $\calX_0(N)$ be the stack over $\Z$ of \cite[Definition~B.1.2.1]{BDP}, $\calY_0(N)$ its open
+substack of elliptic curves, and $U \subset \calX_0(N)$ the complement of the fibral irreducible components not meeting the cusp $\infty$. By \cite[(B.1.2.2)]{BDP}, $h$ is a section of $\omega^{\otimes k}$ over $U$. 
+Let $w_N$ be the involution $(E,C) \mapsto (E/C, E[N]/C)$ of $\calY_0(N)$. 
+The isogeny $\phi\colon E \to E/C$ induces a
+map of line bundles $\phi^*\colon w_N^*\omega \to \omega$ on $\calY_0(N)$.
+By hypothesis $h' \colonequals h|_kw_N$ is also a section of $\omega^{\otimes k}$ over $U$, so
+$h'^{w} \colonequals (\phi^*)^{\otimes k}(w_N^*h')$ is a section of $\omega^{\otimes k}$ over
+$w_N(U \cap \calY_0(N))$. Evaluating on $(\C/(\Z+\Z\tau), \langle 1/N\rangle, 2\pi i\,dz)$ gives
+$h'^{w}(\tau) = \tau^{-k}h'(-1/N\tau) = N^{k/2}(h'|_kw_N)(\tau) = N^{k/2}h(\tau)$,
+since $w_N^2$ acts trivially in even weight. So the section $N^{k/2}h$ over $U \cap \calY_0(N)$
+agrees with $h'^{w}$ on the overlap $(U \cap \calY_0(N)) \cap w_N(U \cap \calY_0(N))$, as they agree
+at every complex point and $\calY_0(N)$ is flat over $\Z$; hence $N^{k/2}h$ is a section of
+$\omega^{\otimes k}$ over
+$V \colonequals (U \cap \calY_0(N)) \cup w_N(U \cap \calY_0(N))$.
+For $p \mid N$ the fiber $\calX_0(N)_{\F_p}$ has two irreducible components which $w_N$ interchanges on the elliptic locus and which meet precisely at the supersingular points  \cite[Theorem~B.3.1.3]{BDP}, so $\calY_0(N) \setminus V$ has codimension at least two in $\calY_0(N)$.
+Since $\calY_0(N)$ is regular
+\cite[Theorem~6.6.1]{KatzMazur}, sections of the invertible sheaf
+$\omega^{\otimes k}$ extend uniquely across this $\calY_0(N) \setminus V$.
+Thus $N^{k/2}h\in H^0(\calY_0(N),\omega^{\otimes k}).$
+Since $\Delta$ is a nowhere vanishing section of $\omega^{\otimes 12}$ on $\calY(1)$
+\cite{DeligneFormulaire}, $F \colonequals (N^{k/2}h)^{12}/\Delta^k$ is a regular function on
+$\calY_0(N)$. 
+
+Consider the forgetful map $\pi\colon \calY_0(N) \to \calY(1)$, and 
+let $A \colonequals \pi_*\calO_{\calY_0(N)}$.
+Since $\pi$ is finite locally free \cite[Theorem~6.6.1]{KatzMazur}, $A$ is a vector bundle and the multiplication by $F$ map $m_F: A\to A$ has a globally defined characteristic polynomial $P_F(T)$ with coefficients in $H^0(\calY(1), \calO) = \Z[j]$.  
+By Cayley--Hamilton, $P_F(m_F) =0$ and applying this to $1 \in A$ gives $P_F(F) = 0$.
+Evaluating this identity at $(\C/(\Z+\Z\tau), \langle 1/N\rangle)$ shows that
+$(N^{k/2}h(\tau))^{12}/\Delta(\tau)^k$ is integral over $\Z[j(\tau)]$, and $j(\tau)$ is an
+algebraic integer if $\tau$ is CM \cite[Theorem~II.6.1]{SilvermanAT}.
+\end{proof}
+
+We make the following definitions.
+For a modular form $h$ of weight $k$, define $\nu_h(z) \colonequals |h(z)| (\Im z)^{k/2}$.
+For $z \in \C$ and $k \ge 2$ even,
+\begin{equation} \Psi_k(z,\tau) \colonequals N^{ks/2} (\Im \tau )^{sk/2} |z|^s \prod_{Q \mid N} \nu_\eta ( w_Q \tau)^{-2k}.
+\end{equation}
+The following is the main theorem we use to rigorously compute CM points and coplanarity of CM points.
+For example, for the hypersurface $P=0$, this allows us to certify that a CM point belongs to the hypersurface cut out by $P = 0$.
+In Corollary \ref{cor:cmeval} we also show how to apply the theorem to certify the exact coordinates of a rational CM point.
+\begin{theorem}\label{thm:cmpoints}
+Let $P \in \Z[X_1, \dots, X_g]$ be homogeneous of degree $m \geq 1$.
+Let $x_1, \dots, x_d \in X_0^*(N)$ be a Galois orbit of non-elliptic CM points.
+Write $\tau_j$ for a value in the complex upper half plane over $x_j$.
+Define $\Psi_{P}(\tau) \colonequals \Psi_{2m}(P(f_1(\tau), \dots, f_g(\tau)), \tau)$.
+Then $\Psi_{P}(\tau_j)$ depends only on $x_j$, and if $\prod_{j=1}^d \Psi_{P}(\tau_j)<1$, then $\phi(x_j)$ lies on the hypersurface cut out by $P = 0$ in $\P^{g-1}$ for all $1 \leq j \leq d$.
+\end{theorem}
+\begin{proof}
+Let $h = P(f_1, \dots, f_g)$. This is a weight $k=2m$ modular form with integer coefficients.
+Fix some $1 \leq j \leq d$.
+We first establish that $\Psi_P(\tau_j)$ depends only on $x_j$, by showing that 
+$\Psi_P(\tau_j)^{12} = |H(x_j)|$ for a suitably defined modular function $H$.
+Note that for every $Q \mid N$,
+\[ 
+\nu_h(w_Q \tau) = |h(\tau)| \left( \frac{\Im \tau}{\Im w_Q \tau} \right)^{k/2} (\Im w_Q \tau)^{k/2}= \nu_h (\tau).
+\]
+Set $\tilde{h} \colonequals  (N^{k/2} h)^{12}/\Delta^{k}$
+and $H \colonequals \prod_{Q \mid N} \tilde{h} \circ w_Q$.
+Then $H \in \Q(X_0^*(N))$,
+and by Proposition \ref{prop:algebraic} we know $H(x_j) \in \Q(x_j)$ is an algebraic integer.
+By multiplying the numerator and denominator of $\tilde{h}$ by $(\Im z)^{6k}$, and using the identity 
+$|\Delta(z) | (\Im z)^{6} = \nu_\eta(z)^{24}$ we obtain
+ \[
+  |\tilde{h}(z)| = \frac{N^{6k}\,\nu_h(z)^{12}}{\nu_\eta(z)^{24k}}.
+  \]
+We apply the above identity with $z = w_Q \tau_j$, taking the product over all $s$ divisors $Q \mid N$ to obtain
+\[  |H(x_j)| = \left( N^{ks/2} (\Im\tau_j)^{sk/2} |h(\tau_j)|^s \prod_{Q \mid N} \nu_\eta(w_Q \tau_j)^{-2k} \right)^{12} = \Psi_{P}( \tau_j)^{12}
+\]
+as promised.
+To finish the proof, we note that if $\prod_{i=1}^d \Psi_P(\tau_i) <1$, this is equivalent to saying the norm $N_{\Q(x_j)/\Q} H(x_j) = \prod_{i=1}^d H(x_i)$ has absolute value less than $1$. 
+Since we showed $H(x_j)$ is an algebraic integer, we see $H(x_j) = 0$, i.e., that $P(f(\tau_j)) = 0$. Since $f(\tau_j)$ is the coordinate vector of $\phi(x_j)$ this proves the claim.
+\end{proof}
+
+Define $f^{[e]} =  12^{e-1} \vartheta^{e-1}f$, where $\vartheta = q \frac{d}{dq}$.
+The following remark states that the above theorem is easily modified to hold for elliptic points.
+
+% \begin{remark}\label{rem:ellipticpoints}
+% Theorem~\ref{thm:cmpoints} holds more generally for an elliptic CM point $\tau_0$ with stabilizer order $e$, with $\Psi_P(\tau)=\Psi_{2em}(P(f^{[e]}(\tau)),\tau)$. 
+% In the proof take $h=P(H_1,\dots,H_g)\in M_{2em}(\Gamma_0(N))\cap\Z[[q]]$, where $H_i=D_{2e-2}\cdots D_2f_i$ and
+%   $D_k=12\vartheta-kE_2$ is the Serre derivative. Although $h$ is no longer invariant under $w_Q$, it still satisfies $h(w_Q\tau_0) = j(w_Q,\tau_0)^{k} h(\tau_0)$, which allows one to repeat the argument. 
+% \end{remark}
+
+\begin{remark}\label{rem:ellipticpoints}
+Theorem~\ref{thm:cmpoints} also holds for a Galois orbit of elliptic CM points with stabilizer
+order $e$, with $\Psi_P(\tau)=\Psi_{2em}(P(f^{[e]}(\tau)),\tau)$. 
+factors are Galois-invariant because each $w_Q$ is defined over $\Q$. In the proof, replace $h$ by
+$h=P(H_1,\dots,H_g)$ of weight $k=2em$, where $H_i=D_{2e-2}\cdots D_2f_i$ and
+$D_k=12\vartheta-kE_2$ is the Serre derivative. 
+This  $h$ is no longer invariant under the Atkin--Lehner operators; however proof of  Theorem~\ref{thm:cmpoints} uses that invariance only at the point $\tau_j$, to get the integrality of the $q$-expansion of $h$,  to show $|H(x_j)|=\Psi_P(\tau_j)^{12}$, and to go from $H(x_j)=0$ to $h(\tau_j)=0$, so it suffices that $(h|_kW_Q)(\tau_j)=h(\tau_j)$ for every $Q\mid N$. 
+The integrality needed for Proposition~\ref{prop:algebraic} still holds. 
+By the transformation law of $E_2$, for $g$ of weight $k$ and $Q \mid N$,
+ \[ (D_k g)|_{k+2} w_Q = D_k(g|_k w_Q) + k\bigl(E_2(\tau) - Q E_2(Q\tau)\bigr)\, g|_k w_Q, \]
+ and $E_2(\tau) - Q E_2(Q\tau)$ has integral $q$-expansion; so $h|_k w_Q$ has integral $q$-expansion, for each $Q \mid N$, even though it is not $\pm h$.
+\end{remark}
+
+Note that $f^{[e]}  = f$ when $e = 1$.
+In the rest of the section, we work with $f^{[e]}$ to account for the cases of elliptic points and non-elliptic points uniformly.
+
+One main application of Theorem  \ref{thm:cmpoints} is the following, which identifies the coordinates of points from a guess at the approximate values, when the guess is close enough.
+
+% \eran{In the corollary below we use $f^{[e]}$ that was only defined in a remark earlier on?}
+
+\begin{corollary}\label{cor:cmeval}
+Let $x \in X_0^*(N)(\Q)$ be a CM point, $\tau$ a value in the complex upper half plane above $x$, $e$ the order of the stabilizer under $\Gamma_0^*(N)/\{\pm 1\}$, and $a \in \P^{g-1}(\Q)$.
+Let $L_1, \dots, L_{g-1} \in \Z[X_1,\dots, X_g]$ be independent linear forms vanishing at $a$.
+If $\Psi_{2e}(L_i( f^{[e]} (\tau)), \tau) < 1$  for all $i$, then $\phi(x) = a$.
+\end{corollary}
+
+\begin{proof}
+This follows from Theorem \ref{thm:cmpoints} and Remark \ref{rem:ellipticpoints}.
+Since $x$ is rational, its orbit has size 1, and the theorem shows that $L_i (\phi(x)) = 0$ for all $i$. The $g-1$ independent $L_i$ vanish only at the given point, so $\phi(x) = a$.
+\end{proof}
+
+\begin{remark}
+Our methods also require us to identify the rational cusp on $X_0^*(N)$ from $f$, but this is a much easier computation.
+The parameter $q$ is a local parameter at the cusp, so the image of the rational cusp  is $(a_1(f_1) : \cdots : a_1(f_g))$.
+\end{remark}
+
+
+To apply Corollary \ref{cor:cmeval} in practice, we need to be able to prove that $\Psi_P(\tau) <1$, where $k = 2em$ and 
+\[ \Psi_P(\tau) = N^{ks/2} (\Im \tau)^{s k/2} | P(f^{[e]}(\tau))|^s \prod_{Q \mid N} \nu_\eta(w_Q \tau) ^{-2k}.\]
+In order to obtain this upper bound with finite computation, we need
+an approximation of the error term of 
+$f_i^{[e]}(\tau)$ after computing the value on a truncation of $f_i^{[e]}$ and a lower bound on $\nu_\eta(w_Q \tau)$. 
+
+The $\nu_\eta(w_Q \tau)$ lower bound is the easier bound to obtain, and is given by the following lemma.
+
+\begin{lemma}\label{lem:etalowerbound}
+Let $z$ be in the complex upper half plane, and $z'$ be a representative under $\operatorname{SL}_2(\Z)$ with $|\Re z'| \leq 1/2$ and $|z'| \geq 1$.
+Let $q' = e^{2 \pi i z'}$,  $y = \Im z'$ and $r = |q'| = e^{-2 \pi y}$.
+Then $\nu_{\eta}(z)^4 \geq y e^{- \pi y/3} ( 1- r/(1-r))^4 > 0.$
+\end{lemma}
+
+\begin{proof}
+Since $\nu_\eta$ is $\SL_2(\Z)$-invariant, we have $\nu_\eta(z) = \nu_\eta(z')$. We use the definitions of $\nu_\eta$ and $\eta$ to get 
+\[ \nu_{\eta}(z')^4 = y | \eta(z')|^4 
+=y e^{- \pi y/3} \prod_{n \geq 1} | 1 - q^{\prime n}|^4 .\]
+Combining the inequalities $|z'| \geq 1$ and $|\Re z'| \leq 1/2$, we obtain a bound on the imaginary part of $z'$, namely $y \geq \sqrt{3}/2$ and so $r \leq e^{- \pi \sqrt{3} }< 1/2.$
+For each $n$ we have $|1- q^{\prime n}| \geq 1 - r^n$.
+Using the inequality $\prod_{n \geq 1} ( 1- a_n) \geq 1 - \sum_{n \geq 1} a_n $ which holds when $a_n \in [0,1]$, we conclude 
+$\prod_{n \geq 1} | 1- q^{\prime n}| \geq 1 - \sum_{n \geq 1} r^n = 1 - r/(1-r)$. Since $r <1/2$ this is positive.
+\end{proof}
+
+In what follows, we now discuss an error bound on the evaluation of the truncated infinite series $f_i^{[e]}(\tau)$. We first give a bound on individual Fourier coefficients for an eigenbasis of $S_2(\Gamma^*_0(N))$, then use that to give a bound on the Fourier coefficients of an arbitrary $f$ with rational $q$-expansion, and finally we use that to give the error bound.
+
+\begin{lemma}\label{lem:eigenbasis}
+Write $h_1, \dots, h_g$ for a  basis of eigenforms for $S_2(\Gamma_0^*(N))$ for the Hecke operators $T_\ell$, $\ell \notdiv N$ with $a_1(h_i) = 1$.
+The forms $h_i$ have totally real coefficients and
+\[ | a_n(h_i)| \leq \prod_{\substack{p \mid N\\ p \text{ prime}}} ( 1+ \sqrt{p}) \sigma_0(n) \sqrt{n} .\]
+\end{lemma}
+\begin{proof}
+By \cite[Theorems 3-5]{AtkinLehner} we have  $h_i = \sum_{b \mid (N/M)} b \psi(b \tau)$ where $\psi$ is a weight-2 newform of level $M \mid N$ with Atkin--Lehner eigenvalues $+1$.
+The coefficients of $\psi$ are totally real.
+To prove the bound, write $a_n(h_i) = \sum_{b \mid (n, N/M)} b a_{n/b} (\psi)$. Then
+by \cite{Deligne} $|a_{n/b} (\psi)| \leq \sigma_0(n/b) \sqrt{n/b}$, so
+\[ b | a_{n/b} (\psi)| \leq b \sigma_0(n/b) \sqrt{n/b} = \sqrt{b} \sigma_0(n/b) \sqrt{n} \leq  \sqrt{b} \sigma_0(n) \sqrt{n}\]
+since divisors of $n/b$ divide $n$. Summing over $b$ and using $\sum_{b \mid N/M} \sqrt{b} = \prod_{p \mid (N/M)} (1 + \sqrt{p})$ gives the bound.
+\end{proof}
+
+
+\begin{lemma}\label{lemma:boundfourier}
+Let $T$ be an integer linear combination of Hecke operators $T_\ell$, $\ell \notdiv N$ with squarefree characteristic polynomial.
+Let $f \in S_2(\Gamma_0^*(N))$ with $f \in \Q[[q]]$.
+Define $u \in \Q^g$ and a $g \times g$ integer matrix $M$ by
+\[ u_j \colonequals a_1(T^j f), \qquad  M_{j, \ell} = \tr(T^{j+\ell} \mid S_2(\Gamma^*_0(N))), \qquad 0 \leq j, \ell  < g.\]
+Then $| a_n(f)| \leq  C_f\sigma_0(n) \sqrt{n}$ for all $n \geq 1$ where \[C_f = \prod_{\substack{p \mid N \\ p \text{ prime}}} (1+\sqrt{p}) \sqrt{g u^T M^{-1} u}.\]
+\end{lemma}
+
+\begin{proof}
+Let $h_1, \dots, h_g$ be as in Lemma \ref{lem:eigenbasis} and write 
+$f = \sum_{i=1}^g c_i h_i$, with $c_i \in \R$.
+Write $\lambda_i$ for the eigenvalue of $T$ on $h_i$ for each $i$.  
+Since $a_1(h_i) = 1$, 
+\[ u_j = \sum_{i=1}^g c_i \lambda_i^j, \qquad M_{j, \ell} = \sum_{i = 1}^g \lambda_i^{j + \ell}.\]
+So, writing $c= (c_i)_{i=1}^g$ and $V = (\lambda_i^j)_{i,j}$ we have that $u = V^T c$ and $M = V^T V$.
+Therefore $u^T M^{-1} u = c^T c = \sum_{i=1}^g c_i^2.$
+By Lemma \ref{lem:eigenbasis} and Cauchy--Schwarz, 
+\[ |a_n(f) | \leq \sum_{i=1}^g |c_i| \prod_{p\mid N}(1+ \sqrt{p}) \sigma_0(n) \sqrt{n} \leq \sqrt{g \sum_{i =1}^g c_i^2 } \prod_{p\mid N}(1+ \sqrt{p}) \sigma_0(n) \sqrt{n}.\qedhere\]
+\end{proof}
+
+\begin{lemma}\label{lemma:truncationbound}
+Let $f \in S_2(\Gamma_0^*(N))$ with $f \in \Q[[q]]$.
+Let $j \geq 1$.
+Write $\tilde{f}$ for the truncation $\tilde{f} = 12^{j-1} \sum_{n \leq X} n^{j-1} a_n(f) q^n$ after $X \geq 1$ terms.
+If $|q| \leq r$ and $\rho = r   \left(\frac{X + 2}{X + 1}\right)^j < 1, $ then for any $\tau$ in the upper half plane
+\[  \left|f^{[j]}(\tau) - \tilde{f}(\tau) \right| \leq  \varepsilon_f, \qquad \varepsilon_f \colonequals 12^{e-1} \frac{2 C_f (X+1)^j r^{X+1}}{1 - \rho}.\]
+\end{lemma}
+\begin{proof}
+Rewrite the lefthand side of the inequality as \[12^{j-1}|\sum_{n > X} n^{j-1} a_n(f)q^n|.\]
+By Lemma \ref{lemma:boundfourier} and the fact that $\sigma_0(n) \leq 2 \sqrt{n}$, we have that $n^{j-1} |a_n(f)| \leq 2 C_f n^j$.
+Since $|q| \leq r$, the lefthand side is bounded by $12^{j-1} 2 C_f \sum_{n > X} n^j r^n$. 
+For $n > X$, 
+the ratio \[\frac{(n+1)^j r^{n+1}}{n^j r^n}  \leq \rho.\]
+Thus the lefthand side of the inequality is bounded by 
+\[ 12^{j-1} 2 C_f \frac{(X+1)^jr^{X+1}}{1-\rho}.\qedhere\]
+\end{proof}
+
+ We are now ready to use the estimates on $f^{[e]}(\tau)$ and $\nu_\eta(z)$ to give a bound on $\Psi_P(\tau)$. The key feature of this corollary is that the bound is computable using a finite computation, so we can certify the hypothesis of Theorem \ref{thm:cmpoints} in finite time.
+
+\begin{corollary}\label{cor:psibound}
+Let $\tau$ be a CM point in the upper half plane with stabilizer of order $e$.
+Keep notation as in Lemma \ref{lemma:truncationbound}.
+Write $\tilde{f_1}, \dots, \tilde{f_g}$ for the truncations of the forms $f_1^{[e]}, \dots, f_g^{[e]}$ after $X$ terms, and $\varepsilon_i$ for the bound on $|f_i^{[e]} - \tilde{f_i}|$ on the right hand side of Lemma \ref{lemma:truncationbound}.
+Let $\beta_Q$ be the bound of Lemma \ref{lem:etalowerbound} for $z = w_Q \tau$. Then
+\[ \Psi_P(\tau) \leq N^{ks/2} (\Im \tau)^{sk/2} B^s \prod_{Q \mid N} \beta_Q^{-k/2}, \qquad B \colonequals \sum_{\alpha} \frac{ |\partial^{\alpha}  P( \tilde{f})|}{\alpha!} \varepsilon^\alpha \]
+in multi-index notation with $\tilde{f} = (\tilde{f}_1, \dots, \tilde{f}_g)$ and $\varepsilon = (\varepsilon_1, \dots, \varepsilon_g)$.
+In particular, when $P = \sum_{i=1}^g b_i X_i$ is linear, then $B = |\sum_{i=1}^g b_i \tilde{f}_i| + \sum_{i=1}^g |b_i| \varepsilon_i.$
+\end{corollary}
+
+\begin{proof}
+Applying Lemma \ref{lemma:truncationbound} to each $f_i$, we have that $|f_i^{[e]}(\tau) - \tilde{f}_i (\tau) |\leq \varepsilon_i$.
+Define $\delta_i = f_i^{[e]} - \tilde{f}_i$, so in multi-index notation $f^{[e]}(\tau) = \tilde{f} +\delta$ with  $|\delta_i| \leq \varepsilon_i$.
+We use this on the Taylor expansion of the polynomial $P$ to get that
+\[ P(f^{[e]}(\tau) ) = P(\tilde{f}+ \delta) 
+=  \sum_{\alpha} \frac{ \partial^{\alpha}  P( \tilde{f})}{\alpha!} \delta^\alpha.\]
+Thus by the triangle inequality $| P(f^{[e]} (\tau))| \leq B$.
+For linear $P$, the only nonzero terms are $\alpha = 0$ and $|\alpha| = 1$, which yields the stated formula for $B$ in this case.
+
+We now combine this with the $\nu_\eta$ terms.
+Using Lemma \ref{lem:etalowerbound}, for $Q \mid N$ with $z = w_Q \tau$ we have $\nu_{\eta} (w_Q \tau)^4 \geq \beta_Q > 0$.
+Raising to the power $-k/2$ gives 
+$\nu_{\eta} (w_Q \tau)^{-2k} \le \beta_Q^{-k/2}.$
+
+To put this all together, by definition
+\[ \Psi_P(\tau) = N^{ks/2} (\Im \tau)^{s k/2} | P(f^{[e]} (\tau))|^s \prod_{Q \mid N} \nu_\eta ( w_Q \tau)^{-2k},\]
+and since every factor is nonnegative, we obtain an upper bound by replacing 
+$| P(f^{[e]} (\tau))|$ by $B$ and  each $\nu_\eta ( w_Q \tau)^{-2k}$ by $\beta_Q^{-k/2}$.
+\end{proof}
+
+
+  % The multiplicities with which the points meet a rational hyperplane $L$ come from computing the
+  % intersection of $L$ with the canonical image of $X_0^*(N)$ exactly over $\Q$; the certificates only identify its components.
+
+
+  Theorem~\ref{thm:cmpoints} proves that a CM point lies on a hypersurface. To prove that a list of special hyperplanes is complete
+  we also need to certify that a CM point does not lie on a hypersurface, and that given points have rank at least $r$; neither
+  needs the integrality argument. 
+
+  \begin{proposition}\label{prop:nonvanishing}
+  Let $P \in \Z[X_1,\dots,X_g]$ be homogeneous, let $x \in X_0^*(N)$ be a CM point with stabilizer order $e$, and let $\tau$ lie
+  over $x$.
+  If $P(f^{[e]}(\tau)) \neq 0$, then no Galois conjugate of $x$ lies on the hypersurface $P = 0$.
+  In particular this holds as soon as an enclosure of $P(f^{[e]}(\tau))$ by a disc, computed from a truncation of the
+  $q$-expansions with the error bound of Lemma~\ref{lemma:truncationbound}, does not contain $0$.
+  Likewise, if such an enclosure of an $r\times r$ minor of a matrix whose rows are coordinate vectors of points ($f^{[e]}(\tau)$
+  for a CM point, the exact vector for a rational point) does not contain $0$, then these vectors have rank at least $r$.
+  \end{proposition}
+
+  \begin{proof}
+  The vector $f^{[e]}(\tau)$ is a coordinate vector of $\phi(x)$: for $e = 1$ this is the definition, and for $e > 1$, write
+  $f_i\,d\tau = a_i(t)\,dt$ with $t = u^e$, for local coordinates $u$ at $\tau$ and $t$ at $x$; then $f^{[e]}(\tau)$, a constant
+  multiple of $f^{(e-1)}(\tau)$ since $\vartheta = (2\pi i)^{-1} d/d\tau$, is a nonzero constant independent of $i$ times
+  $(a_1(0),\dots,a_g(0))$, and this vector represents $\phi(x)$ because the canonical linear system has no base points. So
+  $P(\phi(x)) \neq 0$. Since $P$ has rational coefficients, the set of points of $X_0^*(N)$ on $P = 0$ is stable under
+  $\Gal(\overline{\Q}/\Q)$, so it contains no conjugate of $x$ either. For the last statement, each row is a nonzero multiple of a
+  coordinate vector of its point, and a nonzero minor stays nonzero when its rows are rescaled.
+  \end{proof}
+
+% Theorem~\ref{thm:cmpoints} proves that a CM point lies on a hypersurface. To prove that a list of special hyperplanes is complete we also need the converse direction, and the multiplicities with which the points meet the hyperplane. Neither needs the integrality argument.
+
+% \begin{proposition}\label{prop:nonvanishing}
+% Let $P \in \Z[X_1,\dots,X_g]$ be homogeneous, let $x \in X_0^*(N)$ be a CM point with stabilizer order $e$, and let $\tau$ lie over $x$.
+% If $P(f^{[e]}(\tau)) \neq 0$, then no Galois conjugate of $x$ lies on the hypersurface $P = 0$.
+% In particular this holds as soon as an enclosure of $P(f^{[e]}(\tau))$ by a disc, computed from a truncation of the $q$-expansions with the error bound of Lemma~\ref{lemma:truncationbound}, does not contain $0$.
+% \end{proposition}
+
+% \begin{proof}
+% The vector $f^{[e]}(\tau)$ is a coordinate vector of $\phi(x)$: for $e = 1$ this is the definition, and for $e > 1$ every $f_i$ vanishes at $\tau$ to order at least $e-1$, so $f^{[e]}(\tau)$ is a nonzero multiple of the vector of $(e-1)$-st derivatives $f^{(e-1)}(\tau)$, which represents $\phi(x)$ because the canonical linear system has no base points (Remark~\ref{rem:ellipticpoints}). So $P(\phi(x)) \neq 0$. Since $P$ has rational coefficients, the set of points of $X_0^*(N)$ on $P = 0$ is stable under $\Gal(\overline{\Q}/\Q)$, so it contains no conjugate of $x$ either.
+% \end{proof}
+
+The same disc enclosures prove lower bounds on ranks: if some $r \times r$ minor of the matrix whose rows are $f^{[e]}(\tau)$ for points of a set $S$ of special points has an enclosure not containing $0$, then $S$ spans a linear space of dimension at least $r - 1$ in $\P^{g-1}$. For $r = g$, no hyperplane contains $S$.
+
+\begin{proposition}\label{prop:planecomponents}
+Let $H$ be a hyperplane defined over $\Q$, and let $Z_1, \dots, Z_r$ be the primary components of the scheme $X \cap H$, computed exactly. Each $Z_i$ is supported on a single closed point $z_i$ of some degree $d_i$, and $H \cdot X = \sum_i m_i z_i$ with $m_i = \deg Z_i / d_i$.
+Let $x$ be a CM point of degree $d_i$ over $\Q$, and let $G_i \subset \Z[X_1, \dots, X_g]$ generate the ideal of $z_i$.
+\begin{enumerate}
+\item If every $P \in G_i$ satisfies the hypothesis of Theorem~\ref{thm:cmpoints} at the orbit of $x$, then $z_i$ is the closed point $x$, and $x$ occurs in $H \cdot X$ with multiplicity $m_i$.
+\item If some $P \in G_i$ satisfies the hypothesis of Proposition~\ref{prop:nonvanishing} at $x$, then $z_i \neq x$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+In (1), Theorem~\ref{thm:cmpoints} shows that $\phi(x)$ lies on $z_i$; two closed points of the same degree, one lying on the other, are equal. The multiplicity $m_i$ is the length of the local ring of $X \cap H$ at $z_i$, divided by $d_i$, and is part of the exact computation. Part (2) is Proposition~\ref{prop:nonvanishing}.
+\end{proof}
+
+\begin{remark}\label{rem:planecompleteness}
+These results prove the completeness of \cite[Table~3]{PNAS}. Let $P$ be the exceptional point and $H$ a special hyperplane through $P$, so $H \cdot X = P + D$ with $D$ effective of degree $2g-3$ and supported on special points. The support of $D$ is a union of the cusp and Galois orbits of CM points of degree at most $2g-3$. Such a CM orbit has discriminant of class number at most $(2g-3)\,2^{\omega(N)}$, which is at most $48$ for the $14$ levels in question, so there are finitely many of them; each is listed from the imaginary quadratic orders of class number at most $48$, and each discriminant gives a single Galois orbit.
+
+We enumerate the sets $S$ consisting of $P$ and such orbits, of total degree at most $2g-2$. If $S$ provably spans $\P^{g-1}$, no hyperplane contains it. If $S$ provably spans a hyperplane, that hyperplane $H$ is unique; it is recognized from approximate values, proved to contain $S$ (exact arithmetic for rational points, Theorem~\ref{thm:cmpoints} for CM orbits), and $X \cap H$ is classified by Proposition~\ref{prop:planecomponents}: $H$ is special exactly when $P$ has multiplicity $1$ and every other component is the cusp or a CM orbit. Otherwise $S$ spans at most a line. In genus $3$ two distinct points already span a line, which is a hyperplane. In genus $4$ the canonical curve is the intersection of a quadric and a cubic surface and contains no line, so a line meets it in at most $3$ points, counted with multiplicity; hence either $S = \{P, Q\}$ or $\{P, Q_1, Q_2\}$ with the $Q_i$ rational, and every plane containing the exact line $\overline{PQ}$ is classified (only finitely many can have special support), or $S$ consists of $P$ and a conjugate pair, which cannot be the whole support since $2g - 3 = 5$ is odd. In each case $S$ is enlarged and the enumeration continues.
+
+The computation is \path{scripts/certify_plane_completeness.m}; it classifies every hyperplane it meets, leaves nothing unresolved, and finds the $71$ special hyperplanes of \cite[Table~3]{PNAS}.
+\end{remark}
+
+\subsection{Genus two}\label{subsec:genus2}
+Suppose $g=2$. Choose $f_1, f_2 \in \Z[[q]]$ so that $f_1$ vanishes to order $1$ and $f_2$ to order $2$ at the cusp, and put
+\[
+x=\frac{f_1}{f_2},\qquad g=f_2\,\vartheta f_1-f_1\,\vartheta f_2,\qquad y=\frac{g}{f_2^{3}} .
+\]
+so that $x$ and $y$ are functions on $X_0^*(N)$, and $y^2=P(x)$ for a polynomial $P\in\Q[x]$ of degree $5$ or $6$.
+This identity is $g^2=\sum_{k=0}^6 c_kf_1^kf_2^{6-k}$ in $S_{12}(N)$, and it is proved by comparing Fourier coefficients up to the Sturm bound.
+We regard the model in the weighted projective plane $\P(1,3,1)$, with coordinates $[X:Y:Z]=[f_1:g:f_2]$.
+
+\begin{proposition}\label{prop:genus2}
+Let $x_0$ be a CM point with stabilizer order $e$ and $\tau_0$ above it. For a modular form $F$, write $F_k=12^k\,\vartheta^kF(\tau_0)$, so that $F_{e-1} = F^{[e]}(\tau_0)$. Put
+\[
+g^{\circ}=\frac{1}{12}\bigl((e-1)!\bigr)^3\sum_{\substack{i+j=3e-2\\ e-1\le i,j\le 2e-1}}
+\frac{j-i}{i!\,j!}\;(f_2)_i\,(f_1)_j .
+\]
+Then the point of the model corresponding to $x_0$ is
+$\bigl[\,(f_1)_{e-1}:g^{\circ}:(f_2)_{e-1}\,\bigr] \in \P(1,3,1)$.
+\end{proposition}
+\begin{proof}
+Let $v$ be a coordinate on the upper half plane with $\vartheta=d/dv$ and $v(\tau_0)=0$, so that $F=\sum_k 12^{-k}F_kv^k/k!$.
+Every $F\in S_2(\Gamma_0^*(N))$ vanishes to order at least $e-1$ at $\tau_0$, with equality exactly when the differential $F\,d\tau$ on $X_0^*(N)$ does not vanish at $x_0$. Indeed, the stabilizer of $\tau_0$ acts on $u=(\tau-\tau_0)/(\tau-\bar\tau_0)$ by $e$-th roots of unity, so $u^e$ is a  local parameter at $x_0$. Since $u/v$ is a unit near $\tau_0$, orders of vanishing at $\tau_0$ are the same in $u$ and in $v$.
+The canonical system of a curve of genus $2$ has no base points, so $(f_1)_{e-1}$ and $(f_2)_{e-1}$ are not both $0$.
+The coefficient of $v^n$ in $g=f_2\,f_1'-f_1\,f_2'$ is
+\[
+\sum_{\substack{i+j=n+1 \\ e-1 \le i,j}}(j-i)\,\frac{12^{-i}(f_2)_i}{i!}\,\frac{12^{-j}(f_1)_j}{j!}.
+\]
+Suppose $(f_2)_{e-1}\ne0$. Then $x(x_0)$ is finite, hence so is $y(x_0)$, because $y^2=P(x)$. So $g$ vanishes at $\tau_0$ to order at least $3(e-1)$, the order of $f_2^3$, and $y(x_0)$ is the ratio of the coefficients of $v^{3e-3}$ in $g$ and in $f_2^3$.
+The latter is $12^{-3(e-1)}(f_2)_{e-1}^3/((e-1)!)^3$. The former is the sum above with $n+1=3e-2$, where $i,j\le 2e-1$ because both are at least $e-1$, and multiplying it by $12^{3e-3}((e-1)!)^3$ gives $g^\circ$.
+So $y(x_0) = g^\circ/(f_2)_{e-1}^3$, which is the claim in the chart $Z \neq 0$.
+If $(f_2)_{e-1}=0$, the same argument applies to $g/f_1^3$, which is the coordinate $Y$ in the chart $X=1$ and is finite where $Z=0$.
+\end{proof}
+
+\begin{corollary}\label{cor:genus2}
+Let $g=2$, let $x_0\in X_0^*(N)(\Q)$ be a CM point with stabilizer order $e$, and let $[X:Y:Z]$ be a rational point of the model, with $X,Z$ coprime integers.
+Suppose that $\Psi_{2e}\bigl(Zf_1^{[e]}(\tau_0)-Xf_2^{[e]}(\tau_0),\tau_0\bigr)<1$ and, if $Y\neq0$, that $Z^3g^{\circ}+Y\,(f_2)_{e-1}^3\ne0$ (respectively $X^3g^{\circ}+Y\,(f_1)_{e-1}^3\ne0$).
+Then $x_0$ is the point $[X:Y:Z]$.
+\end{corollary}
+\begin{proof}
+By Corollary~\ref{cor:cmeval} with $g=2$, $\phi(x_0)=[X:Z]$, so $x(x_0)=X/Z$ (respectively $x_0$ lies over $Z=0$). As $\phi(x_0)=[(f_1)_{e-1}:(f_2)_{e-1}]$, also $(f_2)_{e-1}\neq0$ (respectively $(f_1)_{e-1}\neq0$).
+Since $y^2=P(x)$, the point $x_0$ is $[X:Y:Z]$ or its image $[X:-Y:Z]$ under the hyperelliptic involution, and these agree when $Y=0$.
+By Proposition~\ref{prop:genus2}, $x_0$ is $[X:-Y:Z]$ only if $g^\circ/(f_2)_{e-1}^3=-Y/Z^3$, which the last hypothesis excludes (respectively with $X$ and $f_1$ in place of $Z$ and $f_2$).
+\end{proof}
+
+\section{Proof of proposition about height bound}
+
+Let $F_1,\dots,F_r \in \Z[x_1,\dots,x_g]$ be the homogeneous equations of the model $X \subset \P^{g-1}$,
+write $F = (F_1,\dots,F_r)$ and $J = (\partial F_i/\partial x_j)$, and let $H(P) = \max_i \lvert v_i\rvert$ be
+the height of $P \in \P^{g-1}(\Q)$, where $v \in \Z^g$ is a primitive representative of $P$.
+For a prime $p$ and $k \geq 1$, a \emph{solution mod $p^k$ in the chart $c$} is a vector
+$Q \in (\Z/p^k)^g$ with $F(Q) = 0$ and $Q_c = 1$.
+
+\begin{lemma}\label{lem:padic lattice}
+Let $p$ be a prime, let $m \geq 1$, and let $P_0$ be a solution mod $p^m$ in the chart $c$ such that
+$J(P_0) \bmod p$ has rank $g-2$.
+\begin{enumerate}
+\item[(a)] For $k \geq 1$ and a solution $Q$ mod $p^k$ in the chart $c$, the solutions mod $p^{k+1}$ in the
+chart $c$ reducing to $Q$ are the vectors $Q + p^k w$, where $w \in \F_p^g$ runs over the solutions of the
+linear system $J(Q)\,w = -p^{-k}F(Q)$, $w_c = 0$, over $\F_p$.
+\item[(b)] Let $A, A' \in \Z^g$ reduce to solutions mod $p^{2m}$ in the chart $c$, with
+$A \equiv A' \equiv P_0 \pmod{p^m}$ and $A \not\equiv A' \pmod{p^{m+1}}$.  Then every primitive
+$v \in \Z^g$ with $F(v) = 0$ whose reduction mod $p^m$ is a multiple of $P_0$ lies in the lattice
+\[
+  \Lambda(P_0) \colonequals \Z A + \Z (A' - A) + p^{2m}\Z^g .
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) Since $2k \geq k+1$, Taylor expansion gives
+$F(Q + p^k w) \equiv F(Q) + p^k J(Q)\,w \pmod{p^{k+1}}$, and $Q + p^kw$ is in the chart $c$ if and only if
+$w_c = 0$.
+
+(b) Let $\bar J$ be the matrix $J(A)$ with its $c$-th column removed.  By Euler's relation
+$\sum_j x_j\,\partial F_i/\partial x_j = \deg(F_i)\,F_i$ we have $J(P_0)P_0 \equiv 0 \pmod p$, and
+$(P_0)_c = 1$, so the $c$-th column of $J(P_0)$ is a combination of the others mod $p$; hence
+$\bar J \bmod p$ has rank $g-2$.  Therefore some $(g-2)\times(g-2)$ minor of $\bar J$ is a unit mod $p$, so if
+  the kernel of $\bar J$ on $(\Z/p^m)^{g-1}$ contains an element that is nonzero mod $p$, then it is free
+  of rank $1$, generated by that element.
+
+Write $A' = A + p^m t$ with $t_c = 0$ and $t \not\equiv 0 \pmod p$.  For $u \in \Z^g$ with $u_c = 0$,
+\[
+  F(A + p^m u) \equiv F(A) + p^m J(A)\,u \equiv p^m J(A)\,u \pmod{p^{2m}},
+\]
+so $A + p^m u$ is a solution mod $p^{2m}$ if and only if $\bar J u \equiv 0 \pmod{p^m}$.  Applying this to
+$u = t$ shows that $t$ generates the kernel; hence the solutions mod $p^{2m}$ in the chart $c$ that reduce
+to $P_0$ are exactly the vectors $A + s\,p^m t = A + s(A'-A)$ with $s \in \Z/p^m$.
+
+Now let $v$ be as in the statement.  Then $v_c$ is a unit mod $p$; let $\lambda \equiv v_c \pmod{p^{2m}}$.
+The vector $\lambda^{-1}v \bmod p^{2m}$ is a solution in the chart $c$ reducing to $P_0$, so
+$v \equiv \lambda A + \lambda s (A'-A) \pmod{p^{2m}}$ for some $s$, that is, $v \in \Lambda(P_0)$.
+\end{proof}
+
+\begin{proof}[Proof of {\cite[Proposition~1.4]{PNAS}}]
+Fix $N$ and put $B = 10^6$.  We describe a computation that returns every $P \in X(\Q)$ with $H(P) \leq B$.
+The computation below is \path{scripts/lattice_search.gp}, run on every level by \path{scripts/batch.py}. Its output, one line per level recording $p$ and the points found, is in \path{data/certificates/pointsearch_g<g>_B1e6.jsonl}, and \path{scripts/certify_special_points.m} proves that each point found is the cusp or a CM point.
+
+\emph{Step 1.}  Choose a prime $p \nmid N$, list all solutions of $F = 0$ in $\P^{g-1}(\F_p)$, normalise
+each so that its first nonzero coordinate, in position $c$, equals $1$, and check that $J$ has rank $g-2$
+at each of them.  (If the check fails, another prime is taken.)
+
+\emph{Step 2.}  Starting from these solutions mod $p$, maintain a finite set $\mathcal{C}$ of
+\emph{classes}: a class is a solution mod $p^m$ in a chart $c$, for some $m \geq 1$.  A class may be
+replaced by all of its lifts mod $p^{m+1}$, which are computed by
+Lemma~\ref{lem:padic lattice}(a).  If $v \in \Z^g$ is primitive with $F(v) = 0$, then $v \bmod p$ is one of
+the solutions of Step~1, and $v_c^{-1}v \bmod p^k$ is a solution in the chart $c$ for every $k$; so by
+induction, at every stage exactly one class of $\mathcal{C}$ is a multiple of a reduction of $v$.
+
+\emph{Step 3.}  For each class $P_0$ of the final set $\mathcal{C}$, lift $P_0$ to $A, A'$ as in
+Lemma~\ref{lem:padic lattice}(b) and compute a basis $b_1,\dots,b_g$ of $\Lambda(P_0)$.  Let
+$q(x) = \lVert \sum_i x_i b_i\rVert_2^2$, and write
+$q(x) = \sum_{i} q_{ii}\bigl(x_i + \sum_{j>i} q_{ij}x_j\bigr)^2$ with $q_{ii}, q_{ij} \in \Q$ and
+$q_{ii} > 0$.  If $H(v) \leq B$ then $\lVert v\rVert_2^2 \leq gB^2$, so $v = \sum_i x_i b_i$ with
+$q(x) \leq gB^2$; moreover $x$ is primitive, because $\Lambda(P_0) \subseteq \Z^g$ and $v$ is primitive.
+We enumerate all primitive $x \in \Z^g$ with $q(x) \leq gB^2$: for $i = g, g-1, \dots, 1$, the coordinate
+$x_i$ runs over the integers satisfying
+\[
+  q_{ii}\Bigl(x_i + \sum_{j>i} q_{ij}x_j\Bigr)^2 \;\leq\; gB^2 - \sum_{k > i} q_{kk}\Bigl(x_k + \sum_{j>k} q_{kj}x_j\Bigr)^2 ,
+\]
+except that when $x_2 = \dots = x_g = 0$ only $x_1 = 1$ is considered, which loses no primitive vector up
+to sign.  All arithmetic in this step is exact.  Each vector $v = \sum_i x_i b_i$ produced is tested for
+$\gcd(v) = 1$, $H(v) \leq B$ and $F(v) = 0$.
+
+By Step~2 and Lemma~\ref{lem:padic lattice}(b), every $P \in X(\Q)$ with $H(P) \leq B$ is found in Step~3,
+whatever the choice of $p$ and of the final set $\mathcal{C}$; these choices only affect the running time.
+
+For each of the $166$ levels of genus $3$ to $7$, each point found is proved, by
+Corollary~\ref{cor:cmeval}, to be the cusp or a rational CM point, except for exactly one point at each
+of the $14$ levels of \cite[Tables~1,2]{PNAS}.  At these levels the other points found are distinct and
+account for all the special points, whose number is given by \cite[Proposition~1.7]{PNAS}; so the
+remaining point is not special.
+\end{proof}
+
+\bibliographystyle{amsalpha}
+\bibliography{bibliography}
+
+\end{document}
