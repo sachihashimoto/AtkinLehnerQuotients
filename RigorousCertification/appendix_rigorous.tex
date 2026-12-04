@@ -371,6 +371,11 @@
 \begin{document}
 
 
+{\bf AI Disclaimer:} This document was generated as a part of the revision process of the paper ``Exceptional points on Atkin--Lehner quotients'' by Eran Assaf, Sachi Hashimoto, and Ari Shnidman.
+The purpose is to justify that the (previously) numerical results about CM points in the paper can be rigorously certified. 
+Large parts of this document are AI-generated.
+We have checked the arguments for mathematical correctness.
+
 \section{Rigorous evaluation of the canonical embedding at CM points}
 
 In this section we discuss how to give rigorous results for evaluating modular forms at CM points, and matching the values with points on $X_0^*(N)$.
@@ -491,7 +496,7 @@ By the transformation law of $E_2$, for $g$ of weight $k$ and $Q \mid N$,
 Note that $f^{[e]}  = f$ when $e = 1$.
 In the rest of the section, we work with $f^{[e]}$ to account for the cases of elliptic points and non-elliptic points uniformly.
 
-One main application of Theorem  \ref{thm:cmpoints} is the following, which identifies the coordinates of points from a guess at the approximate values, when the guess is close enough.
+One main application of Theorem~\ref{thm:cmpoints} is the following, which identifies the coordinates of points from a guess at the approximate values, when the guess is close enough.
 
 \begin{corollary}\label{cor:cmeval}
 Let $x \in X_0^*(N)(\Q)$ be a CM point, $\tau$ a value in the complex upper half plane above $x$, $e$ the order of the stabilizer under $\Gamma_0^*(N)/\{\pm 1\}$, and $a \in \P^{g-1}(\Q)$.
@@ -648,18 +653,6 @@ $| P(f^{[e]} (\tau))|$ by $B$ and  each $\nu_\eta ( w_Q \tau)^{-2k}$ by $\beta_Q
   $\Gal(\overline{\Q}/\Q)$, so it contains no conjugate of $x$ either. For the last statement, each row is a nonzero multiple of a
   coordinate vector of its point, and a nonzero minor stays nonzero when its rows are rescaled.
   \end{proof}
-
-% Theorem~\ref{thm:cmpoints} proves that a CM point lies on a hypersurface. To prove that a list of special hyperplanes is complete we also need the converse direction, and the multiplicities with which the points meet the hyperplane. Neither needs the integrality argument.
-
-% \begin{proposition}\label{prop:nonvanishing}
-% Let $P \in \Z[X_1,\dots,X_g]$ be homogeneous, let $x \in X_0^*(N)$ be a CM point with stabilizer order $e$, and let $\tau$ lie over $x$.
-% If $P(f^{[e]}(\tau)) \neq 0$, then no Galois conjugate of $x$ lies on the hypersurface $P = 0$.
-% In particular this holds as soon as an enclosure of $P(f^{[e]}(\tau))$ by a disc, computed from a truncation of the $q$-expansions with the error bound of Lemma~\ref{lemma:truncationbound}, does not contain $0$.
-% \end{proposition}
-
-% \begin{proof}
-% The vector $f^{[e]}(\tau)$ is a coordinate vector of $\phi(x)$: for $e = 1$ this is the definition, and for $e > 1$ every $f_i$ vanishes at $\tau$ to order at least $e-1$, so $f^{[e]}(\tau)$ is a nonzero multiple of the vector of $(e-1)$-st derivatives $f^{(e-1)}(\tau)$, which represents $\phi(x)$ because the canonical linear system has no base points (Remark~\ref{rem:ellipticpoints}). So $P(\phi(x)) \neq 0$. Since $P$ has rational coefficients, the set of points of $X_0^*(N)$ on $P = 0$ is stable under $\Gal(\overline{\Q}/\Q)$, so it contains no conjugate of $x$ either.
-% \end{proof}
 
 The same disc enclosures prove lower bounds on ranks: if some $r \times r$ minor of the matrix whose rows are $f^{[e]}(\tau)$ for points of a set $S$ of special points has an enclosure not containing $0$, then $S$ spans a linear space of dimension at least $r - 1$ in $\P^{g-1}$. For $r = g$, no hyperplane contains $S$.
 
