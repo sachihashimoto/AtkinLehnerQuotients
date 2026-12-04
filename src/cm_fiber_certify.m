@@ -1156,21 +1156,30 @@ function SpecialPointName(d)
     return d eq 0 select "cusp" else Sprintf("CM disc %o", d);
 end function;
 
-// "r^2 + a*r + b" for the monic f = t^2 + a t + b over Q.
-function MonicQuadraticString(f)
-    s := "r^2";
-    for k in [1, 0] do
-        c := Coefficient(f, k);
-        if c eq 0 then continue; end if;
-        mag := k eq 1 select (Abs(c) eq 1 select "r" else Sprintf("%o*r", Abs(c))) else Sprint(Abs(c));
-        s cat:= (c gt 0 select " + " else " - ") cat mag;
-    end for;
-    return s;
+// A point of a degree-2 place, written over Q(r) with r^2 = d squarefree.
+// Normalized so the last nonzero coordinate is 1, and of the two conjugate
+// points the one whose first irrational coordinate has a positive r-part, so
+// the text does not depend on the generator Magma picked for the field.
+function QuadraticPlaceString(z)
+    co := Eltseq(z);
+    K := Universe(co);
+    disc := Discriminant(DefiningPolynomial(K));
+    m := Numerator(disc)*Denominator(disc);
+    d := Sign(m)*SquarefreeFactorization(Abs(m));
+    L<r> := QuadraticField(d);
+    ok, iso := IsIsomorphic(K, L);
+    assert ok;
+    v := [iso(c) : c in co];
+    k := Max([i : i in [1..#v] | v[i] ne 0]);
+    v := [c/v[k] : c in v];
+    i := Min([i : i in [1..#v] | Eltseq(v[i])[2] ne 0]);
+    if Eltseq(v[i])[2] lt 0 then v := [Conjugate(c) : c in v]; end if;
+    return Sprintf("(%o) with r^2 = %o", Join([Sprint(c) : c in v], " : "), d);
 end function;
 
 // The fiber of a result as a divisor, with y written as ysym and each other
 // place followed by its label.  A degree-2 place is printed as one of its
-// points, with coordinates in Q(r).
+// points, by QuadraticPlaceString.
 function SpecialFiberDivisor(r, ysym)
     parts := [r`mult eq 1 select ysym else Sprintf("%o %o", r`mult, ysym)];
     for t in r`rest do
@@ -1178,10 +1187,7 @@ function SpecialFiberDivisor(r, ysym)
         if deg eq 1 then
             pt := Sprint(z);
         else
-            K := Universe(Eltseq(z));
-            AssignNames(~K, ["r"]);
-            f := DefiningPolynomial(K);
-            pt := Sprintf("degree-2 place %o with %o = 0", z, MonicQuadraticString(f/LeadingCoefficient(f)));
+            pt := "degree-2 place " cat QuadraticPlaceString(z);
         end if;
         Append(~parts, Sprintf("%o%o [%o%o]", m eq 1 select "" else Sprintf("%o ", m), pt, lab,
             pf select "" else ", NOT PROVED"));
