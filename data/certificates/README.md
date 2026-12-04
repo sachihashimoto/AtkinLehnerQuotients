@@ -19,10 +19,14 @@ a929d76, which differs from c573c4d only in
 V2.30-1 on 2026-12-03, from the repository root, on a58a0a3 (this branch merged
 with main). The two ran in parallel and took 726 s and 828 s. They give the
 same results as the earlier runs with Magma V2.29-4 on this branch before the
-merge. A degree-2 place in
-`rational_special_fibers.log` is printed as one of its points, with
-coordinates in Q(r) for a generator r that Magma chooses afresh on each run,
-so 11 of its lines print differently from run to run; the place is the same.
+merge. `rational_special_fibers.log` was then made again with V2.30-1 on
+2026-12-04, once degree-2 places were printed in a fixed form: one of the two
+conjugate points, over Q(r) with r^2 = d squarefree, scaled so its last
+nonzero coordinate is 1, and the conjugate whose first irrational coordinate
+has a positive r-part. Two runs in parallel took 763 s each and gave the same
+file byte for byte. Against the 2026-12-03 log, 282 lines are unchanged and
+the other 215 differ only in how their 216 degree-2 places are written; each
+names the same place.
 
 | File | Command | What it proves |
 | --- | --- | --- |
@@ -36,6 +40,9 @@ so 11 of its lines print differently from run to run; the place is the same.
 | `elliptic_cover_counts.log` | `magma -b scripts/count_elliptic_cover_explanations.m` | Of the 65 exceptional points found on the squarefree X_0(N)\* of genus 2 to 4 (51, 10 and 4; height bound 10^4 in genus 2 and 10^3 in genus 3 and 4), 28 are explained by an elliptic cover of degree 2 or 3 in the sense of Definition 2.10 (`pi^*(pi(x)) = x + D`, D effective and special). Genus 2: 11 by a bielliptic involution (N = 106, 122, 129, 158, 166, 215) and 6 more by a triple cover (N = 154, 285, 286), 17 in all. Genus 3: 9 of 10, all but N = 329. Genus 4: 2 of 4, N = 370 (bielliptic) and 399 (triple cover). The labels of all 106 levels are proved (N = 219, 273 and 370 after an in-memory rebuild to 10000 terms), in every triple-cover fiber that explains a point, each partner is proved to be the cusp or CM, and so all 28 explanations are proved (fibers that explain nothing, such as those with a non-CM quadratic pair, are listed in the log with special_fiber false). |
 | `fibers_555.log` | `magma -b scripts/fibers_555.m` (about 16 min) | The fibres of the triple cover pi_f' : X_0(555)\* -> 185c1 = E_f (d = 185, \|C\| = 2). The point search (height up to 10^5) finds 7 rational points on X_0(555)\*: the cusp and CM points of discriminants -11, -75, -120, -195, -435, -555, all proved ("Proved:" line). No exceptional point; the cusp fibre, the rational-point fibres, the degree-2 CM discriminants and the ramified fibres give only cusp and CM partners. |
 | `period_certificates.csv`, `period_certificates.log` | `python3 scripts/star_period_certificates.py ECDATA_DIR > period_certificates.csv 2> period_certificates.log`, the last step of `sh scripts/run_all.sh` | The period-map certificates of `star_period_certificates.py` (its header gives the argument): one row per triple (N, d, f) with d != N and 3 \| deg(pi_f'). 216 rows are `SURJECTIVE`, with the two cusps r1, r2 whose period vectors have determinant +-1; the other 31 have deg(pi_f') = 3 (`DEGREE3`, no certificate needed); none is `INDEX`. The log holds the counts. |
+| `genus_and_tables_check.txt` | `python3 scripts/genus_and_tables_check.py > genus_and_tables_check.txt`, the first step of `sh scripts/run_all.sh` | Counting checks independent of the Magma code. The number of squarefree X_0(N)\* of each genus 0 to 16, by Riemann-Hurwitz (205 of genus 2 to 7, 99 of genus 5 to 7). For 34 special hyperplanes at the 14 levels with an exceptional point, the degrees of their CM points (Proposition `prop:degreeexact`) sum with multiplicity to 2g - 3; the paper's plane table has 71, so this covers about half. The CM points of the triple-cover fiber table have the degree their fiber type requires. The only levels of genus 2 to 16 with no rational CM point are 923 and 1007. |
+| `isogeny_height_check.csv`, `isogeny_height_check.log` | `python3 scripts/isogeny_height_check.py ECDATA_DIR > isogeny_height_check.csv 2> isogeny_height_check.log`, a step of `sh scripts/run_all.sh` | The finite check behind the Faltings-height step of the triple-cover classification (its header gives the argument): of the 668 triples (N, d, f) allowed by Lemma `lem:supersingularbd`, the 325 with 3 \| D, one row each. A triple cover could hide behind an isogeny of degree m > 1 only if the isogeny class has a curve E with h(E) = h(T) - (1/2) log m (for T = E_f; the header gives the condition for T = E_f^C). 221 rows have a trivial isogeny class and 88 no isogeny of degree m. In the other 16 (`CHECK_HEIGHT`) the curves of degree m have h(E) = h(T) + (1/2) log m, the wrong sign. The log holds the counts and, for d = N, delta_f = 1, 3, 15, 57 at the four levels where c != 0 (65, 185, 265, 481). Class labels are Cremona's. |
+| `c_obstruction_check.txt` | `python3 scripts/c_obstruction_check.py ECDATA_DIR > c_obstruction_check.txt`, a step of `sh scripts/run_all.sh` | Where the obstruction c of Lemma `lem: obstruction` is nonzero: over the 202 levels d (the largest 4830) that divide an N allowed by Lemma `lem:supersingularbd`, c != 0 exactly for the Cremona classes 65a, 185c, 265a and 481a, each with \|C\| = 2. |
 
 Notes.
 
@@ -75,6 +82,21 @@ Notes.
   prove with the 3000 cached terms, for the reason in the note on elliptic
   points above. The script rebuilds the forms to 10000 terms in memory, and
   the labels then prove (log: "retrying with 10000", then "labels proved").
+- `genus_and_tables_check.txt`, `isogeny_height_check.csv`,
+  `isogeny_height_check.log` and `c_obstruction_check.txt` were made on
+  2026-12-04 from main at 8c98fc0, with Python 3.14.6, cypari 2.5.7 (PARI
+  2.15.4) and commit `6fedd3a` of JohnCremona/ecdata, as `run_all.sh` fetches
+  it. They took 9, 16 and 16 s. They match runs of 2026-11-30 with the scripts
+  before a2f623e, except that PARI's stack-size message is now silenced, a csv
+  column is renamed, and for 265a and 481a the isogeny degrees are listed in
+  another order.
+- `scripts/check_saturation.py` (with `scripts/starforms.py`) is a further
+  check of the committed models, independent of Magma: it builds the star forms
+  from newforms in PARI, saturates and puts them in Hermite form, and checks
+  that the committed equations vanish on them, for example
+  `python3 scripts/check_saturation.py data/genus7_models.m 530`. It uses 400
+  terms, enough for the levels in its header. No run is saved here; the
+  proof is the Sturm-bound check in `certify_special_points.m`.
 - `period_certificates.csv` is the run's stdout with PARI's stack-size message
   removed from the top; the script silences that message, so a rerun prints
   the same format. `run_all.sh` fetches commit `6fedd3a` of

@@ -11,7 +11,7 @@
 # Needs python3 with cypari, and network access: Cremona's tables are fetched
 # from a fixed commit of JohnCremona/ecdata, so reruns see the same data.
 # Everything it writes, the tables included, goes to the git-ignored
-# outputs/revision/.  A saved period-certificate run is in data/certificates/.
+# outputs/revision/.  Saved runs of all four are in data/certificates/.
 set -e
 if [ ! -f src/AtkinLehner.m ]; then
   echo "run_all.sh: run from the repository root (src/AtkinLehner.m not found)" >&2
